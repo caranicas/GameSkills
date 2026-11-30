@@ -10,6 +10,8 @@ For an angular feature, trace where the silhouette changes direction. Place the 
 
 ## A feature loses its expression or shape
 
+For swept hair, trace a prominent lock from its root through its highest point to the tip. Check the lift at the crown in three-quarter view. Behind the ear, compare the scalp, the underside of the lock and its outer contour at several heights in profile. Where the drawing closes the gap, fit the underside there, then check from behind that the tip still overlaps the next lock.
+
 Choose landmarks that carry this character's likeness. When an eyelid hides too much of the eye, check its thickness and where its ends meet the surrounding surface. For a smile, compare the mouth corner, lip roll and opening at bust scale and in profile. If adjacent facial hair merges with the lip, check the two contours separately. For a bent digit that looks pointed, inspect thickness across the joint and orient each cross-section along the digit.
 
 ## A small defect appears in a crop

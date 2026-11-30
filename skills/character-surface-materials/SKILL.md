@@ -16,6 +16,8 @@ Use the [game art reference selection guide](../game-art-reference-selection/SKI
 
 ## Build the surface
 
+Where long hair overlaps a clipped area, sample each region separately. After moving a lock, inspect its underside and the exposed scalp behind the ear in unlit profile. Pigment left at the old hairline stays fixed when the key light reverses. Check the new contact shadow under both key directions.
+
 After a sculpt change, give the affected material a dedicated texture pass. Inspect the newly exposed skin, beard or garment at the edge of the edit as well as the surface that moved. Use the [surface repair checks](references/maps.md#repair-a-transferred-surface) when the outline reads correctly in clay but the colored model still suggests the old shape.
 
 1. Inventory the mesh's UV sets, material slots, visible accessories, existing maps, color spaces and packed references. Use stable, non-overlapping UV islands for unique pigment, tattoos and seams. Repeating cloth and leather grain can tile underneath garment-specific details. Preserve useful source UVs and label each reference projection explicitly. A front or profile drawing can supply paint for visible surfaces. Anchor that paint to the mesh before the camera turns.

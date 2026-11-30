@@ -23,6 +23,8 @@ Check the turnaround itself before fitting the mesh. Check for an existing owner
 
 ### Character review deliverables
 
+For a stylized face, trace the few plane changes still visible at portrait size. Mark where the longest cheek or jaw edge begins and ends. Let secondary edges taper before they cut a groove beside the mouth. Check the lit three-quarter view and both profiles against the character's drawing.
+
 Lead each review with an uncropped crown-to-sole front comparison. Put the character's turnaround on the left, the immediately preceding checkpoint in the middle and the saved revision on the right. Match scale, camera, exposure and ground line across the sculpt renders. Leave a small margin above the hair and below the shoes.
 
 Follow with matched front, three-quarter and profile portraits. Include the opposite side when it reveals a different attachment or silhouette. For each owner-reported defect, include a readable crop from the reported angle and a corresponding clay or unlit check where it distinguishes a shape defect from a paint defect. Include a three-quarter and back view of the full figure for the outfit review. Link the editable Blender file. Record the exact checkpoint, the visual result and the remaining discrepancy alongside its boards.
@@ -43,7 +45,7 @@ When assembling a fit scene from an existing Blender file, list the dressed mesh
 
 For game-bound models, establish the intended on-screen size, closest inspection view and simultaneous character count before adding detail. Record the selected figure's evaluated triangles, material regions and image usage; exclude reference meshes, hidden studies and the render stage. Keep the editable sculpt as the visual source. Use a separate derivative to test material consolidation, export topology and LODs without disturbing accepted features. Do not treat a low triangle count as proof of low runtime cost.
 
-At an export handoff or a requested performance pass, use [runtime delivery checks](references/runtime-delivery.md). Carry unresolved costs into the model's handoff record. Visual acceptance, successful import and measured runtime performance are separate results.
+For an animated character, reproduce an in-game pose that strains the edited area. Record the clip, frame and camera alongside the rest pose. Use the [runtime delivery checks](references/runtime-delivery.md) to trace a deformation through the exported mesh and review performance at handoff.
 
 ## Close a checkpoint
 

@@ -1,6 +1,6 @@
 ---
 name: 3d-model-review
-description: Refine 3D models against design references and diagnose silhouette, fitted parts, shading or texture problems on props, environments, equipment and characters.
+description: Compare 3D models with design references and diagnose silhouette, fit, surface shading and deformation in motion.
 ---
 
 # 3D model review
@@ -11,9 +11,11 @@ Start from the current editable model and the reference that governs the feature
 
 Identify the surface that makes the visible edge. For example, a lid can look too thick because the gasket beneath it protrudes. Inspect the cross-section and the fit to the housing before reducing the lid. Shape the planes that define the silhouette and carry their transitions into adjacent surfaces. Preserve the sharp or soft edges called for by the design.
 
+For a proportion check, place the same grid over the drawing and the matched orthographic render. Align the ground line and one stable upper landmark using uniform scale. Compare the front and rear contours on the same grid rows. If a raised layer floats at one end, locate the point where clearance should give way to contact. Fit the underside there, then rotate the model to check the outer thickness and overlap.
+
 ## Identify what makes a mark
 
-Capture the previous model and revision from the same camera with matched light, exposure and display transform. Choose the diagnostic that tests the suspected cause.
+Capture the previous model and revision from the same camera with matched light, exposure and display transform. Label the studio, neutral clay and unlit base-color views. For an ambiguous stripe, reverse the key light while holding the camera, exposure and fill fixed. Part of the stripe may move with the shadow while a painted edge stays in place. Compare the shadow with the drawing before deciding to change it.
 
 | Observation | What to inspect |
 | --- | --- |
@@ -30,3 +32,7 @@ Choose how to build a detail by what it contributes at the intended scale. Use g
 After reshaping a textured part, rotate it through the angles that reveal newly exposed surfaces. Look for stretched paint, a seam, or pigment that still describes the old contour. Where a repair is needed, sample clean local color from the same material, protect the boundary and check it in unlit color and studio light. For a bare-metal or glossy finish, check the highlight across the reshaped edge as the light moves.
 
 Judge the revision at its intended viewing distance and at the angle that exposed the defect. Keep the comparison tied to the saved editable version. Record any tradeoff that matters for the next pass, such as a cleaner front outline that opens a gap from the side.
+
+## Check the fit in motion
+
+Choose a pose that separates parts that touch at rest. Follow both ends of a strap or cloth edge as the joint bends. Watch which surface each end travels with and whether the neighboring panel stretches. Save the clip, frame or timestamp, and camera so the revision can be judged at the exact point where the fit failed.

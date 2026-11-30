@@ -17,6 +17,8 @@ Record actual imported triangles and vertices, components and material sections 
 
 Compare source and runtime renders with matched camera and lighting at portrait and figure size. Reopen the derivative and test required poses, sockets and clips. Material consolidation must retain the approved color, highlights and silhouette.
 
+If a glove follows the hip when the arm lifts, replay the first frame that separates hand and hip. Inspect the bone influences on the glove and on vertices duplicated at export seams. For a pinched sleeve, compare a ring of vertices on the exposed arm with one at the armhole. After correcting the weights, replay the same frame and inspect the back of the shirt for distortion transferred to the next panel.
+
 The runtime integrator owns common-pose sharing for compatible modular pieces, loading strategy and excluding superseded assets from the cook. Report those findings without changing gameplay, rig contracts or packaging opportunistically during a sculpt pass.
 
 Performance acceptance needs a revision-pinned packaged scene on the target hardware, with the expected concurrent figures. Record frame timing and relevant CPU/GPU, memory and streaming measurements before and after. A functional smoke test or successful import establishes neither a frame-rate budget nor visual approval. Keep the source review, export/import verification and performance results separate in the handoff.

@@ -45,6 +45,8 @@ For a suspected false shadow, show the drawing, previous render and revision on 
 
 A lightness sample describes only the patch it covers. If the jaw value is close but a colored rim still catches the eye, sample the rim itself and the adjoining plane in color. Inspect both profiles for a shift in hue or saturation. Sample adjoining unlit pigment from the same character and material, feather it across the affected plane, and check the result in studio light at portrait size.
 
+For a tint that appears only after import, compare an atlas swatch with the engine's unlit base-color output on the same surface. If the shader multiplies the texture by vertex color, inspect the color attribute on each material section, including sections with no authored colors. Test a neutral white multiplier on the affected opaque section while leaving intentional tints in place. Reimport and compare both sections.
+
 ## Choose how to represent a detail
 
 If the detail changes the outline, forms an opening or casts a visible contact shadow in the drawing, inspect its geometry at the intended viewing distance. If a flush marking looks like a raised wire, try local pigment and shallow height on the supporting surface. Check the result at detail and figure scale.
