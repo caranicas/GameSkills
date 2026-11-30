@@ -1,0 +1,37 @@
+{
+  "source": "wick.blend",
+  "source_sha256": "cae10e5df581f60c53a390b91e97f958f72ad1d0b114309cf9dee925737192e0",
+  "file": "wick.glb",
+  "glb_sha256": "0de7ee58ed96dfaddb190ebe7c32f59b8d64c75e17642dd0b1f8f5680c36e787",
+  "mesh_count": 1,
+  "material_primitives": 12,
+  "triangles": 27758,
+  "joint_count": 15,
+  "embedded_images": 11,
+  "height_metres": 2.002,
+  "clip": "Lantern idle",
+  "duration_seconds": 3.0,
+  "max_idle_displacement_metres": 0.02906,
+  "max_loop_seam_metres": 0.0,
+  "verification": "Both clips checked in the skinned GLB. The greeting was reimported and rendered in Blender 5.2. Idle joint matrices were compared with the earlier export at each frame.",
+  "matched_render": {
+    "silhouette_iou": 1.0,
+    "mean_rgb_difference_0_to_255": 0.29,
+    "scope": "Original idle checkpoint, front view"
+  },
+  "clips": [
+    {
+      "name": "Lantern idle",
+      "duration_seconds": 3
+    },
+    {
+      "name": "Lamptender greeting",
+      "duration_seconds": 4,
+      "preview": "greeting.mp4",
+      "wrist_lift_metres": 0.637,
+      "frames_compared": 97,
+      "idle_max_joint_matrix_difference": 0.0,
+      "greeting_loop_max_joint_matrix_difference": 0.0
+    }
+  ]
+}

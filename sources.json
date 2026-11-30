@@ -1,0 +1,172 @@
+{
+  "original_work": [
+    {
+      "name": "Wick",
+      "scope": "Game-neutral character study authored in GameSkills",
+      "design": "Original image-generated orthographic turnaround of a travelling lamp tender. The hat, brass housing, two amber optics, terracotta poncho, teal kerchief and left-hip mailbag were used to construct the model in Blender.",
+      "model": "Original mesh, procedural painted swatches, 15-joint rig, idle and greeting clips.",
+      "artifacts": [
+        {
+          "file": "examples/wick/export.json",
+          "sha256": "92568fb20d4be132a00c518fad9fa0c21f3973b3c9162c5e6e2426c2850c1f8a"
+        },
+        {
+          "file": "examples/wick/greeting.gif",
+          "sha256": "09373566b897bc749a3d25f5263b9e50fcd80c08728c63562d747d316fc0d474"
+        },
+        {
+          "file": "examples/wick/greeting.mp4",
+          "sha256": "e93d5593603924be4b3c78e2f5f7a82bb318bb33d26223f0da5c108ae08746b1"
+        },
+        {
+          "file": "examples/wick/portrait.jpg",
+          "sha256": "fef72d495adbbb573ad39494b06bc446f32f74f63aa21d9b8669f3428a983d70"
+        },
+        {
+          "file": "examples/wick/review.jpg",
+          "sha256": "b7780d5bde14570fffa01754002c2949aa250bd942979f28b374c071f7b8531b"
+        },
+        {
+          "file": "examples/wick/turnaround.png",
+          "sha256": "e9abc93902f8cb410807a8058add0cef653199ce6904f3b61374cfb88e078ef8"
+        },
+        {
+          "file": "examples/wick/views.jpg",
+          "sha256": "d278033765833ca406c00caac3fb75ada4262e388ca64c074a250ac19c3120d8"
+        },
+        {
+          "file": "examples/wick/wick.blend",
+          "sha256": "cae10e5df581f60c53a390b91e97f958f72ad1d0b114309cf9dee925737192e0"
+        },
+        {
+          "file": "examples/wick/wick.glb",
+          "sha256": "0de7ee58ed96dfaddb190ebe7c32f59b8d64c75e17642dd0b1f8f5680c36e787"
+        }
+      ]
+    },
+    {
+      "name": "Bram",
+      "scope": "Game-neutral character study authored in GameSkills",
+      "design": "Original image-generated turnaround of a village baker carrying a cherry lattice pie. The model and its waddle were authored in Blender. An unobstructed body turnaround and a head study were subsequently generated from the original as references for the next sculpt.",
+      "model": "Editable Blender studies, 17-joint rig and a two-second pie-carry waddle. The current model uses paint sampled from the character’s reference art for skin, clothing and hair, two tangent-space relief maps and layered curls around the ears and nape. The walk previews were rendered from the reimported current GLB.",
+      "artifacts": [
+        {
+          "file": "examples/bram/body-turnaround.png",
+          "sha256": "abfa9bad7b3f06d0b84cd815effadbc4d9e25f2a9c40c68d007d38cb677ffb88"
+        },
+        {
+          "file": "examples/bram/bram-painted.blend",
+          "sha256": "892538961eefdd98e915f6456b68edccdb7ebca18d0031136a1fcaf5c65e1140"
+        },
+        {
+          "file": "examples/bram/bram-refined.blend",
+          "sha256": "d74aaee28901f4be5240e2c93d79ff84eaddc7b7a0d2cdaa0e0df73209f703bd"
+        },
+        {
+          "file": "examples/bram/bram-smile.blend",
+          "sha256": "db8a6b55dfc765eef0b443bb2bc5aaa96930762df93e75b715c84864f1d42503"
+        },
+        {
+          "file": "examples/bram/bram.blend",
+          "sha256": "03ee29717158b2864e7689828f28a59bbea701f2435f19dadbdb675b02f504e2"
+        },
+        {
+          "file": "examples/bram/bram.glb",
+          "sha256": "c2866304a20666b740ca389bcedb2e57535f89ce9026d416ed5069ce409b9b6e"
+        },
+        {
+          "file": "examples/bram/export.json",
+          "sha256": "66f8710c4f094d4f607fd33852db85c85fee93f54a40e2d6d0ec9db7fc90abcd"
+        },
+        {
+          "file": "examples/bram/head-study.png",
+          "sha256": "dd0259dfc6b013a62a32274adf788360233d451d285ceecffbf2be2b9a539540"
+        },
+        {
+          "file": "examples/bram/paint-details.jpg",
+          "sha256": "4cd2f96a1d75888fe9a868fd02b6157fece1641b7b5280b65963ce82be433694"
+        },
+        {
+          "file": "examples/bram/paint-review.jpg",
+          "sha256": "b3fc6d3d5b35019faac5ec17c86fb9d1fa3a34d330441eeae138e029c7d04ce3"
+        },
+        {
+          "file": "examples/bram/refined-details.jpg",
+          "sha256": "9813023e207028eef877984df709d6a43cf5a69c1bcd75ec4d8280cd040f6a0d"
+        },
+        {
+          "file": "examples/bram/refined-review.jpg",
+          "sha256": "de01536404a47bbd45b30f209608e37b4f5dc0ad25550577adcc97e8f135ad73"
+        },
+        {
+          "file": "examples/bram/review.jpg",
+          "sha256": "621a2c133f3e934e0afcc975435215874595749eb10c1cbec62aa6677f474936"
+        },
+        {
+          "file": "examples/bram/smile-clay.jpg",
+          "sha256": "9be7e966a4d84502dc85b50d504e9bc5b0d0895489e1c952d4766ea7abfb765c"
+        },
+        {
+          "file": "examples/bram/smile-review.jpg",
+          "sha256": "8d425f8ac5877b87082ea6f96fd13aeb6517d7f5c02e835c4aba085410e9e7ac"
+        },
+        {
+          "file": "examples/bram/turnaround.png",
+          "sha256": "49066fcfb7461e28033f92009370a5f8818cd2e47a23bc771e44ebc200dbd4d6"
+        },
+        {
+          "file": "examples/bram/views.jpg",
+          "sha256": "062cf3caafbeef3a8a5175b136f2928ef91a8b3358dab22af009ca0b53621b54"
+        },
+        {
+          "file": "examples/bram/waddle.gif",
+          "sha256": "69dd4edeccf43ea9495adda6d05cc6dc0d7e218a992d1e6061d5554b4d3c1f9d"
+        },
+        {
+          "file": "examples/bram/waddle.mp4",
+          "sha256": "109206d883ed20458872815c37a221411b7a5f5490be780f76a7055225afe7ea"
+        }
+      ]
+    },
+    {
+      "name": "Tansy",
+      "scope": "Game-neutral character study authored in GameSkills",
+      "design": "Original image-generated front, side and rear construction art for a russet truffle-hunting boar.",
+      "model": "Editable Blender meshes and a 24-joint rig. Three embedded color maps provide coat and detail paint. A one-second diagonal trot and a one-shot truffle hunt were verified after GLB reimport.",
+      "artifacts": [
+        {
+          "file": "examples/tansy/hunt.gif",
+          "sha256": "5ead6e2b161a12770d12c8d38516f592cd7af4eea5b5722f5c95ca2346c75dbe"
+        },
+        {
+          "file": "examples/tansy/hunt.mp4",
+          "sha256": "fdc4864cc50e88e6241737b3aa4753d0f7fc313ee27ffd8b4d39e76388a9ecba"
+        },
+        {
+          "file": "examples/tansy/portrait.jpg",
+          "sha256": "a918f28f3f503421a8552a2e5bd64433fc312b7f7baec877539733b4956d1199"
+        },
+        {
+          "file": "examples/tansy/tansy.blend",
+          "sha256": "2672306122f1709bb0f66f931382eaecef240616ff5380540c3a6c797d23ffbb"
+        },
+        {
+          "file": "examples/tansy/tansy.glb",
+          "sha256": "8806383f31288b77b9292d244438be3d96ecb1c86cff4eeedfbbe95815982995"
+        },
+        {
+          "file": "examples/tansy/trot.mp4",
+          "sha256": "8fd80425115f7d3d454d170b7f3d4dc675601279e1e4d0ae9fd590b2ceea4b00"
+        },
+        {
+          "file": "examples/tansy/turnaround-review.jpg",
+          "sha256": "4468482db032a8fc7f1e237a2fdc22d67895c7c0da3780ae2653d5200746cec3"
+        },
+        {
+          "file": "examples/tansy/turnaround.png",
+          "sha256": "c635923f645a8d31ed5739f31e913efd557d5699b0fc4e29b6dac36905a15bb7"
+        }
+      ]
+    }
+  ]
+}

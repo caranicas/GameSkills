@@ -1,0 +1,24 @@
+# Game character handoff
+
+Use this when preparing an export or improving a demonstrated runtime cost. Preserve the editable sculpt and accepted visual checkpoint. Work on a separately named derivative and record its exact source revision or hash.
+
+## Choose the representation
+
+Record target hardware, normal and closest viewing sizes, concurrent figures and the owning project's budgets. If these are unknown, record provisional choices and the missing measurements; do not invent a universal triangle or texture cap.
+
+- Inventory only the figure selected for export. Count evaluated geometry after modifiers, used material regions and sampled images. Hidden references, previous studies and studio geometry can inflate whole-scene totals. UV seams and hard normals can increase exported vertices even when triangle count stays fixed.
+- Consolidate compatible material regions in the derivative. Palette or atlas coordinates, masks or supported vertex colors can retain distinct pigment and surface responses with fewer sections. Removing unused slots alone does not merge used sections. Preserve transparency, emissive behavior, normals and any material distinction required by the target shader.
+- Size images from visible detail. Try a reduced-resolution candidate with mipmaps at the intended view and closest inspection view. Replace uniform standalone inputs with shader constants; pack masks only to a verified linear-channel contract. Compare memory, filtering and shader requirements as well as section count. Keep normal-map conventions and color spaces explicit.
+- Plan LODs for the real camera range. Judge silhouette, face, attachments, seams and deformation at each transition. Keep identity-bearing geometry where visible; reduce small hidden or distant detail where the comparison supports it. A source sculpt with no runtime LODs is an unfinished handoff, unless the project records a measured exception.
+
+## Verify the receiving engine
+
+Record actual imported triangles and vertices, components and material sections per LOD, bones and influences, image dimensions and formats, mip/streaming settings and LOD transitions. Compare these with the source inventory; exporter settings and import splitting can change the cost. Section totals indicate submission work, not an exact whole-frame draw-call count.
+
+Compare source and runtime renders with matched camera and lighting at portrait and figure size. Reopen the derivative and test required poses, sockets and clips. Material consolidation must retain the approved color, highlights and silhouette.
+
+The runtime integrator owns common-pose sharing for compatible modular pieces, loading strategy and excluding superseded assets from the cook. Report those findings without changing gameplay, rig contracts or packaging opportunistically during a sculpt pass.
+
+Performance acceptance needs a revision-pinned packaged scene on the target hardware, with the expected concurrent figures. Record frame timing and relevant CPU/GPU, memory and streaming measurements before and after. A functional smoke test or successful import establishes neither a frame-rate budget nor visual approval. Keep the source review, export/import verification and performance results separate in the handoff.
+
+For Unreal-specific decisions, consult the current primary documentation for [rendering budgets](https://dev.epicgames.com/documentation/unreal-engine/guidelines-for-optimizing-rendering-for-real-time-in-unreal-engine), [skeletal LODs](https://dev.epicgames.com/documentation/unreal-engine/skeletal-mesh-lods-in-unreal-engine) and [modular pose sharing](https://dev.epicgames.com/documentation/unreal-engine/working-with-modular-characters-in-unreal-engine). In particular, sharing a pose does not by itself reduce material sections or render-thread submission cost.

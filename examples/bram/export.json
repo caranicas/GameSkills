@@ -1,0 +1,57 @@
+{
+  "source": "bram-painted.blend",
+  "source_sha256": "892538961eefdd98e915f6456b68edccdb7ebca18d0031136a1fcaf5c65e1140",
+  "file": "bram.glb",
+  "glb_sha256": "c2866304a20666b740ca389bcedb2e57535f89ce9026d416ed5069ce409b9b6e",
+  "clip": "Pie waddle",
+  "duration_seconds": 2.0,
+  "frames_checked": 49,
+  "mesh_count": 1,
+  "triangles": 217688,
+  "material_primitives": 11,
+  "joints": 17,
+  "in_place_travel_metres_per_cycle": 0.4565,
+  "max_stance_slip_per_frame_metres": 4.809035078442542e-07,
+  "sole_height_range_metres": {
+    ".L": [
+      0.0027499538846313953,
+      0.08251962065696716
+    ],
+    ".R": [
+      0.002749927807599306,
+      0.08251956105232239
+    ]
+  },
+  "max_loop_matrix_delta": 1.4901159772762185e-07,
+  "max_hand_to_pie_matrix_delta": 1.3041135389357805e-06,
+  "tin_contact_parts_at_first_frame": {
+    ".L": [
+      "Cupped palm.L",
+      "Curled finger.L",
+      "Curled finger.L.001",
+      "Curled finger.L.002",
+      "Thumb resting on tin.L"
+    ],
+    ".R": [
+      "Cupped palm.R",
+      "Curled finger.R",
+      "Curled finger.R.001",
+      "Curled finger.R.002",
+      "Thumb resting on tin.R"
+    ]
+  },
+  "apron_trouser_intersection_frames": [],
+  "matched_front_render": {
+    "silhouette_iou": 0.9999922305959132,
+    "mean_absolute_figure_rgb_difference_0_to_255": 0.16565534137731885
+  },
+  "embedded_base_color_maps": [
+    "Bram painted materials",
+    "Oven-browned shortcrust",
+    "Bram face paint"
+  ],
+  "embedded_normal_maps": [
+    "Bram material relief",
+    "Bram skin relief"
+  ]
+}
