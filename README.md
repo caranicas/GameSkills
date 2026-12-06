@@ -1,6 +1,14 @@
-# Sculpting skills for games
+# GameSkills
 
-Six skills cover building and reviewing game sculpts. The examples show how to compare a model with its turnaround, judge silhouette and fit, and use clay, paint and lighting to diagnose a surface. [Wick](examples/wick/README.md) shows how equipment fits a moving figure. [Bram](examples/bram/README.md) shows how to review a smile in clay. [Tansy](examples/tansy/README.md) shows how to match a creature’s profile to its drawing.
+GameSkills is a workshop for game art and Unreal experiments. Open [IdeaLab](unreal/IdeaLab/IdeaLab.uproject) in Unreal Engine 5.8 and press **Play** to inspect Wick, Bram and Tansy together in the checkerboard character room.
+
+## Unreal character room
+
+Select a character to orbit it, play or stop one of its animations, or inspect its mesh, skeleton, materials and textures. [Room controls and asset locations](unreal/README.md)
+
+## Character art
+
+The character studies show how to compare a model with its turnaround, judge silhouette and fit, and use clay, paint and lighting to diagnose a surface. [Wick](examples/wick/README.md) shows how equipment fits a moving figure. [Bram](examples/bram/README.md) shows how to review a smile in clay. [Tansy](examples/tansy/README.md) shows how to match a creature’s profile to its drawing.
 
 ![Bram’s design, previous sculpt and painted model](examples/bram/paint-review.jpg)
 

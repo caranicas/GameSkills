@@ -3,6 +3,8 @@
 *.glb binary
 *.png binary
 *.jpg binary
+*.uasset binary
+*.umap binary
 # Preserve the bytes of original project samples, including their line endings.
 examples/** -text
 examples/README.md text eol=lf

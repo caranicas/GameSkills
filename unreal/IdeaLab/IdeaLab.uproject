@@ -1,0 +1,9 @@
+{
+  "FileVersion": 3,
+  "EngineAssociation": "5.8",
+  "Category": "Experiments",
+  "Description": "A checkerboard studio for inspecting animated game characters.",
+  "Modules": [
+    { "Name": "IdeaLab", "Type": "Runtime", "LoadingPhase": "Default" }
+  ]
+}
