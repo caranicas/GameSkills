@@ -14,6 +14,10 @@ GameSkills is a workshop for game art and Unreal experiments. Open [IdeaLab](unr
 
 Select a character to orbit it, play or stop one of its animations, or inspect its mesh, skeleton, materials and textures. [Room controls and asset locations](unreal/README.md)
 
+## Unreal effects room
+
+Build or review [Unreal game effects](skills/unreal-game-effects/SKILL.md), including Niagara emitters, water surfaces and lava contact. The [effects room guide](unreal/README.md#standalone-effects-room) has Play controls and comparison clips. The [revised lava](unreal/lava-flow.mp4) is the approved reference for this project's molten flow.
+
 ## Character art
 
 The character studies show how to compare a model with its turnaround, judge silhouette and fit, and use clay, paint and lighting to diagnose a surface. [Wick](examples/wick/README.md) shows how equipment fits a moving figure. [Bram](examples/bram/README.md) shows how to review a smile in clay. [Tansy](examples/tansy/README.md) shows how to match a creature’s profile to its drawing.

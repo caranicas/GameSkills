@@ -1,6 +1,6 @@
 ---
 name: game-art-reference-selection
-description: Select design references, editable sources and review checkpoints for 3D game characters, equipment, props and environments.
+description: Select design references, editable sources and review checkpoints for game characters, equipment, props, environments and animated effects.
 ---
 
 # Game art reference selection
@@ -12,7 +12,12 @@ Match each reference to a decision. Concept art can establish identity and palet
 | Character | Register the silhouette and facial landmarks against the character's own turnaround. Use [character sculpt review](../character-sculpt-review/SKILL.md) for the form and [character surface materials](../character-surface-materials/SKILL.md) for pigment and shading. |
 | Equipment | Compare the defining parts at game scale. Mount wearable pieces on the dressed character and inspect the attachments and clearance from both sides. |
 | Environment or tabletop prop | Check the surface at the player camera's distance. Tie material repeats to physical dimensions so narrow trim and broad panels retain a consistent scale. |
+| Animated effect | Select a clip that shows the behavior being judged. For contact, find frames before, during and after separation. Pair the clip with the editable mesh, material or emitter that owns the visible change. Record which revision the owner accepted. |
 
 For each pass, record the editable source, selected reference, and evidence for the decision. Keep trial renders in the project's scratch area. At handoff, record the specific export and revision imported by the engine. Use [3D model review](../3d-model-review/SKILL.md) to isolate a defect in form, paint or light.
 
 The [example gallery](../../examples/README.md) pairs the original construction drawings with editable models, fitted props and animated exports.
+
+For GameSkills lava, use the [approved flow and quench clip](../../unreal/lava-flow.mp4) for mass, crust and recovery. The [earlier water studies](../../unreal/water-studies.mp4) show the flat strip that prompted the revision. Use [Unreal game effects](../unreal-game-effects/SKILL.md) when authoring or revising the effect.
+
+For the oil slick, use [the spread comparison](../../unreal/oil-spread-comparison.mp4) to judge the path around clean water. Use the original emitter in Effects Room view **1** for the flame core and edge. The [matched flame and smoke comparison](../../unreal/oil-fire-comparison.mp4) shows the moving version through burnout. Keep the accepted spread as a separate reference when changing the flame appearance.

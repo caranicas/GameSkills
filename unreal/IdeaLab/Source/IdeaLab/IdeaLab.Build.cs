@@ -6,7 +6,7 @@ public class IdeaLab : ModuleRules
     {
         PCHUsage = PCHUsageMode.UseExplicitOrSharedPCHs;
         PublicDependencyModuleNames.AddRange(new[] { "Core", "CoreUObject", "Engine", "SlateCore" });
-        PrivateDependencyModuleNames.AddRange(new[] { "InputCore", "Slate" });
+        PrivateDependencyModuleNames.AddRange(new[] { "InputCore", "Niagara", "ProceduralMeshComponent", "Slate" });
         if (target.bBuildEditor)
             PrivateDependencyModuleNames.Add("UnrealEd");
     }
