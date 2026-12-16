@@ -2,6 +2,14 @@
 
 GameSkills is a workshop for game art and Unreal experiments. Open [IdeaLab](unreal/IdeaLab/IdeaLab.uproject) in Unreal Engine 5.8 and press **Play** to inspect Wick, Bram and Tansy together in the checkerboard character room.
 
+## Game documentation and playtesting
+
+| Task | Skill |
+| --- | --- |
+| Start a game's documentation or organize an existing project's scattered sources | [Game Docs Setup and Retrofit](skills/game-docs-setup-and-retrofit/SKILL.md) |
+| Measure a repeatable player route or review a specific symptom and compare candidates | [Focused Game Playtest Audits](skills/game-playtest-audits/SKILL.md) |
+| Look up rendering or game quality techniques by an observed symptom | [Rendering and quality technique index](skills/game-playtest-audits/references/technique-index.md) |
+
 ## Unreal character room
 
 Select a character to orbit it, play or stop one of its animations, or inspect its mesh, skeleton, materials and textures. [Room controls and asset locations](unreal/README.md)
