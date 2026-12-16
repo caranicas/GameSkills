@@ -83,6 +83,46 @@
           "sha256": "dd0259dfc6b013a62a32274adf788360233d451d285ceecffbf2be2b9a539540"
         },
         {
+          "file": "examples/bram/oven-fresh/Bram-painted.blend",
+          "sha256": "513bc31721c501b703474e9d5a6d37a1aa7634e34a6137642775f8323ea17bef"
+        },
+        {
+          "file": "examples/bram/oven-fresh/Bram.blend",
+          "sha256": "06fe1cad929f7853e6baa7753a9b8d67cab7fa54f2cceefa60f8f79147a882e7"
+        },
+        {
+          "file": "examples/bram/oven-fresh/comparison.png",
+          "sha256": "508217778b0b9a9aeb4af4ed6c3c89f1a7fabf026ee9ae15f568d474e5c7962c"
+        },
+        {
+          "file": "examples/bram/oven-fresh/light-check.png",
+          "sha256": "b6385a52350a3c236dfe962b25b981a6720f280d3c29ca03d73c89698bb3dcf0"
+        },
+        {
+          "file": "examples/bram/oven-fresh/paint-portraits.png",
+          "sha256": "3462414f009b72d30206f8e5269e87b63a2c812cf43bb1127ddcf91c1559f3e4"
+        },
+        {
+          "file": "examples/bram/oven-fresh/paint-turnaround.png",
+          "sha256": "27713f9dcb06c7a0bdbbf92df78b0b74e5fa8491682b6be1cec4e063e3f397b8"
+        },
+        {
+          "file": "examples/bram/oven-fresh/paint.png",
+          "sha256": "35653d8c653def2830e78db0d611b2478ddc736a7f98aff8a619818b1145a34f"
+        },
+        {
+          "file": "examples/bram/oven-fresh/portraits.png",
+          "sha256": "e31994ea1801002741fcb79a7bc5a984ab8aac558d0a9ebc86a5bef53559c6aa"
+        },
+        {
+          "file": "examples/bram/oven-fresh/rotation.png",
+          "sha256": "6e7887c71ef15bf35f50fe00f0181f4804751e9eb98cfdfc71365df6549b7e20"
+        },
+        {
+          "file": "examples/bram/oven-fresh/study.png",
+          "sha256": "8106eeb3f94d398d7829b96308e0d553ebce5eedd3737cffbc42b6e058088432"
+        },
+        {
           "file": "examples/bram/paint-details.jpg",
           "sha256": "4cd2f96a1d75888fe9a868fd02b6157fece1641b7b5280b65963ce82be433694"
         },

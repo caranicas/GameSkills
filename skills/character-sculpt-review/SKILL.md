@@ -1,6 +1,6 @@
 ---
 name: character-sculpt-review
-description: Refine game character sculpts in Blender against their turnarounds and an approved style reference. Use for likeness, clothing facets, worn fit and full-body owner review.
+description: Refine Blender character sculpts against their turnarounds. Use for seven-view silhouette overlays and scoring, likeness, clothing facets, worn fit and full-body review.
 ---
 
 # Character sculpt review
@@ -15,6 +15,8 @@ Check the turnaround itself before fitting the mesh. Check for an existing owner
 
 ## Make and assess a pass
 
+For full-figure shape work, run the [seven-view overlay and stopping check](references/seven-views.md) at blockout and after each shape pass. For a local correction, keep the original full figure alongside the detail crop. A high overlap can hide a lost smile, changed gaze or broken grip.
+
 1. Pick the feature that most affects recognition at portrait or figure size. State one visible prediction and identify the facial or costume landmarks that should retain their shape.
 2. Save a candidate in item scratch from the last kept file. Isolate one change or a coupled group. Include neighboring geometry when it controls the same visible edge or expression. Capture an intermediate if it will explain which part helped.
 3. For facial passes, compare the turnaround, previous sculpt and revision in grayscale at portrait size. Follow the shadow from the cheek around the chin and into the throat in both profiles. Inspect any groove that interrupts the broad turn in the drawing. For every character, give the clothing its own faceting pass. Compare the major folds and fabric planes in clay and studio light at full-figure scale. Review the side and rear when an attachment moves. The [character comparison tool](references/review-tool.md) handles saved Blender files in the background.
@@ -22,6 +24,8 @@ Check the turnaround itself before fitting the mesh. Check for an existing owner
 5. Reconsider the starting mesh when consecutive corrections move the defect elsewhere. If overlapping parts repeatedly expose each other, compare a continuous replacement for the affected region while preserving the rest of the sculpt. Keep a side-by-side baseline if starting fresh.
 
 ### Character review deliverables
+
+For a batch, compare each figure with its own baseline. After a deformation check for flipped or collapsed faces, changed normals and movement outside the selected region. Keep the best visually sound revision per figure. Identify which received local fixes, broader revisions or no change. Label the sculpt and the mesh and clip used in any motion preview separately when their revisions differ.
 
 For a stylized face, trace the few plane changes still visible at portrait size. Mark where the longest cheek or jaw edge begins and ends. Let secondary edges taper before they cut a groove beside the mouth. Check the lit three-quarter view and both profiles against the character's drawing.
 

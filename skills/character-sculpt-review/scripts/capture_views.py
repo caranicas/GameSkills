@@ -8,8 +8,17 @@ import bpy
 from mathutils import Vector
 
 
-def render(recipe, output):
+def render(recipe, output, silhouettes=False):
     scene = bpy.context.scene
+    if silhouettes:
+        output = output.resolve()
+        scene.render.use_persistent_data = True
+        scene.cycles.max_bounces = 0
+        if len(recipe["views"]) != 7:
+            raise ValueError("Supply seven cameras in turnaround order")
+        output.mkdir(parents=True, exist_ok=False)
+        if "frame" in recipe:
+            scene.frame_set(recipe["frame"])
     camera_data = bpy.data.cameras.new("Review orthographic camera")
     camera = bpy.data.objects.new("Review orthographic camera", camera_data)
     scene.collection.objects.link(camera)
@@ -17,10 +26,10 @@ def render(recipe, output):
     camera_data.type = "ORTHO"
     scene.render.engine = "CYCLES"
     scene.cycles.device = "CPU"
-    scene.cycles.samples = 16
+    scene.cycles.samples = 4 if silhouettes else 16
     scene.cycles.seed = 0
     scene.cycles.use_animated_seed = False
-    scene.cycles.use_denoising = True
+    scene.cycles.use_denoising = not silhouettes
     for obj in scene.objects:
         if obj.type == "LIGHT":
             obj.hide_render = True
@@ -53,11 +62,11 @@ def render(recipe, output):
     settings.use_sequencer = False
     settings.use_border = False
     settings.use_multiview = False
-    settings.film_transparent = False
+    settings.film_transparent = silhouettes
     settings.pixel_aspect_x = settings.pixel_aspect_y = 1
     settings.resolution_percentage = 100
     settings.image_settings.file_format = "PNG"
-    settings.image_settings.color_mode = "RGB"
+    settings.image_settings.color_mode = "RGBA" if silhouettes else "RGB"
     settings.image_settings.color_depth = "8"
     settings.resolution_x = settings.resolution_y = recipe.get("pixels", 480)
     for index, view in enumerate(recipe["views"]):
@@ -81,5 +90,11 @@ def render(recipe, output):
 
 
 if __name__ == "__main__":
-    recipe_path, output_path = sys.argv[sys.argv.index("--") + 1:]
-    render(json.loads(Path(recipe_path).read_text(encoding="utf-8-sig")), Path(output_path))
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("recipe", type=Path)
+    parser.add_argument("output", type=Path)
+    parser.add_argument("--silhouettes", action="store_true", help="Capture seven transparent PNGs")
+    args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:])
+    render(json.loads(args.recipe.read_text(encoding="utf-8-sig")), args.output, args.silhouettes)

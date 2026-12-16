@@ -9,6 +9,8 @@ Use the [game art reference selection guide](../game-art-reference-selection/SKI
 
 ## Locate the cause
 
+For a [skin color cast](references/maps.md#repair-a-transferred-surface), compare hue as well as lightness before adjusting a shared material. If a marking looks muddy, mute fine detail and trace its main contour, width changes and taper. Check whether bump or normal detail still follows the obsolete edge.
+
 - Use [3D model review](../3d-model-review/SKILL.md) to distinguish form, paint and lighting. Register the illustrated facial landmarks and inspect both profiles when the key favors one side. For a suspected painted band, use the [skin lightness sampling method](references/maps.md#repair-a-transferred-surface).
 - When a dark marking stays on the face in unlit color and disappears in clay, trace it in the active paint or projection. Inspect both sides independently. Sample clean pigment from the adjoining plane and mask up to the actual boundary on each side. Check the repair at the angle that first exposed it.
 - When transferring facial pigment from a frontal drawing, intersect the painted skin mask with skin on the receiving model. Check depth from the registration camera as well. Hair, a hood or a beard behind the cheek can pick up the same pigment on rotation. Check the repair from three-quarter and profile before keeping it.

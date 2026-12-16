@@ -5,6 +5,8 @@ description: Create an original game-neutral character from a turnaround, review
 
 # Original game character
 
+For a new full figure, establish the [construction views](../game-art-reference-selection/SKILL.md#check-the-turnaround) before sculpting. Compare the blockout and each shape pass with [seven-view overlays](../character-sculpt-review/references/seven-views.md). Fit the head including the hair mass in front, three-quarter and profile. Resolve crown height, temple width, cheek taper and jaw depth before cutting sockets. Measure eye spacing separately from opening width and height.
+
 Choose a role that reads from silhouette and equipment. Give each design cue a physical reason. Wick's broad brim shelters the lamp housing, the kerchief sits over the poncho, and the satchel needs a strap that reaches both attachments. Use a common scale and foot line for the front, side and back construction views.
 
 Model the outline against those drawings before adding wear. Revisit the joins in profile and from behind. A strap that reaches the bag in a front render can end in midair on the back. Make a neutral-clay comparison when paint conceals the contact. Keep the editable parts named for what an artist will change.
@@ -18,5 +20,7 @@ For curls, check the overlap above the ear and the outline at the nape in side a
 For articulated equipment, establish each pivot and bind its rigid pieces to the correct bone. Preserve the editable meshes and consolidate the export separately. Check the first and last frames of a loop and a frame at maximum motion. Freshly import the file, inspect the material images and compare the imported character with a matched render of the editable source.
 
 For a character carrying something in both hands, check the grip at both footfalls and at peak lift. For an in-place walk, add the intended forward speed when measuring planted-foot drift. Preview the same speed against a visible floor.
+
+For an entrance, choose a gesture that expresses the character at the performance camera. Let the chest turn carry a reach. Keep a planted prop fixed and use the free hand or gaze for the accent. When limb directions nearly oppose each other, use a rotation arc or an intermediate pose to avoid a flip halfway through. Check the [transition back to idle](../3d-model-review/SKILL.md#check-the-fit-in-motion).
 
 [Wick's mechanical rig and greeting](../../examples/wick/README.md) · [Bram's two-handed pie carry and waddle](../../examples/bram/README.md)

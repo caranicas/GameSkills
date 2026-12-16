@@ -28,6 +28,7 @@ The character studies show how to compare a model with its turnaround, judge sil
 | --- | --- |
 | Select the design and construction references for a character, worn item or prop | [Game art reference selection](skills/game-art-reference-selection/SKILL.md) |
 | Diagnose a silhouette, fit or shading defect | [3D model review](skills/3d-model-review/SKILL.md) |
+| Compare seven silhouettes, find the weakest angle and replay a saved review | [Seven-view overlays](skills/character-sculpt-review/references/seven-views.md) |
 | Compare a sculpt, its clothing and worn equipment against the roster benchmark | [Character sculpt review](skills/character-sculpt-review/SKILL.md) |
 | Repair projection bleed and author painted material response | [Character surface materials](skills/character-surface-materials/SKILL.md) |
 | Author low-poly topology over a dense shape study | [Image-to-3D retopology](skills/image-to-3d-retopology/SKILL.md) |

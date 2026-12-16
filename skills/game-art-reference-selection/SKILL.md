@@ -18,6 +18,14 @@ For each pass, record the editable source, selected reference, and evidence for 
 
 The [example gallery](../../examples/README.md) pairs the original construction drawings with editable models, fitted props and animated exports.
 
+## Check the turnaround
+
+For a new full figure, look for a [seven-view construction sheet](../character-sculpt-review/references/seven-views.md) in one pose. Verify facing directions against the parting, glove or another asymmetric landmark. A duplicate profile can leave one side undocumented. Record any substitute drawing and its slot. Keep an approved partial sheet usable by marking the missing directions.
+
+For [Bram](../../examples/bram/README.md), the pie-carry drawing governs silhouette and grip. The empty-handed drawing resolves hidden clothing. Swapping the latter into an overlap measurement would count the different arm pose and missing pie as sculpt errors.
+
+## Effects references
+
 For GameSkills lava, use the [approved flow and quench clip](../../unreal/lava-flow.mp4) for mass, crust and recovery. The [earlier water studies](../../unreal/water-studies.mp4) show the flat strip that prompted the revision. Use [Unreal game effects](../unreal-game-effects/SKILL.md) when authoring or revising the effect.
 
 For the oil slick, use [the spread comparison](../../unreal/oil-spread-comparison.mp4) to judge the path around clean water. Use the original emitter in Effects Room view **1** for the flame core and edge. The [matched flame and smoke comparison](../../unreal/oil-fire-comparison.mp4) shows the moving version through burnout. Keep the accepted spread as a separate reference when changing the flame appearance.

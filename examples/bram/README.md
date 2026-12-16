@@ -1,5 +1,7 @@
 # Bram, pie baker
 
+The [new static sculpt and paint study](oven-fresh/README.md) compares the illustrations with a fresh Blender model from eight angles. The walk below uses the earlier rigged model.
+
 ![Bram waddles with a cherry pie in both hands](waddle.gif)
 
 Bram is a jolly village baker with a curled moustache, a flour-colored toque and a teal apron. He takes two short steps, rocking from clog to clog while keeping his cherry pie steady. [Watch the walk in MP4](waddle.mp4)

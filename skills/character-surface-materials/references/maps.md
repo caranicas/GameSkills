@@ -34,6 +34,12 @@ In a sibling Blender file, bind each resulting image to its corresponding Princi
 
 ## Repair a transferred surface
 
+For a color cast, compare median color on matching cheek patches in the drawing, prior render and revision. Fix exposure and display transform. Exclude highlights, deep shadow, lips and hair. A match in lightness can still miss hue. Check unlit paint before correcting pigment. If the cast appears after saving, compare a known swatch through the image buffer, file and reopened shader to locate any second color conversion.
+
+Test the change on one character. Inspect the jaw against the ears and neck, then the hands and arms at full scale. Check for a pale face, a new material boundary or a faded marking. Inspect shared material users before applying the correction elsewhere.
+
+If only the exported marking bleeds, trace its triangles back to the baked channels. Separate crowded islands at a narrow rim such as the lid against the eye white. Preserve source paint coordinates and test a dedicated bake UV at the same resolution. For a local rebake on an unchanged layout, measure changes outside the repair and padding per channel. Recheck highlights under a reversed key even if base color matches.
+
 - If two separately aligned paintings double a feature, compare the new sculpt with its native color and test a single registered donor. Preserve the donor outside the affected region. Check a distinctive marking from another angle, especially if it extends beyond the landmarks used for registration.
 - If dark spots appear after joining surfaces, compare clay with unlit color. Fit a physical gap first. When clay is clean, inspect bake rays and transfer compatible donor samples by surface position and normal. Match edge depth, normals and pigment under a second light.
 - Protect boundaries in the projection. Select donors from inside each visible region and fill UV gutters with that region's color. A projecting part may need its own chart and an occlusion mask on the receiving surface. Check for background color on grazing edges and bands caused by repeatedly sampling a clamped border.

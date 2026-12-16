@@ -10,6 +10,10 @@ For an angular feature, trace where the silhouette changes direction. Place the 
 
 ## A feature loses its expression or shape
 
+Register portraits at landmarks outside the edit. Compare brow, eye, nose base, lip and chin heights. Measure smile width and opening separately. Inspect iris coverage and visible eye white through glasses or shadow, then turn both ways to check the far eye and mouth corner. If a lid looks pinched, inspect the triangles at its corner in clay and the end of the lash in unlit paint. A folded rim and an overextended stroke can look alike.
+
+When one revision overshoots a feature and the next flattens it, keep the version with the better surrounding fit. Recover only the missing relief along the local depth direction. Use corresponding vertices after verifying topology and coordinate space, or measure matching cross-sections. For a brow, taper the restored depth toward both corners and anchor the lid. Check the edge shadow in clay, eye opening in profile and expression at portrait scale.
+
 For swept hair, trace a prominent lock from its root through its highest point to the tip. Check the lift at the crown in three-quarter view. Behind the ear, compare the scalp, the underside of the lock and its outer contour at several heights in profile. Where the drawing closes the gap, fit the underside there, then check from behind that the tip still overlaps the next lock.
 
 Choose landmarks that carry this character's likeness. When an eyelid hides too much of the eye, check its thickness and where its ends meet the surrounding surface. For a smile, compare the mouth corner, lip roll and opening at bust scale and in profile. If adjacent facial hair merges with the lip, check the two contours separately. For a bent digit that looks pointed, inspect thickness across the joint and orient each cross-section along the digit.
