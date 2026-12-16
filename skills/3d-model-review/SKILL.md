@@ -36,3 +36,5 @@ Judge the revision at its intended viewing distance and at the angle that expose
 ## Check the fit in motion
 
 Choose a pose that separates parts that touch at rest. Follow both ends of a strap or cloth edge as the joint bends. Watch which surface each end travels with and whether the neighboring panel stretches. Save the clip, frame or timestamp, and camera so the revision can be judged at the exact point where the fit failed.
+
+When the symptom follows a playable route or only appears in the runtime scene, use [Focused Game Playtest Audits](../game-playtest-audits/SKILL.md) to record the build, route and observable evidence. Use its technique index in review mode when the comparison needs to isolate a scene or rendering decision.
