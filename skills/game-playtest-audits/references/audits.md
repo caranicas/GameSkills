@@ -16,6 +16,15 @@ For timing claims, use synchronized input and output timestamps where available.
 
 If a second press arrives before a response, report the bounds and leave attribution open. For a comparison that needs to attribute the response, replay one press per reset trial with the same observation window.
 
+## Compare a replacement route
+
+1. List the player outcomes each route must support. While both paths exist, run the original and replacement on the same build with separate copies of the same starting profile. If that is impossible, record the two revisions and any untested steps.
+2. Start at the normal player entry. Record the active screen, offered action, input target and resulting state. For an edit, verify the same record changed, try backing out with an unsaved change, and reopen in a fresh process to check what persisted.
+3. Exercise a transition that could hide or redirect input. Compare the target before and after opening a panel, resizing or returning from inspection. Record visibility, focus or pointer reachability, and the accepted action separately. Keep the first failed attempt even if retry succeeds.
+4. After removal, repeat the supported route on the delivered build. Record any coverage gaps alongside the passing steps.
+
+For example, a shortcut that opens a loadout editor can verify editing. To verify menu entry, start from the main menu and follow the visible choices. If a test then starts a match through a service call, the player-facing Start button still needs a separate check.
+
 ## Report a review
 
 Start each finding with the symptom, normal entry point and evidence. Name the likely candidate changes and the shortest matched comparison that could distinguish them. Hold state and capture settings fixed, take a baseline, change the smallest relevant variable and replay the route through the adjacent state. Record the expected improvement, regression to watch for, and estimate the relevant authoring, runtime, memory, input, accessibility or maintenance cost.
