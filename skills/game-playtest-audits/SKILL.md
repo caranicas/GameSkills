@@ -11,6 +11,8 @@ Pick the requested audits from the [audit procedures](references/audits.md). Mat
 
 When a screen or control is being replaced, use the [replacement route comparison](references/audits.md#compare-a-replacement-route). Name the entry point and active screen in each result. Identify any step supplied by a shortcut, fixture or direct service call.
 
+For font families or sizes, use [interface typography](../interface-typography/SKILL.md) to group text by role and compare existing steps at the player viewport.
+
 - **Measurements mode** reports the route, observations, counts, units and coverage. Keep cause, design judgments, fixes and estimates out of the report.
 - **Review mode** starts with the same evidence, then maps each material symptom to plausible candidates, a cheap comparison that can distinguish them, and cost. State the outcome that would support each candidate, classify untested candidates as hypotheses and distinguish estimated costs from measured ones. For rendering or broader quality symptoms, select relevant rows from the [technique index](references/technique-index.md).
 

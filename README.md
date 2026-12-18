@@ -7,6 +7,7 @@ GameSkills is a workshop for game art and Unreal experiments. Open [IdeaLab](unr
 | Task | Skill |
 | --- | --- |
 | Start a game's documentation or organize an existing project's scattered sources | [Game Docs Setup and Retrofit](skills/game-docs-setup-and-retrofit/SKILL.md) |
+| Choose interface fonts, consolidate type sizes, or justify a new step | [Interface typography](skills/interface-typography/SKILL.md) |
 | Measure a repeatable player route or review a specific symptom and compare candidates | [Focused Game Playtest Audits](skills/game-playtest-audits/SKILL.md) |
 | Look up rendering or game quality techniques by an observed symptom | [Rendering and quality technique index](skills/game-playtest-audits/references/technique-index.md) |
 

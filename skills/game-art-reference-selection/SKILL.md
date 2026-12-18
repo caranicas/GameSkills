@@ -18,6 +18,8 @@ For each pass, record the editable source, selected reference, and evidence for 
 
 The [example gallery](../../examples/README.md) pairs the original construction drawings with editable models, fitted props and animated exports.
 
+For game interface typography, use [interface typography](../interface-typography/SKILL.md) to map approved text treatments to shared roles and evaluate any proposed new family or step.
+
 ## Check the turnaround
 
 For a new full figure, look for a [seven-view construction sheet](../character-sculpt-review/references/seven-views.md) in one pose. Verify facing directions against the parting, glove or another asymmetric landmark. A duplicate profile can leave one side undocumented. Record any substitute drawing and its slot. Keep an approved partial sheet usable by marking the missing directions.
