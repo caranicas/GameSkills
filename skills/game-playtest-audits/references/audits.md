@@ -25,6 +25,14 @@ If a second press arrives before a response, report the bounds and leave attribu
 
 For example, a shortcut that opens a loadout editor can verify editing. To verify menu entry, start from the main menu and follow the visible choices. If a test then starts a match through a service call, the player-facing Start button still needs a separate check.
 
+## Compare the packaged game to an approved comp
+
+1. Pin the approved image and the decision it represents. Identify which parts specify layout and art direction, which depict an existing asset, and which are example data. Record the actual runtime asset paths for depicted game objects. Check the project's [art reference selection](../../game-art-reference-selection/SKILL.md) before treating an illustration as a production asset.
+2. Follow the normal packaged player route to a state comparable to the comp. Match viewport size, framing, selection and the open panel. Save the full frame, then crop details such as title, row rules, corners, labels and selected states as needed. Repeat at the smallest supported size with real long labels and busy content.
+3. Check that existing characters, cards, and props are the production assets for that scene or print. Check original art layers at their rendered size and verify that labels, states and interactive controls update independently of the art.
+4. For a physical interface, compare fixed landmarks across the room and interaction cameras. Check prop scale, attachment points, surface contact and shadows. Exercise the interaction and return before judging a single still as evidence of continuity.
+5. Record the reference revision, packaged build, route, capture conditions, meaningful visual discrepancies, and supported input exercised. Keep visual fidelity, functional behavior and owner approval as separate results. An accepted visual departure can replace the target once recorded with the feature decision.
+
 ## Report a review
 
 Start each finding with the symptom, normal entry point and evidence. Name the likely candidate changes and the shortest matched comparison that could distinguish them. Hold state and capture settings fixed, take a baseline, change the smallest relevant variable and replay the route through the adjacent state. Record the expected improvement, regression to watch for, and estimate the relevant authoring, runtime, memory, input, accessibility or maintenance cost.

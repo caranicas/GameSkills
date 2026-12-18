@@ -1,6 +1,6 @@
 ---
 name: game-art-reference-selection
-description: Select design references, editable sources and review checkpoints for game characters, equipment, props, environments and animated effects.
+description: Select game art references and use approved screen comps and production assets to author player-facing visuals.
 ---
 
 # Game art reference selection
@@ -17,6 +17,14 @@ Match each reference to a decision. Concept art can establish identity and palet
 For each pass, record the editable source, selected reference, and evidence for the decision. Keep trial renders in the project's scratch area. At handoff, record the specific export and revision imported by the engine. Use [3D model review](../3d-model-review/SKILL.md) to isolate a defect in form, paint or light.
 
 The [example gallery](../../examples/README.md) pairs the original construction drawings with editable models, fitted props and animated exports.
+
+## Implement an approved screen comp
+
+Use the approved image as the construction reference for the screen. Lay out the actual header, list, detail area, art, and actions at the comp's relative positions and sizes. Build the depicted panel silhouettes, border weights, dividers, type hierarchy, and controls. Use the project's default style for details the comp leaves unspecified. Keep the content and controls live so list length, labels, focus and selection come from the game.
+
+Use [interface typography](../interface-typography/SKILL.md) to map the comp's text to existing type roles and check any proposed new family or size step.
+
+Identify the visible art layers before creating assets. When the comp depicts a specific game object, use its production mesh, materials or exact image. Match the reference's placement, framing and lighting with that asset. Author any missing standalone artwork, including with image generation where it suits the art. Keep decorative layers separate from text and input. Verify the implemented details in the [packaged comparison](../game-playtest-audits/references/audits.md#compare-the-packaged-game-to-an-approved-comp).
 
 ## Check the turnaround
 
