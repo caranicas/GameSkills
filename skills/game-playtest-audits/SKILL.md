@@ -7,6 +7,8 @@ description: Measure or review a focused game playtest route for replacement cov
 
 Follow the game repository's maintained launch, input and reset instructions. Choose a route that reaches the reported state and one adjacent state or recovery path when it can distinguish the symptom. Record the build, platform, device, settings, starting profile or save, numbered inputs, expected checkpoint with its source, observed checkpoint and evidence locations. Mark inaccessible steps and any simulated input. Compare runs from the same state and show relevant changes in capture conditions.
 
+Use the engine's normal play or game mode for internal playtests and focused checks on affected routes. Routine source pushes and merges use the project's source and Editor checks. Use a suitable existing package when an approved check depends on standalone behavior, such as cooked asset loading or installer startup. Create a new package only for a requested standalone deliverable or when the project's release rules explicitly authorize one for that check. Record the tested revision and launch mode so each claim reflects the environment exercised.
+
 Pick the requested audits from the [audit procedures](references/audits.md). Match claims to evidence and scope, including the number of runs and coverage gaps. If the project lacks launch or route documentation, use [Game Docs Setup and Retrofit](../game-docs-setup-and-retrofit/SKILL.md) when asked to establish it.
 
 When a screen or control is being replaced, use the [replacement route comparison](references/audits.md#compare-a-replacement-route). Name the entry point and active screen in each result. Identify any step supplied by a shortcut, fixture or direct service call.
@@ -14,6 +16,6 @@ When a screen or control is being replaced, use the [replacement route compariso
 - **Measurements mode** reports the route, observations, counts, units and coverage. Keep cause, design judgments, fixes and estimates out of the report.
 - **Review mode** starts with the same evidence, then maps each material symptom to plausible candidates, a cheap comparison that can distinguish them, and cost. State the outcome that would support each candidate, classify untested candidates as hypotheses and distinguish estimated costs from measured ones. For rendering or broader quality symptoms, select relevant rows from the [technique index](references/technique-index.md).
 
-Use the [approved comp comparison](references/audits.md#compare-the-packaged-game-to-an-approved-comp) when checking fidelity through a playable route. BrainFactory's `game-ui-review` skill covers UI authoring, Unreal widget review and capture helpers when available.
+Use the [approved comp comparison](references/audits.md#compare-the-playable-game-to-an-approved-comp) when checking fidelity through a playable route. BrainFactory's `game-ui-review` skill covers UI authoring, Unreal widget review and capture helpers when available.
 
 For an audit of font families or sizes, use [interface typography](../interface-typography/SKILL.md) to inventory rendering paths, group text by role and compare the existing size steps at the player viewport.

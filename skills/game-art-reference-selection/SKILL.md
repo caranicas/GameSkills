@@ -24,7 +24,7 @@ Use the approved image as the construction reference for the screen. Lay out the
 
 Use [interface typography](../interface-typography/SKILL.md) to map the comp's text to existing type roles and check any proposed new family or size step.
 
-Identify the visible art layers before creating assets. When the comp depicts a specific game object, use its production mesh, materials or exact image. Match the reference's placement, framing and lighting with that asset. Author any missing standalone artwork, including with image generation where it suits the art. Keep decorative layers separate from text and input. Verify the implemented details in the [packaged comparison](../game-playtest-audits/references/audits.md#compare-the-packaged-game-to-an-approved-comp).
+Identify the visible art layers before creating assets. When the comp depicts a specific game object, use its production mesh, materials or exact image. Match the reference's placement, framing and lighting with that asset. Author any missing standalone artwork, including with image generation where it suits the art. Keep decorative layers separate from text and input. Verify the implemented details in the [playable comparison](../game-playtest-audits/references/audits.md#compare-the-playable-game-to-an-approved-comp).
 
 ## Check the turnaround
 
