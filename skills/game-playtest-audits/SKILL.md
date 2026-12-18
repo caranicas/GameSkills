@@ -18,4 +18,4 @@ When a screen or control is being replaced, use the [replacement route compariso
 
 Use the [approved comp comparison](references/audits.md#compare-the-playable-game-to-an-approved-comp) when checking fidelity through a playable route. BrainFactory's `game-ui-review` skill covers UI authoring, Unreal widget review and capture helpers when available.
 
-For an audit of font families or sizes, use [interface typography](../interface-typography/SKILL.md) to inventory rendering paths, group text by role and compare the existing size steps at the player viewport.
+Use [playable typography review](references/audits.md#review-playable-typography) for font, size and legibility checks. Use [Unreal effects review](references/unreal-effects.md) for visual behavior, transitions and cost evidence in Play. During self-review, repeat the affected route after correcting a finding.

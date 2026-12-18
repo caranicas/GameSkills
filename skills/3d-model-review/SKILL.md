@@ -29,6 +29,8 @@ Capture the previous model and revision from the same camera with matched light,
 
 For a suspected false shadow, compare grayscale values in the affected patch and on an adjoining plane of the same material. Balanced light helps when the key favors one side. Return to color and inspect the actual edge for a hue or saturation shift even when the values agree.
 
+For character paint, UV projection and bakes, use [character surface review](references/character-surfaces.md).
+
 ## Recheck the finish on the new shape
 
 Choose how to build a detail by what it contributes at the intended scale. Use geometry where the detail breaks the outline, opens a gap or casts a distinct contact shadow. For a shallow relief or a flush marking, test a normal map or local pigment on the supporting surface. When projecting from reference art, mask overlapping parts and rotate away from the projection camera to inspect the result.

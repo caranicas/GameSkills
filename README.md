@@ -2,6 +2,8 @@
 
 GameSkills is a workshop for game art and Unreal experiments. Open [IdeaLab](unreal/IdeaLab/IdeaLab.uproject) in Unreal Engine 5.8 and press **Play** to inspect Wick, Bram and Tansy together in the checkerboard character room.
 
+Use the [contributor guidance](AGENTS.md) to choose a first-pass workflow, run the scoped self-review and review the committed change.
+
 ## Game documentation and playtesting
 
 | Task | Skill |
@@ -9,6 +11,7 @@ GameSkills is a workshop for game art and Unreal experiments. Open [IdeaLab](unr
 | Start a game's documentation or organize an existing project's scattered sources | [Game Docs Setup and Retrofit](skills/game-docs-setup-and-retrofit/SKILL.md) |
 | Build a playable screen from its approved comp and source its visible artwork | [Implement an approved screen comp](skills/game-art-reference-selection/SKILL.md#implement-an-approved-screen-comp) |
 | Choose interface fonts, consolidate type sizes, or justify a new step | [Interface typography](skills/interface-typography/SKILL.md) |
+| Check typography or compare the playable screen with its approved comp | [Playtest review procedures](skills/game-playtest-audits/references/audits.md) |
 | Measure a repeatable player route or review a specific symptom and compare candidates | [Focused Game Playtest Audits](skills/game-playtest-audits/SKILL.md) |
 | Look up rendering or game quality techniques by an observed symptom | [Rendering and quality technique index](skills/game-playtest-audits/references/technique-index.md) |
 
@@ -18,7 +21,7 @@ Select a character to orbit it, play or stop one of its animations, or inspect i
 
 ## Unreal effects room
 
-Build or review [Unreal game effects](skills/unreal-game-effects/SKILL.md), including Niagara emitters, water surfaces and lava contact. The [effects room guide](unreal/README.md#standalone-effects-room) has Play controls and comparison clips. The [revised lava](unreal/lava-flow.mp4) is the approved reference for this project's molten flow.
+Build [Unreal game effects](skills/unreal-game-effects/SKILL.md), including Niagara emitters, water surfaces and lava contact. Use the [effects review](skills/game-playtest-audits/references/unreal-effects.md) to verify the result in Play. The [effects room guide](unreal/README.md#standalone-effects-room) has Play controls and comparison clips. The [revised lava](unreal/lava-flow.mp4) is the approved reference for this project's molten flow.
 
 ## Character art
 
@@ -32,7 +35,8 @@ The character studies show how to compare a model with its turnaround, judge sil
 | Diagnose a silhouette, fit or shading defect | [3D model review](skills/3d-model-review/SKILL.md) |
 | Compare seven silhouettes, find the weakest angle and replay a saved review | [Seven-view overlays](skills/character-sculpt-review/references/seven-views.md) |
 | Compare a sculpt, its clothing and worn equipment against the roster benchmark | [Character sculpt review](skills/character-sculpt-review/SKILL.md) |
-| Repair projection bleed and author painted material response | [Character surface materials](skills/character-surface-materials/SKILL.md) |
+| Author painted material response | [Character surface materials](skills/character-surface-materials/SKILL.md) |
+| Diagnose projection bleed, lost markings or export discrepancies | [Character surface review](skills/3d-model-review/references/character-surfaces.md) |
 | Author low-poly topology over a dense shape study | [Image-to-3D retopology](skills/image-to-3d-retopology/SKILL.md) |
 | Build an original character from a turnaround | [Original game character](skills/original-game-character/SKILL.md) |
 

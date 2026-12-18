@@ -25,6 +25,18 @@ If a second press arrives before a response, report the bounds and leave attribu
 
 For example, a shortcut that opens a loadout editor can verify editing. To verify menu entry, start from the main menu and follow the visible choices. If a test then starts a match through a service call, the player-facing Start button still needs a separate check.
 
+## Review playable typography
+
+Inventory the actual typeface, fallback where applicable, authored role and displayed size for live menus, HUDs, dialogs and readers. Record world text, physical prop text and lettering baked into art separately. Judge each at its intended camera or asset scale.
+
+Check hierarchy, clipping, wrapping and readability with short and long labels, the densest credible state, and ordinary and minimum supported viewports. Compare an approved layout against the reference using actual fonts and representative content. When two adjacent sizes fail, record whether changing width, spacing, weight or layout resolves the issue.
+
+### Review the eight-value budget
+
+Count distinct authored values within one property or palette family. Apply the budget to font sizes, spacing, border radii, and shades within one color family. Count a shared value once across uses. Keep computed scaling and asset palettes in their own rendering context.
+
+Flag an existing count above eight or a proposed ninth value for discussion with the owner. Show the count, the affected uses, the existing alternatives and where they fail. Compare reuse, adjustment or retirement of a shared value, and retaining the extra step. Record the agreed reason and scope before adopting the exception. [BrainFactory's shared decision rule](https://github.com/caranicas/BrainFactory/blob/c006218b6400855f87600082a7e95936252a5476/skills/design-consistency/SKILL.md#review-a-ninth-value)
+
 <a name="compare-the-packaged-game-to-an-approved-comp"></a>
 
 ## Compare the playable game to an approved comp

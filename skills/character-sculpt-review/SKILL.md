@@ -1,6 +1,6 @@
 ---
 name: character-sculpt-review
-description: Refine Blender character sculpts against their turnarounds. Use for seven-view silhouette overlays and scoring, likeness, clothing facets, worn fit and full-body review.
+description: Review saved Blender character sculpts against their turnarounds. Use for seven-view silhouette overlays and scoring, likeness, clothing facets, worn fit and full-body review.
 ---
 
 # Character sculpt review
@@ -11,23 +11,21 @@ Use the [game art reference selection guide](../game-art-reference-selection/SKI
 
 Identify the editable working sculpt, rigged or exported derivatives, original character art, owner-selected turnaround and accepted roster sculpt. Use the approved design and art direction for identity, the chosen turnaround for construction and painted detail, and the accepted roster model for the scale of planes and shading. Use each character's own art to choose the pose, proportions, silhouette, clothing and accessories. Apply a diagnostic only when a visible feature or reported defect calls for it. Put the exact filenames in the experiment log. When similarly named Blender windows disagree, inspect their on-disk paths and the reference images packed into each file.
 
-Check the turnaround itself before fitting the mesh. Check for an existing owner-selected high-detail portrait and turnaround before commissioning new art. Record which view governs each feature and which views are drafts. When the target is genuinely unresolved, settle it with the owner. Treat illustrated poses as individual drawings. Register crops with landmarks visible in both images and preserve aspect ratio. If a side illustration shows overlapping forms at different depths, match the depicted camera angle.
+Confirm which turnaround the saved model used. Use facing landmarks to check whether two nominal side views depict the same side before treating both sides as covered. Check for an existing owner-selected high-detail portrait and turnaround before commissioning new art. Record which view governs each feature and which views are drafts. When the target is genuinely unresolved, settle it with the owner. Treat illustrated poses as individual drawings. Register crops with landmarks visible in both images and preserve aspect ratio. If a side illustration shows overlapping forms at different depths, match the depicted camera angle.
 
-## Make and assess a pass
+## Assess a saved pass
 
-For full-figure shape work, run the [seven-view overlay and stopping check](references/seven-views.md) at blockout and after each shape pass. For a local correction, keep the original full figure alongside the detail crop. A high overlap can hide a lost smile, changed gaze or broken grip.
+Use [original game character](../original-game-character/SKILL.md#refine-a-scoped-feature) for the revision procedure. Start the review with its visible prediction and protected landmarks.
 
-1. Pick the feature that most affects recognition at portrait or figure size. State one visible prediction and identify the facial or costume landmarks that should retain their shape.
-2. Save a candidate in item scratch from the last kept file. Isolate one change or a coupled group. Include neighboring geometry when it controls the same visible edge or expression. Capture an intermediate if it will explain which part helped.
-3. For facial passes, compare the turnaround, previous sculpt and revision in grayscale at portrait size. Follow the shadow from the cheek around the chin and into the throat in both profiles. Inspect any groove that interrupts the broad turn in the drawing. For every character, give the clothing its own faceting pass. Compare the major folds and fabric planes in clay and studio light at full-figure scale. Review the side and rear when an attachment moves. The [character comparison tool](references/review-tool.md) handles saved Blender files in the background.
-4. For a requested two-pass self-review, inspect the first save against the art, identify a specific gain and regression, and carry that decision into the second pass. Keep both saves and matched renders in scratch until the review decision. Include an uncropped portrait or crown-to-sole view alongside the close-up. A local file link is useful for the editable source. Record the source, candidate, prediction, observed gain or regression, keep/revise/discard decision and image path. If the owner accepts one region and rejects another, record both decisions and use the accepted region as the baseline for the next edit. Match the new comparison to the view where the owner saw the problem. When a trial mesh change introduces a crease or breaks an expression, isolate it against the previous geometry with the same paint and light. Revert the trial if the original surface carries the intended expression more clearly.
-5. Reconsider the starting mesh when consecutive corrections move the defect elsewhere. If overlapping parts repeatedly expose each other, compare a continuous replacement for the affected region while preserving the rest of the sculpt. Keep a side-by-side baseline if starting fresh.
+1. For full-figure changes, run the [seven-view overlay and stopping check](references/seven-views.md) at blockout and after each shape pass. For a local change, keep the original full figure beside the detail crop. A high overlap can hide a lost smile, changed gaze or broken grip.
+2. For facial changes, compare the turnaround, previous sculpt and saved revision in grayscale at portrait size. Follow the cheek shadow around the chin into the throat in both profiles. A secondary edge that runs past its intended endpoint can cut a groove beside the mouth. Check the lit three-quarter view against the drawing. Compare major clothing folds and planes in clay and studio light at full-figure scale. Review the side and rear when an attachment moves. The [character comparison tool](references/review-tool.md) handles saved Blender files.
+3. Inspect an outline or concealed attachment in profile and from behind. A strap that meets a bag in front can end in midair in back. Use clay when paint hides the join. Check clothing revealed by a prop against the unobstructed drawings.
+4. Record a gain or regression, its evidence, and the keep or revise decision. If a crease or lost expression appears, compare against the previous geometry with paint and lighting fixed. If repeated corrections move the defect instead of resolving it, compare a local continuous replacement with the last sound baseline.
+5. For self-review, carry the observed issue into a correction pass and repeat the affected views. For a requested review, report the findings with the full frame and a readable crop. When the owner accepts one region and rejects another, record both and use the accepted region as the next baseline.
 
 ### Character review deliverables
 
 For a batch, compare each figure with its own baseline. After a deformation check for flipped or collapsed faces, changed normals and movement outside the selected region. Keep the best visually sound revision per figure. Identify which received local fixes, broader revisions or no change. Label the sculpt and the mesh and clip used in any motion preview separately when their revisions differ.
-
-For a stylized face, trace the few plane changes still visible at portrait size. Mark where the longest cheek or jaw edge begins and ends. Let secondary edges taper before they cut a groove beside the mouth. Check the lit three-quarter view and both profiles against the character's drawing.
 
 Lead each review with an uncropped crown-to-sole front comparison. Put the character's turnaround on the left, the immediately preceding checkpoint in the middle and the saved revision on the right. Match scale, camera, exposure and ground line across the sculpt renders. Leave a small margin above the hair and below the shoes.
 
@@ -35,7 +33,7 @@ Follow with matched front, three-quarter and profile portraits. Include the oppo
 
 Use the [sculpt diagnostics](references/sculpt-diagnostics.md) to choose a test for the observed symptom. [Bram’s smile study](../../examples/bram/smile-clay.jpg) shows the same expression in front, three-quarter and profile clay views.
 
-When painted facial detail makes a sculpt look strange, compare the neutral-clay head and a height-aligned silhouette with the drawing before judging shape. Use the [character surface material workflow](../character-surface-materials/SKILL.md) for UV authoring, texture repairs and paired unlit and relit checks. Record geometry and surface judgments separately if their quality differs.
+When painted facial detail makes a sculpt look strange, compare the neutral-clay head and a height-aligned silhouette with the drawing before judging shape. Use the [character surface review](../3d-model-review/references/character-surfaces.md) for paired unlit and relit checks. Record geometry and surface judgments separately if their quality differs.
 
 ## Review wearable equipment on the roster
 
@@ -45,9 +43,9 @@ For closed gloves or footwear, inspect the silhouette with the underlying hands 
 
 When assembling a fit scene from an existing Blender file, list the dressed meshes in its active view layer first. Appending every datablock with a matching name can also bring in orphaned or superseded parts. Use the verified scene membership for the comparison and any visibility mask.
 
-## Plan the runtime derivative
+## Review the runtime derivative
 
-For game-bound models, establish the intended on-screen size, closest inspection view and simultaneous character count before adding detail. Record the selected figure's evaluated triangles, material regions and image usage; exclude reference meshes, hidden studies and the render stage. Keep the editable sculpt as the visual source. Use a separate derivative to test material consolidation, export topology and LODs without disturbing accepted features. Do not treat a low triangle count as proof of low runtime cost.
+Evaluate triangles, material regions and image usage at the intended on-screen size and simultaneous character count. Count the selected figure without reference meshes, hidden studies and the render stage. Compare the runtime derivative with the editable sculpt. Use runtime evidence for performance claims.
 
 For an animated character, reproduce an in-game pose that strains the edited area. Record the clip, frame and camera alongside the rest pose. Use the [runtime delivery checks](references/runtime-delivery.md) to trace a deformation through the exported mesh and review performance at handoff.
 

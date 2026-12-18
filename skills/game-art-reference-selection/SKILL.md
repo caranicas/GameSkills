@@ -28,7 +28,7 @@ Identify the visible art layers before creating assets. When the comp depicts a 
 
 ## Check the turnaround
 
-For a new full figure, look for a [seven-view construction sheet](../character-sculpt-review/references/seven-views.md) in one pose. Verify facing directions against the parting, glove or another asymmetric landmark. A duplicate profile can leave one side undocumented. Record any substitute drawing and its slot. Keep an approved partial sheet usable by marking the missing directions.
+For a new full figure, look for a [seven-view construction sheet](../character-sculpt-review/references/seven-views.md) in one pose. Verify facing directions against the parting, glove or another asymmetric landmark. Record any substitute drawing and its slot. Keep an approved partial sheet usable by marking the missing directions.
 
 For [Bram](../../examples/bram/README.md), the pie-carry drawing governs silhouette and grip. The empty-handed drawing resolves hidden clothing. Swapping the latter into an overlap measurement would count the different arm pose and missing pie as sculpt errors.
 
