@@ -21,6 +21,8 @@ Use the project's existing documentation home and naming conventions. Add one en
 
 When a route changes, update its current entry point, prerequisites and return path together. Link the [replacement comparison](../game-playtest-audits/references/audits.md#compare-a-replacement-route) and keep earlier evidence attached to the screen and revision it exercised.
 
+## Verify the handoff
+
 Before handing off, follow the index from a fresh reader's starting point. Check the links, the source behind each essential decision, and the route's prerequisites, first action and expected result. Mark steps that could only be checked against documentation. Keep owner decisions, observed behavior, proposals and open questions identifiable even when they share a page.
 
 Use the [example applications](references/examples.md) to check how the two paths handle missing and conflicting evidence. For an actual route audit, use [Focused Game Playtest Audits](../game-playtest-audits/SKILL.md).

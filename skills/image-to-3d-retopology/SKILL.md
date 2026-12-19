@@ -9,4 +9,4 @@ Choose the character's construction view for each region. Preserve the dense stu
 
 Build the head, torso/arms and legs around their intended deformations. Place loops for eyes, lips, jaw, shoulder, elbow, knee and ankle before projecting vertices onto the hidden study. For a modular character, place the module seams around the intended deformation and attachment points. Use the receiving game's budget.
 
-Compare wireframe and clay against the drawings, UV the kept topology, and bake the required material inputs. Repair pigment where the source introduced a seam or shadow. Test the shared skeleton at the module boundaries in a squat, arm raise and cross-legged pose. Record the exact derivative imported for review.
+Compare wireframe and clay against the construction drawings with [model review](../3d-model-review/SKILL.md) before preparing UVs and baking. UV the kept topology and bake the required material inputs. Paint the intended surface across seams and shadowed regions. Use the [runtime handoff checks](../character-sculpt-review/references/runtime-delivery.md#check-movement-and-export-at-handoff) on the exact imported derivative.
