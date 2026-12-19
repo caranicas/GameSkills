@@ -13,7 +13,7 @@ For a subtle optical feature, compare the same paused frame with the feature ena
 Freeze a frame to check shape and shading, then replay the transition. A straight cut across a glowing stream usually belongs to the mesh outline. A highlight that ignores a moving light belongs to the material. A convincing puff following a rigid diagonal path belongs to particle motion. A plume that persists at the old contact point belongs to interaction state. Change the layer responsible and repeat the same shot.
 
 - If a launch disappears on the first capture, let materials finish compiling and replay from a fresh start before judging brightness.
-- Follow a spreading fire front around a gap and confirm an isolated patch stays unlit. Shut the source off and watch existing smoke finish.
+- If a spreading fire front advances in a straight line, inspect ignition arrival times across the surface. Follow the front around a gap and confirm an isolated patch stays unlit. Shut the source off and watch existing smoke finish.
 - Inspect both launches of a replayable burst at playback speed. For a beam, compare a bright frame, a dark frame and smoke beyond its endpoints.
 
 ## Water and contact

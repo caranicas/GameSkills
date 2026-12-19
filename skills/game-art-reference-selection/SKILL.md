@@ -9,7 +9,7 @@ Match each reference to a decision. Concept art can establish identity and palet
 
 | Asset | What to compare |
 | --- | --- |
-| Character | Register the silhouette and facial landmarks against the character's own turnaround. Use [character sculpt review](../character-sculpt-review/SKILL.md) for the form and [character surface materials](../character-surface-materials/SKILL.md) for pigment and shading. |
+| Character | Register the silhouette and facial landmarks against the character's own turnaround. Use [character sculpt review](../character-sculpt-review/SKILL.md) for the form and [character surface review](../3d-model-review/references/character-surfaces.md) for pigment and shading. |
 | Equipment | Compare the defining parts at game scale. Mount wearable pieces on the dressed character and inspect the attachments and clearance from both sides. |
 | Environment or tabletop prop | Check the surface at the player camera's distance. Tie material repeats to physical dimensions so narrow trim and broad panels retain a consistent scale. |
 | Animated effect | Select a clip that shows the behavior being judged. For contact, find frames before, during and after separation. Pair the clip with the editable mesh, material or emitter that owns the visible change. Record which revision the owner accepted. |
