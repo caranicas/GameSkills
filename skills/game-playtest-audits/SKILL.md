@@ -1,6 +1,6 @@
 ---
 name: game-playtest-audits
-description: Measure or review a focused game playtest route for replacement coverage, control concurrency, reading load, UI consistency, text density, motion, value separation or missed input. Use when a request asks for a reproducible audit or a comparison tied to a visible or playable symptom.
+description: Measure or review a focused game playtest route for replacement coverage, control concurrency, reading load, UI consistency, text density, motion, value separation, missed input or a performance change. Use when a request asks for a reproducible audit or a comparison tied to a visible or playable symptom.
 ---
 
 # Focused Game Playtest Audits
@@ -18,4 +18,4 @@ When a screen or control is being replaced, use the [replacement route compariso
 
 Use the [approved comp comparison](references/audits.md#compare-the-playable-game-to-an-approved-comp) when checking fidelity through a playable route. BrainFactory's `game-ui-review` skill covers UI authoring, Unreal widget review and capture helpers when available.
 
-Use [playable typography review](references/audits.md#review-playable-typography) for font, size and legibility checks. Use [Unreal effects review](references/unreal-effects.md) for visual behavior, transitions and cost evidence in Play. During self-review, repeat the affected route after correcting a finding.
+Use [playable typography review](references/audits.md#review-playable-typography) for font, size and legibility checks. Use [Unreal effects review](references/unreal-effects.md) for visual behavior, transitions and cost evidence in Play. Use the [performance comparison](references/performance-comparison.md) to check a load-time, frame-time or memory change and its visual parity. During self-review, repeat the affected route after correcting a finding.

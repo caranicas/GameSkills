@@ -12,6 +12,7 @@
 | Screen, typography or input route | [Focused game playtest audits](skills/game-playtest-audits/SKILL.md) through the normal player route |
 | Unreal effect | [Unreal effects review](skills/game-playtest-audits/references/unreal-effects.md) in Play |
 | Unreal project setup | [Unreal project setup handoff check](skills/unreal-project-setup/SKILL.md#verify-the-handoff), plus BrainFactory's `unreal-cpp-standards` and `unreal-shipping-readiness` audits when available |
+| Unreal speed pass | [Performance comparison](skills/game-playtest-audits/references/performance-comparison.md) with interleaved runs and visual parity |
 | Unreal audio and music setup | [Unreal audio handoff check](skills/unreal-audio-setup/SKILL.md#verify-the-handoff) in headless tests and Play |
 | Project documentation | [Game docs handoff check](skills/game-docs-setup-and-retrofit/SKILL.md#verify-the-handoff) |
 
