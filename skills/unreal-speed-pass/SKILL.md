@@ -30,12 +30,12 @@ Keep each fix in its own commit with its scope numbers so a regression can be tr
 
 - Atlas small repeated UI pieces, such as glyphs, icons and frame corners, so one texture serves many draws.
 - Keep large illustrations, such as card faces, as individual cooked textures with mips. Atlasing them defeats per-texture streaming and mip selection, bleeds neighbors at lower mips and keeps a whole sheet resident to show one card.
-- Replace runtime PNG decode into transient textures with cooked assets where possible. Runtime decode costs CPU at screen entry and 4 bytes per pixel without mips.
+- Measure runtime PNG decode into transient textures before changing it. It costs CPU at screen entry and 4 bytes per pixel without mips. First consider moving the decode off the game thread, which needs no asset change. Convert to cooked assets when a packaged measurement shows the decode cost is material.
 - Before converting, find code that reads texture pixels on the CPU, such as composition or background decode. A packaged build cannot read cooked, compressed platform data that way, so those consumers need their own path.
 
 ## Load-time claims
 
-Editor `-game` load timings do not predict cooked builds. Uncooked package reads and synchronous `LoadObject` calls can dominate the Editor number and largely disappear after cooking. Use Editor timings to compare before and after on the same machine. A claim about packaged load time needs a Development package, built only when the project's release rules allow it.
+Editor `-game` load timings do not predict cooked builds. Uncooked package reads and synchronous `LoadObject` calls can dominate the Editor number, and a cooked build can differ substantially. Use Editor timings to compare before and after on the same machine, and measure the package before deciding a load-time fix. A claim about packaged load time needs a Development package, built only when the project's release rules allow it.
 
 ## Verify the handoff
 
