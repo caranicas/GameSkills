@@ -7,8 +7,8 @@ These two tabletop fixtures use fictional project inputs to illustrate greenfiel
 **Inputs.** A new Unreal Engine 5.8 coastal stealth game needs exploration and alert music with smooth bar-synced intensity changes, a continuous rain ambience bed, dialogue ducking, and a pause menu that muffles music and ambience.
 
 **Walkthrough.** Follow the **New project** path:
-1. Author `SC_Master` / `SM_Master` and child buses `Music`, `Ambience`, `SFX`, `UI`, and `Voice`; wire defaults in `Config/DefaultEngine.ini` and enable `PlayWhenSilent` on looping music and rain assets.
-2. Enable `AudioModulation`, `MetaSounds`, and `Quartz`. Drive user sliders, dialogue ducking, and the pause low-pass Submix Effect Chain through `CB_*` / `CBM_*` Control Bus Mixes—leaving component volumes untouched to avoid double attenuation.
+1. Author `SC_Master` / `SMX_Master` and child buses `Music`, `Ambience`, `SFX`, `UI`, and `Voice`; wire defaults in `Config/DefaultEngine.ini` and enable `PlayWhenSilent` on looping music and rain assets.
+2. Enable `AudioModulation` (alongside the built-in `Metasound` plugin and `AudioMixer` Quartz clock). Drive user sliders and dialogue ducking via `USoundSubmix` volume modulation and pause muffling via `USoundClass` `LowpassModulationDestination` through `CB_*` / `CBM_*` Control Bus Mixes—leaving component volumes untouched to avoid double attenuation.
 3. Author a MetaSound Source (`MS_BayExploration`) exposing `Intensity` and `PauseMuffle` inputs, quantized via Quartz for alert-state switches, and register all cues in `DA_AudioManifest` (`FGameplayTag` -> `TSoftObjectPtr<USoundBase>`).
 4. Put zone/alert/overlay resolution in a pure presentation Music Director backed by a narrow transport interface. Run headless director tests for alert escalation, pause muffle, and unmute recovery, then confirm live transitions and sliders in PIE.
 

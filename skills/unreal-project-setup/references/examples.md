@@ -8,7 +8,7 @@ These two tabletop fixtures use fictional project inputs. Compare the chosen pat
 
 **Walkthrough.** Follow the **New project** path:
 1. Split modules into `LanternHarborCore` (pure tide/state logic, no `UWorld`), `LanternHarbor` (Runtime), `LanternHarborEditor` (Editor), and `LanternHarborTests` (DeveloperTool). Apply BrainFactory's `unreal-cpp-standards` baseline (`.Target.cs` latest settings, `.clang-format`, `.editorconfig`, `DataValidation`, subsystem logs).
-2. Enable `EnhancedInput`, `CommonUI`, `AudioModulation`, `MetaSounds`, and `DataValidation` in `LanternHarbor.uproject`. Place tide/audio/save coordinators in `UGameInstanceSubsystem` and settings in `UGameUserSettings`.
+2. Enable `CommonUI` and `AudioModulation` alongside the built-in `EnhancedInput`, `Metasound`, and `DataValidation` plugins in `LanternHarbor.uproject`. Place tide/audio/save coordinators in `UGameInstanceSubsystem` and settings in `UGameUserSettings`.
 3. Follow [Unreal audio setup](../../unreal-audio-setup/SKILL.md) for the Sound Class / Submix tree, Control Bus Mixes, and `UPrimaryDataAsset` cue manifest, and [UI and input shell](ui-and-input-shell.md) for `IMC_Gameplay` / `IMC_Modal` and CommonUI stack focus rules.
 4. Add headless tide tests, a startup map automation check, and a `Development` + `Shipping` compile check before feature work scales. Record the module map, plugins, and smoke commands in the docs index via [Game Docs Setup and Retrofit](../../game-docs-setup-and-retrofit/SKILL.md).
 

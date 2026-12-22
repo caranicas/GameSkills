@@ -11,5 +11,5 @@ Wire fast headless checks, Unreal Automation tests, and an early `Shipping` targ
 ## PIE first, Shipping gate early
 
 - Use Play in Editor for routine internal verification and playtests; build standalone packages only when a test depends on cooked startup or an authorized release milestone.
-- Compile `-Target Game -Configuration Shipping` early and periodically alongside `Development` (and run BrainFactory's `unreal-shipping-readiness` audit when available) so `WITH_DEV_AUTOMATION_TESTS=0`, `UE_BUILD_SHIPPING=1`, `DO_CHECK=0` fallbacks, and `MapsToCook` / `DirectoriesToAlwaysCook` coverage stay green from the start.
+- Compile the `Game` target in `Shipping` configuration (for example `Build.bat <Game> Win64 Shipping <Project>.uproject`) early and periodically alongside `Development` (and run BrainFactory's `unreal-shipping-readiness` audit when available) so `WITH_DEV_AUTOMATION_TESTS=0`, `UE_BUILD_SHIPPING=1`, `DO_CHECK=0` fallbacks, and `MapsToCook` / `DirectoriesToAlwaysCook` coverage stay green from the start.
 - Pair automated smoke runs with [Focused Game Playtest Audits](../../game-playtest-audits/SKILL.md) whenever visual fidelity, input concurrency, or replacement-route coverage is in scope.

@@ -20,7 +20,7 @@ When authored `USoundClass` / `USoundSubmix` assets cannot replace every cue imm
 
 - Use equal-power curves—`sin(t * pi/2)` fade-in and `cos(t * pi/2)` fade-out—across overlapping active and fading-out `UAudioComponent` voices so transitions never dip audibly in the middle.
 - Preserve non-looping reveal or phase stingers against incidental route refreshes, and shorten the follow-up loop fade-in when handing off directly after a completed stinger.
-- Apply pause/settings low-pass filtering consistently to both active music voices and any fading-out tails (until replaced by a Submix Effect Chain filter on `SM_Music`).
+- Apply pause/settings low-pass filtering consistently to both active music voices and any fading-out tails (until replaced by `USoundClass` low-pass modulation on `SC_Music` or a `USubmixEffectFilterPreset` on `SMX_Music`).
 
 ## Reserve forward-compatible seams
 
