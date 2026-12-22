@@ -15,6 +15,13 @@ Use the [contributor guidance](AGENTS.md) to choose a first-pass workflow, run t
 | Measure a repeatable player route or review a specific symptom and compare candidates | [Focused Game Playtest Audits](skills/game-playtest-audits/SKILL.md) |
 | Look up rendering or game quality techniques by an observed symptom | [Rendering and quality technique index](skills/game-playtest-audits/references/technique-index.md) |
 
+## Unreal project setup
+
+| Task | Skill |
+| --- | --- |
+| Bootstrap a new Unreal Engine 5.8 project foundation or retrofit an existing project's modules, subsystems, UI/input shell, and smoke harness | [Unreal project setup](skills/unreal-project-setup/SKILL.md) |
+| Set up an Unreal Engine 5.8 audio mix graph, adaptive music architecture, and cue manifest, or retrofit legacy playback | [Unreal audio setup](skills/unreal-audio-setup/SKILL.md) |
+
 ## Unreal character room
 
 Select a character to orbit it, play or stop one of its animations, or inspect its mesh, skeleton, materials and textures. [Room controls and asset locations](unreal/README.md)
