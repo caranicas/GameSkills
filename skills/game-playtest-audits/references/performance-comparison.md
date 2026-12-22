@@ -9,7 +9,7 @@ Use this to check a claimed speed, frame-time or memory gain, and that the chang
 3. Report the median per scope, with the round count. When every scope in a run is slower, including untouched ones, treat it as contention and rerun that round rather than reporting a regression.
 4. Report per-frame cost as a median, with spikes listed separately. An average can be dominated by a few setup frames: one desk paint averaged 12 to 15 ms while its median was 0.005 ms.
 
-Editor timings support before/after comparisons only. A packaged load-time claim needs a Development package built under the project's release rules. In one Editor run, battle start was dominated by 509 synchronous `LoadObject` calls spending 3.0 s on uncooked package summaries and 1.9 s on skeletal mesh serialization. A cooked build does not pay those costs in the same form.
+Editor timings support before/after comparisons only. A packaged load-time claim needs a Development package built under the project's release rules. In one Editor run, battle start was dominated by 509 synchronous `LoadObject` calls spending 3.0 s on uncooked package summaries and 1.9 s on skeletal mesh serialization. A cooked build can differ substantially, so measure the package before deciding a load-time fix.
 
 ## Check visual parity
 
