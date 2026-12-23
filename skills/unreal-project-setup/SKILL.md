@@ -19,7 +19,7 @@ Build on Unreal Engine 5.8 built-in systems first (`Enhanced Input`, `CommonUI`,
 5. **Build in performance from day one.** Set these defaults with the first screen. Use the [Unreal speed pass](../unreal-speed-pass/SKILL.md) to measure and diagnose later costs.
    - Add a development-only timing line at each screen entry that logs its name, milliseconds and memory delta, with a matching Insights scope. Compile it out of `Shipping`.
    - Load shared immutable data, such as catalogs and presentation documents, once per session in a `UGameInstanceSubsystem` and share it read-only. Screens read it; they do not reload it.
-   - Parse each data document once, not once per item that uses it. One project rebuilt the same 3D documents for each of 29 figures, costing 1.7 s and 497 MB.
+   - Parse each data document once, not once per item that uses it.
    - Rebuild UI and view models only when a revision or generation counter changes. Keep only genuinely time- or service-driven controls on the per-frame path.
    - Import shipped art as cooked textures with mips. Atlas only small repeated UI pieces such as glyphs, icons and frame corners. Avoid shipping loose PNGs decoded at runtime.
 6. **Record the foundation in project docs.** Add the module map, active plugins, launch/build commands, and smoke-test commands to the project index using [Game Docs Setup and Retrofit](../game-docs-setup-and-retrofit/SKILL.md).

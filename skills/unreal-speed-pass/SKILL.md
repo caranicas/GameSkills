@@ -13,7 +13,7 @@ A speed pass changes how the game reaches a result, not the result. Measure firs
 2. Add development-only timing scopes at each screen entry and major build step. Each scope writes one greppable log line with its name, elapsed milliseconds and memory delta, and opens an Insights CPU scope (`TRACE_CPUPROFILER_EVENT_SCOPE` or a CSV timing stat). Compile the helper out of `Shipping` with `#if !UE_BUILD_SHIPPING` so it costs nothing in release.
 3. Run the route and read the slowest scopes and the largest memory deltas first. Look for the same work repeated: the same document parsed per item, the same catalog loaded by several screens, or a view rebuilt every frame with unchanged inputs. Record traces with the [trace capture commands](references/trace-capture.md) when the log lines do not explain the cost.
 
-For example, in Fractured Consciousness the scopes showed one study screen rebuilding the same 3D documents for each of 29 figures (1.7 s, +497 MB) and two screens loading one immutable catalog separately.
+For example, the scopes might show an inventory screen parsing the same item file once for every slot it fills, or two menus each loading their own copy of one unchanging catalog.
 
 ## Remove repeated work
 
@@ -29,7 +29,7 @@ Keep each fix in its own commit with its scope numbers so a regression can be tr
 ## Textures and images
 
 - Atlas small repeated UI pieces, such as glyphs, icons and frame corners, so one texture serves many draws.
-- Keep large illustrations, such as card faces, as individual cooked textures with mips. Atlasing them defeats per-texture streaming and mip selection, bleeds neighbors at lower mips and keeps a whole sheet resident to show one card.
+- Keep large illustrations, such as portraits or full-screen art, as individual cooked textures with mips. Atlasing them defeats per-texture streaming and mip selection, bleeds neighbors at lower mips and keeps a whole sheet resident to show one image.
 - Measure runtime PNG decode into transient textures before changing it. It costs CPU at screen entry and 4 bytes per pixel without mips. First consider moving the decode off the game thread, which needs no asset change. Convert to cooked assets when a packaged measurement shows the decode cost is material.
 - Before converting, find code that reads texture pixels on the CPU, such as composition or background decode. A packaged build cannot read cooked, compressed platform data that way, so those consumers need their own path.
 
@@ -39,6 +39,6 @@ Editor `-game` load timings do not predict cooked builds. Uncooked package reads
 
 ## Verify the handoff
 
-1. Run the [performance comparison](../game-playtest-audits/references/performance-comparison.md): interleaved before/after runs, medians per scope, and a visual parity check against same-build noise.
+1. Run the [performance comparison](../game-playtest-audits/references/performance-comparison.md): alternating before-and-after pairs, medians per scope, and a visual parity check against same-build noise.
 2. Run the project's tests and Shipping compile gate so the timing helper and caches build out cleanly.
-3. Report each fix with its before and after medians, the number of rounds, the launch mode and the parity result.
+3. Report each fix with its before and after medians, the number of pairs, the launch mode and the parity result.
