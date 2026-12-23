@@ -16,7 +16,13 @@ Build on Unreal Engine 5.8 built-in systems first (`Enhanced Input`, `CommonUI`,
    - Set up the native bus hierarchy, mix control, adaptive music seams, and cue manifest with [Unreal audio setup](../unreal-audio-setup/SKILL.md).
    - Set up Enhanced Input layering and the UI navigation stack with the [UI and input shell](references/ui-and-input-shell.md) reference and [Interface typography](../interface-typography/SKILL.md).
    - Set up headless logic tests, Unreal Automation tests, deterministic smoke flags, and an early `Shipping` compile gate with the [smoke and test harness](references/smoke-and-test-harness.md) reference.
-5. **Record the foundation in project docs.** Add the module map, active plugins, launch/build commands, and smoke-test commands to the project index using [Game Docs Setup and Retrofit](../game-docs-setup-and-retrofit/SKILL.md).
+5. **Build in performance from day one.** Set these defaults with the first screen. Use the [Unreal speed pass](../unreal-speed-pass/SKILL.md) to measure and diagnose later costs.
+   - Add a development-only timing line at each screen entry that logs its name, milliseconds and memory delta, with a matching Insights scope. Compile it out of `Shipping`.
+   - Load shared immutable data, such as catalogs and presentation documents, once per session in a `UGameInstanceSubsystem` and share it read-only. Screens read it; they do not reload it.
+   - Parse each data document once, not once per item that uses it. One project rebuilt the same 3D documents for each of 29 figures, costing 1.7 s and 497 MB.
+   - Rebuild UI and view models only when a revision or generation counter changes. Keep only genuinely time- or service-driven controls on the per-frame path.
+   - Import shipped art as cooked textures with mips. Atlas only small repeated UI pieces such as glyphs, icons and frame corners. Avoid shipping loose PNGs decoded at runtime.
+6. **Record the foundation in project docs.** Add the module map, active plugins, launch/build commands, and smoke-test commands to the project index using [Game Docs Setup and Retrofit](../game-docs-setup-and-retrofit/SKILL.md).
 
 ## Existing project
 
@@ -30,6 +36,7 @@ Before handing off a greenfield setup or retrofit milestone:
 
 1. Compile both the `Editor` (`Development`) and `Game` (`Shipping`) targets cleanly, or document the exact remaining `Shipping` blocker if a retrofit is staged.
 2. Run the headless logic/automation suite and verify the primary entry route in Play in Editor. Run BrainFactory's `unreal-cpp-standards` and `unreal-shipping-readiness` scripts when available.
-3. Confirm the project docs index matches the committed `.uproject`, module layout, enabled plugins, and smoke-test commands.
+3. Confirm that each screen entry logs its timing line in a Development run, that the timing helper builds out of `Shipping`, and that shared data loads once per session.
+4. Confirm the project docs index matches the committed `.uproject`, module layout, enabled plugins, and smoke-test commands.
 
 Use the [example applications](references/examples.md) to check greenfield and retrofit decisions. For live playable route checks, use [Focused Game Playtest Audits](../game-playtest-audits/SKILL.md).
