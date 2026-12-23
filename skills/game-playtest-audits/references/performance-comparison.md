@@ -7,8 +7,9 @@ Use this to check a claimed gain in load time, frame time or memory, and that th
 1. Build both versions once and keep each build separate. Before every run, confirm which build is running, for example from a revision written to the log, so a stale build cannot stand in for the other. Record both revisions and how the game was launched.
 2. Use the same machine, route, settings and save state for every run. Decide whether you are measuring a cold start or a warm run, and keep that the same for both builds.
 3. Alternate the builds: before, after, before, after. Use at least three pairs. Background work such as compiles, downloads or other processes can change timings by a lot, and alternating spreads that noise across both builds.
-4. Report the median for each measured step and the number of pairs. If every step in a pair got slower, including steps the change didn't touch, treat it as machine noise and rerun that pair.
+4. Report the median for each measured step and the number of pairs. If both runs in a pair are slower than the other pairs on every step, including steps the change didn't touch, treat that pair as machine noise. Rerun it once and report the discarded pair.
 5. For frame time, report the median and a high percentile, such as the 95th or 99th, and list spikes separately. An average can be dominated by a few setup frames.
+6. For memory, sample the same measure, such as peak or resident memory, at the same points on the route in both builds. Report its median per point and say whether it is an absolute value or a change from the previous point.
 
 A measurement in the editor or a development launch supports a before-and-after comparison on the same setup. A claim about shipped load time or frame rate needs a measurement on a packaged build on the target hardware, made under the project's release rules.
 
@@ -22,4 +23,4 @@ A measurement in the editor or a development launch supports a before-and-after 
 
 ## Report
 
-For each fix, give the measured step, the before and after medians, the number of pairs, the launch mode and any rerun pairs with the reason. Give the parity baseline, the compared frames and any outliers with their full-resolution verdict. Keep timing, parity and behavior results separate.
+For each fix, give the measured step, the before and after medians for time and memory, the number of pairs, the launch mode and any rerun pairs with the reason. Give the parity baseline, the compared frames and any outliers with their full-resolution verdict. Keep timing, parity and behavior results separate.

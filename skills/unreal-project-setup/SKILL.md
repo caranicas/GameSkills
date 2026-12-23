@@ -16,12 +16,10 @@ Build on Unreal Engine 5.8 built-in systems first (`Enhanced Input`, `CommonUI`,
    - Set up the native bus hierarchy, mix control, adaptive music seams, and cue manifest with [Unreal audio setup](../unreal-audio-setup/SKILL.md).
    - Set up Enhanced Input layering and the UI navigation stack with the [UI and input shell](references/ui-and-input-shell.md) reference and [Interface typography](../interface-typography/SKILL.md).
    - Set up headless logic tests, Unreal Automation tests, deterministic smoke flags, and an early `Shipping` compile gate with the [smoke and test harness](references/smoke-and-test-harness.md) reference.
-5. **Build in performance from day one.** Set these defaults with the first screen. Use the [Unreal speed pass](../unreal-speed-pass/SKILL.md) to measure and diagnose later costs.
-   - Add a development-only timing line at each screen entry that logs its name, milliseconds and memory delta, with a matching Insights scope. Compile it out of `Shipping`.
-   - Load shared immutable data, such as catalogs and presentation documents, once per session in a `UGameInstanceSubsystem` and share it read-only. Screens read it; they do not reload it.
-   - Parse each data document once, not once per item that uses it.
-   - Rebuild UI and view models only when a revision or generation counter changes. Keep only genuinely time- or service-driven controls on the per-frame path.
-   - Import shipped art as cooked textures with mips. Atlas only small repeated UI pieces such as glyphs, icons and frame corners. Avoid shipping loose PNGs decoded at runtime.
+5. **Build in performance from day one.** With the first screen, adopt these defaults from the [Unreal speed pass](../unreal-speed-pass/SKILL.md), which explains each one and how to measure later costs.
+   - A development-only [timing scope](../unreal-speed-pass/SKILL.md#measure-before-changing) at each screen entry, compiled out of `Shipping`.
+   - [Shared immutable data loaded and parsed once](../unreal-speed-pass/SKILL.md#remove-repeated-work) per session in a `UGameInstanceSubsystem`, with UI rebuilt only when its revision changes.
+   - [Cooked textures with mips](../unreal-speed-pass/SKILL.md#textures-and-images) for shipped art, with atlases only for small repeated UI pieces. Import art this way from the start in a new project. An existing project that decodes images at runtime should measure before converting, as the speed pass describes.
 6. **Record the foundation in project docs.** Add the module map, active plugins, launch/build commands, and smoke-test commands to the project index using [Game Docs Setup and Retrofit](../game-docs-setup-and-retrofit/SKILL.md).
 
 ## Existing project

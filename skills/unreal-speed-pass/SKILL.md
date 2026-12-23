@@ -10,7 +10,7 @@ A speed pass changes how the game reaches a result, not the result. Measure firs
 ## Measure before changing
 
 1. Pick the routes players wait on: boot, each screen entry, match start, and any repeatable busy state. Follow the project's normal launch route in the Editor's `-game` or Play mode.
-2. Add development-only timing scopes at each screen entry and major build step. Each scope writes one greppable log line with its name, elapsed milliseconds and memory delta, and opens an Insights CPU scope (`TRACE_CPUPROFILER_EVENT_SCOPE` or a CSV timing stat). Compile the helper out of `Shipping` with `#if !UE_BUILD_SHIPPING` so it costs nothing in release.
+2. Add development-only timing scopes at each screen entry and major build step. Each scope writes one greppable log line with its name, elapsed milliseconds and memory delta, and opens an Insights CPU scope with `TRACE_CPUPROFILER_EVENT_SCOPE`. A CSV timing stat also works, but it reaches Insights only with the capture flags in [trace capture](references/trace-capture.md). Compile the helper out of `Shipping` with `#if !UE_BUILD_SHIPPING` so it costs nothing in release.
 3. Run the route and read the slowest scopes and the largest memory deltas first. Look for the same work repeated: the same document parsed per item, the same catalog loaded by several screens, or a view rebuilt every frame with unchanged inputs. Record traces with the [trace capture commands](references/trace-capture.md) when the log lines do not explain the cost.
 
 For example, the scopes might show an inventory screen parsing the same item file once for every slot it fills, or two menus each loading their own copy of one unchanging catalog.
@@ -35,10 +35,10 @@ Keep each fix in its own commit with its scope numbers so a regression can be tr
 
 ## Load-time claims
 
-Editor `-game` load timings do not predict cooked builds. Uncooked package reads and synchronous `LoadObject` calls can dominate the Editor number, and a cooked build can differ substantially. Use Editor timings to compare before and after on the same machine, and measure the package before deciding a load-time fix. A claim about packaged load time needs a Development package, built only when the project's release rules allow it.
+Editor `-game` load timings do not predict cooked builds. Uncooked package reads and synchronous `LoadObject` calls can dominate the Editor number, and a cooked build can differ substantially. Measure a Development package before deciding a load-time fix. The [performance comparison](../game-playtest-audits/references/performance-comparison.md) says what each kind of measurement supports.
 
 ## Verify the handoff
 
-1. Run the [performance comparison](../game-playtest-audits/references/performance-comparison.md): alternating before-and-after pairs, medians per scope, and a visual parity check against same-build noise.
+1. Run the [performance comparison](../game-playtest-audits/references/performance-comparison.md).
 2. Run the project's tests and Shipping compile gate so the timing helper and caches build out cleanly.
-3. Report each fix with its before and after medians, the number of pairs, the launch mode and the parity result.
+3. Report each fix as its [Report](../game-playtest-audits/references/performance-comparison.md#report) section describes.
