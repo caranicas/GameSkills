@@ -1,4 +1,4 @@
 interface:
   display_name: "Character Surface Materials"
-  short_description: "Author and verify low-poly character textures and maps"
-  default_prompt: "Use $character-surface-materials to build the Blender materials and run the linked surface review for this character."
+  short_description: "Author Blender materials, textures and bakes for characters, equipment and props"
+  default_prompt: "Use $character-surface-materials to author or bake the Blender materials and run the linked surface review for this asset."

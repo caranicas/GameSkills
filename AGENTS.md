@@ -9,6 +9,8 @@
 | Work | Author self-review |
 | --- | --- |
 | Character or wearable | [Character sculpt review](skills/character-sculpt-review/SKILL.md) for matched model evidence, [3D model review](skills/3d-model-review/SKILL.md) for form, fit or motion, and [surface review](skills/3d-model-review/references/character-surfaces.md) for materials and exports |
+| 3D prop, architectural part or surface material | [3D model review](skills/3d-model-review/SKILL.md) for silhouette, fit or motion and [surface review](skills/3d-model-review/references/character-surfaces.md) for materials, bakes and exports |
+| 3D scene or environment | [3D scene review](skills/3d-scene-review/SKILL.md) from the intended cameras and playable states |
 | Screen, typography or input route | [Focused game playtest audits](skills/game-playtest-audits/SKILL.md) through the normal player route |
 | HUD, menu or Unreal UMG screen | [Game UI review](skills/game-ui-review/SKILL.md) (and [UMG review checks](skills/game-ui-review/references/unreal-umg.md) for Unreal), then [Focused game playtest audits](skills/game-playtest-audits/SKILL.md) through the normal player route |
 | Interactive game dialogue | [Game dialogue](skills/game-dialogue/SKILL.md) read-aloud check through the next action, plus [Focused game playtest audits](skills/game-playtest-audits/SKILL.md) for reading load and input routes |

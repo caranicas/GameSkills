@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Scene Authoring"
+  short_description: "Compose and light a 3D environment for its intended views"
+  default_prompt: "Use $3d-scene-authoring to stage and light this environment from the approved design."

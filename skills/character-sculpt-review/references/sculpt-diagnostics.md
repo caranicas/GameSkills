@@ -8,21 +8,51 @@ Register the full figure at a common scale using its top, ground contact and rec
 
 For an angular feature, trace where the silhouette changes direction. Place the major planes along those changes and inspect them in neutral clay under opposing lights. Flat shading or decimation can reveal triangles running across a feature. A local profile correction should taper into the neighboring surface so it does not leave a crease across an entire row.
 
+## The outline fits but the surface reads flat
+
+Read the lighting study alongside the front, profile and oblique drawings. Trace each broad value change and sketch the implied cross-section at the front, middle and root of the feature. On a faceted snout, a band of light on the bridge can describe a high flat top, with sloping sides that turn again onto lower shelves. Use the front to fit the widths and symmetry, the profile to fit the rise, and the oblique drawing to see where each plane narrows or ends. Reverse the key on neutral clay with a fixed camera and fill. Look for light to travel across those planes while the intended breaks stay legible.
+
+Follow a shared edge through the junction. Where a nasal cutout forms the inner eye socket, trace it from the snout to the eye corner and up under the brow. Check where the brow projects over the eye, where its underside turns back into the socket and how much of the eye remains visible. Fit the supporting planes together. In profile and three-quarter clay, look for a flat wall in front of the eye, a gap between parts, or a wavy highlight where the drawing shows a straight scale edge.
+
+When an eye corner looks pinched, compare clay and unlit color from the same angle. Inspect the small triangles where the lid rims meet for a fold or a reversed face. Trace the lash pigment separately to see whether it extends past the lid onto the temple; a folded rim and an overextended stroke can look alike. After correcting either layer, reopen the export and check both corners from oblique views. Check where the lash line ends against the reference.
+
+If repeated point edits move a pinch from one view to another, inspect the mesh across the whole transition. Where crowded edges or overlapping patches interrupt a broad plane, rebuild that span between stable landmarks on a copy. Check the previously accepted outline and the new interior planes before restoring the finish.
+
+## A flush joint casts a second crease
+
+Trace the intended line on the drawing and mark where it rises, branches or ends. If the sculpt shows a second line across a broad face, take sections at the start of the extra line, its strongest point and just beyond its end. Sample both surfaces a little back from their bevels. Compare their depths and slopes in the closed pose. Two edges can line up in profile while one face sits well behind the other.
+
+Extend the accepted face's plane across the join where the art shows continuity. Retain the narrow opening and the turn under the chin or lip where the drawing shows them. Inspect the far end of the repair in enlarged clay and grazing light. A new vertical edge can mean the moving part now projects through its neighbor. If the surfaces fit but a highlight still breaks, check whether their shading normals draw from different adjoining faces. Match the lighting direction locally and blend back into the original facets. Recheck the front, the original crop at viewing size and the open pose.
+
+## A correction went from too prominent to too flat
+
+Start from the revision that fits the surrounding form. Identify what each version got right. A flattened brow may have the right eye opening and broad scale faces, while the earlier brow shows where the lower edge should cast a shadow. Mark the fitted rim and both corners as anchors. Predict where the shadow should appear and where it should fade.
+
+On meshes with verified vertex correspondence in the same coordinate frame, measure how far each earlier point sits outward from the fitted surface along the feature's local depth direction. Restore a fraction of that distance only where relief is missing. For a brow plate, concentrate the change along its lower middle and taper it toward the corners and the upper face. Keep the lid contact anchored. If the topology changed, take the same depth measurements at matching landmarks in cross-section.
+
+Compare the drawing, both earlier sculpts and the candidate in matched clay and studio light. Look for the intended edge shadow in clay and the broad face above it in the painted view. Recheck the visible opening against the same front and profile traces. Sampling both sides of the opening at corresponding heights can reveal a local shift that a single width or average would hide. For a rigged eye, check the pupil in three-quarter view and turn the gaze both ways to verify that the lid still fits.
+
+## Swept hair lies flat or lifts away at the nape
+
+Trace a few visible locks from root to tip in the character's own turnaround. Mark where each leaves the scalp, its highest point, where it falls across the head and which lock overlaps it from behind. For an asymmetric swept cut, check where the locks rise from the crown before falling to one side and whether a clipped temple follows the cranium. Check the crown lift in front and three-quarter views and the temple in profile.
+
+Once the crown and temple read correctly, use that checkpoint for a rear-fit correction. In the profile behind the ear, compare the skull, the underside of the rear lock and its outer silhouette at several heights. Where the drawing calls for contact, tuck the underside toward the skull and taper the tip, keeping enough thickness for the lock to read from behind. Put the turnaround, previous model and revision side by side in the same profile and rear crops. Look for daylight in profile and distinct overlapping tips from behind. If closing the gap also shortens a visible tip, record that tradeoff.
+
 ## A feature loses its expression or shape
 
-Register portraits at landmarks outside the edit. Compare brow, eye, nose base, lip and chin heights. Measure smile width and opening separately. Inspect iris coverage and visible eye white through glasses or shadow, then turn both ways to check the far eye and mouth corner. If a lid looks pinched, inspect the triangles at its corner in clay and the end of the lash in unlit paint. A folded rim and an overextended stroke can look alike.
-
-When one revision overshoots a feature and the next flattens it, keep the version with the better surrounding fit. Recover only the missing relief along the local depth direction. Use corresponding vertices after verifying topology and coordinate space, or measure matching cross-sections. For a brow, taper the restored depth toward both corners and anchor the lid. Check the edge shadow in clay, eye opening in profile and expression at portrait scale.
-
-For swept hair, trace a prominent lock from its root through its highest point to the tip. Check the lift at the crown in three-quarter view. Behind the ear, compare the scalp, the underside of the lock and its outer contour at several heights in profile. Where the drawing closes the gap, fit the underside there, then check from behind that the tip still overlaps the next lock.
+Compare the drawing, prior sculpt and saved candidate at matched head size. Align to landmarks outside the edit and judge the expression before zooming in. Check the relative heights of brow, eyes, nose base, mouth and chin. For a smile, measure width and opening separately. For a gaze, compare visible eye white and iris coverage through any glasses or hood shadow. Turn to both three-quarter views to check that the far eye and mouth corner still read. If the proportions agree in clay, check pigment and lighting before moving more vertices.
 
 Choose landmarks that carry this character's likeness. When an eyelid hides too much of the eye, check its thickness and where its ends meet the surrounding surface. For a smile, compare the mouth corner, lip roll and opening at bust scale and in profile. If adjacent facial hair merges with the lip, check the two contours separately. For a bent digit that looks pointed, inspect thickness across the joint and orient each cross-section along the digit.
 
 ## A small defect appears in a crop
 
-In front view, mark the central chin pad and the two places where it turns into the lower cheeks. In each profile, trace the tip, underside and exposed front edge of the throat down toward the collar. Identify which of those landmarks needs to move and which gives the face its likeness. Preserve a broad change of plane where the art shows one.
+When the same crease appears in clay and unlit color, trace where each edge starts and ends. Inspect a cross-section through the pinch. If the surface is continuous, compare clay with and without custom normals before moving vertices. A recessed point and a painted shadow can reinforce each other.
 
-For a bearded character, isolate the beard in profile and identify which surface makes the visible outline before moving the chin underneath.
+After correcting the form, check whether the color still follows the old contour. Preserve intentional markings. Reverse the key from the original camera, then turn to a grazing view. At viewing size, confirm that the stray crease has faded and the intended change of plane still reads.
+
+Assess an exaggerated chin against the character's own turnaround. In front view, mark the central chin pad and the two places where it turns into the lower cheeks. In each profile, trace the tip, underside and exposed front edge of the throat down toward the collar. Identify which of those landmarks needs to move and which gives the face its likeness. Preserve a broad change of plane where the art shows one.
+
+For a bearded character, isolate the beard in profile and identify whether the beard or jaw makes the visible outline before moving the chin underneath.
 
 If a jaw reads as a pointed chin, compare the width directly below the lower lip, the underside of the chin, and the depth of the mandibular body back toward the ear. Fit several cross-sections through that volume. Check the owner's three-quarter angle in clay after fitting the front and profile. A thin bevel can still catch a diagonal highlight and make a broad front outline look pointed.
 
@@ -53,5 +83,9 @@ A skin-colored strip across the back of a skirt can be an exposed leg or pigment
 For an open shoe, keep the visible instep continuous through the ankle. Fit the sole, heel counter and vamp to that foot. Inspect the shoe opening and the space under the arch in profile. For an instep strap, sample the supporting surface across its width as well as its length before adding thickness.
 
 ## Flexible material looks rigid or repetitive
+
+For overlapping rigid plates, register the drawing and convert a copy to grayscale. Follow where the wide lit face narrows and the underside comes into view along one plate. In neutral clay, move the key from the free end toward the root while holding the fill and camera fixed. If the drawing shows two faces but the clay stays one value, adjust the cross-section and twist. Recheck the tip and both visible edges against the color drawing after lifting the ridge.
+
+When the seam is already dark but the plate still reads flat, compare how much of its visible width lies in shadow at the tip, middle and root. Sample the lit and shaded faces away from the seam. If the shaded face should occupy a broad wedge, turn the lower edge back under the ridge while keeping the traced tip fixed. Check the wedge head-on and in profile under the same lights, including whether the neighboring tips remain visible.
 
 Where the reference shows drape, follow the long folds from their support points to the areas under compression. Vary fold direction and depth around the form. Uniform circular ridges can look like bands even when the side outline matches. For a rigid piece, compare its taper, edge breaks and contact points instead. Judge open mesh edges by their location and intended construction.

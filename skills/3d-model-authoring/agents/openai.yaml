@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Model Authoring"
+  short_description: "Build editable meshes, sculpts and assemblies"
+  default_prompt: "Use $3d-model-authoring to build the asset from the supplied references and prepare it for review."

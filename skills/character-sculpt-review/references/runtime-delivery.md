@@ -17,7 +17,13 @@ Record actual imported triangles and vertices, components and material sections 
 
 Compare source and runtime renders with matched camera and lighting at portrait and figure size. Reopen the derivative and test required poses, sockets and clips. Material consolidation must retain the approved color, highlights and silhouette.
 
-If a glove follows the hip when the arm lifts, replay the first frame that separates hand and hip. Inspect the bone influences on the glove and on vertices duplicated at export seams. For a pinched sleeve, compare a ring of vertices on the exposed arm with one at the armhole. After correcting the weights, replay the same frame and inspect the back of the shirt for distortion transferred to the next panel.
+For a face or another small feature, frame the feature directly in the camera. Enlarging a full-body frame cannot recover missing detail. Label each view with its source and revision. Compare the approved sculpt, the reopened export and the imported asset in that order. Confirm the result at the actual player camera as well.
+
+If new triangles appear only in the engine, check whether the export carries the authored corner normals and whether the importer rebuilds them. Compare two imports of the same mesh with only normal recomputation changed. Hold the pose, material, camera, exposure and lighting fixed. Inspect the silhouette and the pattern of light across the surface. Identical triangle counts can hide different shading.
+
+When the export supplies normals without tangents, preserve valid authored normals and generate compatible tangents for the normal map. If the difference remains, isolate the normal map, tangent basis, compression, mip level and lighting one at a time. Verify the selected settings on a fresh import and check that reimporting an unchanged source still applies a revised import policy.
+
+For a model with layered hands or clothing, review a runtime pose that separates the limbs clearly. At rest, hanging fingers and wrist wraps sit close enough to a hip or thigh to pick up its weights. If a glove follows the hip when the arm lifts, replay the first frame that separates hand and hip. Inspect the bone influences on the authored part and on vertices duplicated at export seams against the intended hand or forearm. For a pinched sleeve, compare a ring of vertices on the exposed arm with one at the armhole. After correcting the weights, replay the same failing frame at the same time and camera and inspect the back of the shirt for distortion transferred to the next panel.
 
 The runtime integrator owns common-pose sharing for compatible modular pieces, loading strategy and excluding superseded assets from the cook. Report those findings without changing gameplay, rig contracts or packaging opportunistically during a sculpt pass.
 

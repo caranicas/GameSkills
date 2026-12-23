@@ -1,0 +1,4 @@
+interface:
+  display_name: "3D Scene Review"
+  short_description: "Evaluate staging, light and visibility in a 3D scene"
+  default_prompt: "Use $3d-scene-review to compare the populated scene with the approved design from the player camera."

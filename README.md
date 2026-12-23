@@ -45,12 +45,15 @@ The character studies show how to compare a model with its turnaround, judge sil
 | Task | Skill |
 | --- | --- |
 | Select the design and construction references for a character, worn item or prop | [Game art reference selection](skills/game-art-reference-selection/SKILL.md) |
+| Build or reshape an editable 3D character, prop or architectural asset | [3D model authoring](skills/3d-model-authoring/SKILL.md) |
 | Diagnose a silhouette, fit or shading defect | [3D model review](skills/3d-model-review/SKILL.md) |
 | Compare seven silhouettes, find the weakest angle and replay a saved review | [Seven-view overlays](skills/character-sculpt-review/references/seven-views.md) |
-| Compare a sculpt, its clothing and worn equipment against the roster benchmark | [Character sculpt review](skills/character-sculpt-review/SKILL.md) |
-| Author painted material response | [Character surface materials](skills/character-surface-materials/SKILL.md) |
+| Compare a sculpt, its clothing and worn equipment against the accepted reference model for the character set | [Character sculpt review](skills/character-sculpt-review/SKILL.md) |
+| Author Blender materials, UV projections, textures and bakes for characters, worn equipment and props | [Character surface materials](skills/character-surface-materials/SKILL.md) |
 | Diagnose projection bleed, lost markings or export discrepancies | [Character surface review](skills/3d-model-review/references/character-surfaces.md) |
 | Author low-poly topology over a dense shape study | [Image-to-3D retopology](skills/image-to-3d-retopology/SKILL.md) |
 | Build an original character from a turnaround | [Original game character](skills/original-game-character/SKILL.md) |
+| Block out, stage and light a 3D environment across playable states | [3D scene authoring](skills/3d-scene-authoring/SKILL.md) |
+| Evaluate framing, scale, lighting, occlusion and transitions in a composed 3D scene | [3D scene review](skills/3d-scene-review/SKILL.md) |
 
 The [example gallery](examples/README.md) includes the turnarounds, editable models, animations and review images. The [asset manifest](sources.json) lists the example files and their checksums.
