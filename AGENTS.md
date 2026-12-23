@@ -10,6 +10,7 @@
 | --- | --- |
 | Character or wearable | [Character sculpt review](skills/character-sculpt-review/SKILL.md) for matched model evidence, [3D model review](skills/3d-model-review/SKILL.md) for form, fit or motion, and [surface review](skills/3d-model-review/references/character-surfaces.md) for materials and exports |
 | Screen, typography or input route | [Focused game playtest audits](skills/game-playtest-audits/SKILL.md) through the normal player route |
+| Gameplay rule, prediction or replay | [Gameplay outcomes and bot predictions](skills/game-playtest-audits/references/gameplay-outcomes.md) with an activating case and a control |
 | Unreal effect | [Unreal effects review](skills/game-playtest-audits/references/unreal-effects.md) in Play |
 | Unreal project setup | [Unreal project setup handoff check](skills/unreal-project-setup/SKILL.md#verify-the-handoff), plus BrainFactory's `unreal-cpp-standards` and `unreal-shipping-readiness` audits when available |
 | Unreal speed pass | [Performance comparison](skills/game-playtest-audits/references/performance-comparison.md) with alternating before-and-after pairs and visual parity |
