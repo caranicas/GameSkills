@@ -8,6 +8,9 @@ from pathlib import Path
 import bpy
 from mathutils import Vector
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from surface_assignments import used_materials
+
 parser = argparse.ArgumentParser()
 parser.add_argument("--out", type=Path, required=True)
 parser.add_argument("--collection", action="append", required=True)
@@ -93,8 +96,7 @@ if args.look == "clay":
         for slot in obj.material_slots:
             slot.material = clay
 elif args.look == "basecolor":
-    materials = {slot.material for obj in pieces for slot in obj.material_slots if slot.material}
-    for material in materials:
+    for material in used_materials(pieces) - {None}:
         if not material.use_nodes:
             color = tuple(material.diffuse_color)
             material.use_nodes = True

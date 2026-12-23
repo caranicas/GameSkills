@@ -6,6 +6,10 @@ import tempfile
 
 import bpy
 
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+from bake_outputs import publish_maps
+from surface_assignments import used_materials
+
 parser = argparse.ArgumentParser()
 parser.add_argument("--object", required=True)
 parser.add_argument("--uv", required=True)
@@ -36,11 +40,9 @@ bpy.ops.object.select_all(action="DESELECT")
 obj.select_set(True)
 bpy.context.view_layer.objects.active = obj
 bindings = []
-for slot in obj.material_slots:
-    if not slot.material or not slot.material.use_nodes:
+for material in used_materials([obj]):
+    if material is None or not material.use_nodes:
         raise ValueError("Each used slot must have a node-based Principled surface")
-    material = slot.material.copy()
-    slot.material = material
     tree = material.node_tree
     output = next(n for n in tree.nodes if n.type == "OUTPUT_MATERIAL" and n.is_active_output)
     surface = output.inputs["Surface"]
@@ -51,21 +53,29 @@ for slot in obj.material_slots:
     tree.links.new(emission.outputs[0], surface)
     target = tree.nodes.new("ShaderNodeTexImage")
     tree.nodes.active = target
-    bindings.append((tree, shader, emission, target))
+    scalar = tree.nodes.new("ShaderNodeMath")
+    scalar.operation = "MULTIPLY"
+    scalar.inputs[1].default_value = 1.0
+    bindings.append((tree, shader, emission, target, scalar))
 if not bindings:
-    raise ValueError("The mesh has no material slots")
+    raise ValueError("The mesh has no material assigned to a face")
 with tempfile.TemporaryDirectory(dir=args.out) as folder:
     for key, destination in outputs.items():
         img = bpy.data.images.new(destination.stem, width=args.size, height=args.size, alpha=False,
                                    is_data=key != "basecolor")
         img.colorspace_settings.name = "sRGB" if key == "basecolor" else "Non-Color"
-        for tree, shader, emission, target in bindings:
+        for tree, shader, emission, target, scalar in bindings:
             source = shader.inputs[channels[key]]
             socket = emission.inputs["Color"]
             for link in list(socket.links):
                 tree.links.remove(link)
             if source.is_linked:
-                tree.links.new(source.links[0].from_socket, socket)
+                upstream = source.links[0].from_socket
+                if key != "basecolor":
+                    # Match the Principled float socket's implicit conversion before emission.
+                    tree.links.new(upstream, scalar.inputs[0])
+                    upstream = scalar.outputs[0]
+                tree.links.new(upstream, socket)
             elif key == "basecolor":
                 socket.default_value = source.default_value
             else:
@@ -81,6 +91,5 @@ with tempfile.TemporaryDirectory(dir=args.out) as folder:
         img.save()
         if not Path(img.filepath_raw).is_file():
             raise IOError(f"No pixels written for {key}")
-    for destination in outputs.values():
-        (Path(folder) / destination.name).replace(destination)
+    publish_maps(Path(folder), outputs.values())
 print("Baked", ", ".join(str(file) for file in outputs.values()))

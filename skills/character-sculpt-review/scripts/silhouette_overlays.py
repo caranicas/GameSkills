@@ -6,8 +6,9 @@ The JSON file contains a list of seven objects in turnaround order, e.g.
 Use distinct view labels. Supply previous for every view or omit it throughout.
 If a reference direction is missing, set "reference": null and supply a nonempty
 "reason". Its model silhouettes remain visible but are excluded from both means.
-Paths are relative to the JSON file. Supply pre-aligned, equal-size white-on-black
-grayscale masks or transparent PNGs. Alpha or luminance >=128 counts as foreground.
+Paths are relative to the JSON file. Use a distinct reference file per matched view.
+Supply pre-aligned, equal-size white-on-black 1-bit or 8-bit grayscale masks or
+transparent PNGs. Alpha or luminance >=128 counts as foreground.
 Writes scores.json, overlay.png and a replayable views.json with lossless masks
 in a new directory. No registration or camera fitting is done here.
 """
@@ -23,12 +24,12 @@ from PIL import Image, ImageChops, ImageDraw, ImageFont
 
 def mask(path):
     with Image.open(path) as im:
-        if im.mode in ("L", "1") and "transparency" not in im.info:
-            channel = im.convert("L")
-        elif "A" in im.getbands() or "transparency" in im.info:
+        if "A" in im.getbands() or "transparency" in im.info:
             channel = im.convert("RGBA").getchannel("A")
+        elif im.mode in ("L", "1"):
+            channel = im.convert("L")
         else:
-            raise ValueError(f"{path} needs a grayscale mask or alpha channel")
+            raise ValueError(f"{path} needs a 1-bit or 8-bit grayscale mask or an alpha channel")
         result = channel.point(lambda v: 255 if v >= 128 else 0)
     bounds = result.getbbox()
     if not bounds or 0 in bounds[:2] or bounds[2] == result.width or bounds[3] == result.height:
@@ -57,6 +58,7 @@ def review(manifest, output):
     labels = [row["view"].strip().casefold() for row in rows]
     if not all(labels) or len(set(labels)) != 7:
         raise ValueError("Expected seven distinct labeled views")
+    references = set()
     for row in rows:
         if "reference" not in row:
             raise ValueError(f"Missing reference field for {row['view']}")
@@ -64,6 +66,15 @@ def review(manifest, output):
             reason = row.get("reason")
             if not isinstance(reason, str) or not reason.strip():
                 raise ValueError(f"Explain the unmatched direction for {row['view']} in reason")
+        else:
+            if not isinstance(row["reference"], str) or not row["reference"].strip():
+                raise ValueError(f"Missing reference mask for {row['view']}")
+            reference_path = manifest.parent / row["reference"]
+            source = reference_path.stat()
+            identity = (source.st_dev, source.st_ino) if source.st_ino else reference_path.resolve()
+            if identity in references:
+                raise ValueError(f"Reference drawing reused for {row['view']}")
+            references.add(identity)
     if all(row["reference"] is None for row in rows):
         raise ValueError("At least one matching reference is needed to score the turnaround")
     versions = ["current"]

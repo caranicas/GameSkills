@@ -5,7 +5,7 @@ Run the bundled host script with Python 3.11+ and Pillow 10.1+. It opens each sa
 From the skill directory, run the following using a new output filename.
 
 ```powershell
-python scripts/review_sculpts.py path/to/review.json path/to/comparison.png --blender "C:/Program Files/Blender Foundation/Blender 5.2/blender.exe"
+python scripts/review_sculpts.py path/to/review.json path/to/comparison.png --blender $blender
 ```
 
 Paths to assets in the recipe resolve relative to the recipe file. Set the focus in world units and scale to the desired orthographic frame height. Angle zero looks along +Y with Z up. Positive angles move the camera toward +X. Crop coordinates are left, top, right and bottom pixels in the original sheet. Each crop is scaled uniformly to fit the tile. Add one view per row. A row can override the default sheet with its own `reference` path, relative to the recipe. Its crop is measured in that image. Optional `elevation` is in degrees above the horizontal and defaults to zero. Register the depicted view before choosing these values.

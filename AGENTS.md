@@ -9,6 +9,8 @@
 | Work | Author self-review |
 | --- | --- |
 | Character or wearable | [Character sculpt review](skills/character-sculpt-review/SKILL.md) for matched model evidence, [3D model review](skills/3d-model-review/SKILL.md) for form, fit or motion, and [surface review](skills/3d-model-review/references/character-surfaces.md) for materials and exports |
+| 3D prop, architectural part or surface material | [3D model review](skills/3d-model-review/SKILL.md) for silhouette, fit or motion and [surface review](skills/3d-model-review/references/character-surfaces.md) for materials, bakes and exports |
+| 3D scene or environment | [3D scene review](skills/3d-scene-review/SKILL.md) from the intended cameras and playable states |
 | Screen, typography or input route | [Focused game playtest audits](skills/game-playtest-audits/SKILL.md) through the normal player route |
 | Gameplay rule, prediction or replay | [Gameplay outcomes and bot predictions](skills/game-playtest-audits/references/gameplay-outcomes.md) with an activating case and a control |
 | Unreal effect | [Unreal effects review](skills/game-playtest-audits/references/unreal-effects.md) in Play |
@@ -22,6 +24,6 @@
 Review the committed head against the base, the agreed scope and these repository instructions. Check the repository standards and the agreed behavior as separate passes, and verify that author evidence matches the reviewed revision, asset and runtime.
 
 - For skill and documentation changes, follow the authoring-to-review path, check links, headings and script references, and check that any moved example or regression check still has a clear home.
-- For code, trace an affected route from normal entry through its state changes. Reuse the owning validation, and check a relevant boundary, adjacent state or regression fixture. When a visible claim depends on runtime, check the scoped review evidence on the same revision.
+- For code, trace an affected route from normal entry through its state changes. Reuse the owning validation, and check a relevant boundary, adjacent state or regression fixture. Run bundled skill script tests beside the script they check with `python -m unittest discover -s skills/<skill>/scripts -p "test_*.py"` for each affected skill (avoid `-s skills`, which skips hyphenated skill folder names and exits 0 with `Ran 0 tests`). When a visible claim depends on runtime, check the scoped review evidence on the same revision.
 - For asset and visual changes, compare the accepted references and saved or imported candidate with the scoped review above. Record which claim each capture, clip or playtest establishes. Use the project's normal Editor checks for internal validation and follow its release rules for standalone packaging.
 - Report actionable findings and material gaps in evidence. For this repository, do not ask an author to produce a package merely to review a skill or a source change.
