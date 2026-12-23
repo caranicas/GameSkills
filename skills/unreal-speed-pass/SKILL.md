@@ -11,7 +11,7 @@ A speed pass changes how the game reaches a result, not the result. Measure firs
 
 1. Pick the routes players wait on: boot, each screen entry, match start, and any repeatable busy state. Follow the project's normal launch route in the Editor's `-game` or Play mode.
 2. Add development-only timing scopes at each screen entry and major build step. Each scope writes one greppable log line with its name, elapsed milliseconds and memory delta, and opens an Insights CPU scope with `TRACE_CPUPROFILER_EVENT_SCOPE`. A CSV timing stat also works, but it reaches Insights only with the capture flags in [trace capture](references/trace-capture.md). Compile the helper out of `Shipping` with `#if !UE_BUILD_SHIPPING` so it costs nothing in release.
-3. Run the route and read the slowest scopes and the largest memory deltas first. Look for the same work repeated: the same document parsed per item, the same catalog loaded by several screens, or a view rebuilt every frame with unchanged inputs. Record traces with the [trace capture commands](references/trace-capture.md) when the log lines do not explain the cost.
+3. Run the route and read the slowest scopes and the largest memory deltas first. Look for the same work repeated: the same document parsed per item, the same catalog loaded by several screens, or a view rebuilt every frame with unchanged inputs. Record traces with the [trace capture commands](references/trace-capture.md) when the log lines do not explain the cost. To find advisory load-time candidates in runtime source before tracing, run the [Unreal C++ audit](../unreal-cpp-standards/SKILL.md#audit-an-existing-project) and confirm any reported line with a measurement.
 
 For example, the scopes might show an inventory screen parsing the same item file once for every slot it fills, or two menus each loading their own copy of one unchanging catalog.
 
@@ -30,7 +30,7 @@ Keep each fix in its own commit with its scope numbers so a regression can be tr
 
 - Atlas small repeated UI pieces, such as glyphs, icons and frame corners, so one texture serves many draws.
 - Keep large illustrations, such as portraits or full-screen art, as individual cooked textures with mips. Atlasing them defeats per-texture streaming and mip selection, bleeds neighbors at lower mips and keeps a whole sheet resident to show one image.
-- Measure runtime PNG decode into transient textures before changing it. It costs CPU at screen entry and 4 bytes per pixel without mips. First consider moving the decode off the game thread, which needs no asset change. Convert to cooked assets when a packaged measurement shows the decode cost is material.
+- Measure runtime PNG/JPG decode into transient textures (search for `FImageUtils::DecompressImage`, `FImageUtils::ImportBufferAsTexture2D`, and `FImageUtils::ImportFileAsTexture2D`) before changing it. It costs CPU at screen entry and 4 bytes per pixel without mips. First consider moving the decode off the game thread, which needs no asset change. Convert to cooked assets when a packaged measurement shows the decode cost is material.
 - Before converting, find code that reads texture pixels on the CPU, such as composition or background decode. A packaged build cannot read cooked, compressed platform data that way, so those consumers need their own path.
 
 ## Load-time claims

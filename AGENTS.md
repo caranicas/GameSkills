@@ -12,7 +12,7 @@
 | Screen, typography or input route | [Focused game playtest audits](skills/game-playtest-audits/SKILL.md) through the normal player route |
 | Gameplay rule, prediction or replay | [Gameplay outcomes and bot predictions](skills/game-playtest-audits/references/gameplay-outcomes.md) with an activating case and a control |
 | Unreal effect | [Unreal effects review](skills/game-playtest-audits/references/unreal-effects.md) in Play |
-| Unreal project setup | [Unreal project setup handoff check](skills/unreal-project-setup/SKILL.md#verify-the-handoff) |
+| Unreal project setup | [Unreal project setup handoff check](skills/unreal-project-setup/SKILL.md#verify-the-handoff), [Unreal C++ standards audit](skills/unreal-cpp-standards/SKILL.md#review-and-handoff), and [Unreal shipping readiness audit](skills/unreal-shipping-readiness/SKILL.md#automated-pre-flight-scan) |
 | Unreal speed pass | [Performance comparison](skills/game-playtest-audits/references/performance-comparison.md) with alternating before-and-after pairs and visual parity |
 | Unreal audio and music setup | [Unreal audio handoff check](skills/unreal-audio-setup/SKILL.md#verify-the-handoff) in headless tests and Play |
 | Project documentation | [Game docs handoff check](skills/game-docs-setup-and-retrofit/SKILL.md#verify-the-handoff) |
@@ -22,6 +22,6 @@
 Review the committed head against the base, the agreed scope and these repository instructions. Check the repository standards and the agreed behavior as separate passes, and verify that author evidence matches the reviewed revision, asset and runtime.
 
 - For skill and documentation changes, follow the authoring-to-review path, check links, headings and script references, and check that any moved example or regression check still has a clear home.
-- For code, trace an affected route from normal entry through its state changes. Reuse the owning validation, and check a relevant boundary, adjacent state or regression fixture. When a visible claim depends on runtime, check the scoped review evidence on the same revision.
+- For code, trace an affected route from normal entry through its state changes. Reuse the owning validation, and check a relevant boundary, adjacent state or regression fixture. Run each skill's script tests with `python -m unittest discover -s skills/<skill>/scripts -p "test_*.py"`. When a visible claim depends on runtime, check the scoped review evidence on the same revision.
 - For asset and visual changes, compare the accepted references and saved or imported candidate with the scoped review above. Record which claim each capture, clip or playtest establishes. Use the project's normal Editor checks for internal validation and follow its release rules for standalone packaging.
 - Report actionable findings and material gaps in evidence. For this repository, do not ask an author to produce a package merely to review a skill or a source change.
