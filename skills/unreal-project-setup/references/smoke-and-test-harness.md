@@ -12,4 +12,10 @@ Wire fast headless checks, Unreal Automation tests, and an early `Shipping` targ
 
 - Use Play in Editor for routine internal verification and playtests; build standalone packages only when a test depends on cooked startup or an authorized release milestone.
 - Compile the `Game` target in `Shipping` configuration (for example `Build.bat <Game> Win64 Shipping <Project>.uproject`) early and periodically alongside `Development` so `WITH_DEV_AUTOMATION_TESTS=0`, `UE_BUILD_SHIPPING=1`, `DO_CHECK=0` fallbacks, and `MapsToCook` / `DirectoriesToAlwaysCook` coverage stay green from the start.
+- Run the [Unreal C++ standards](../../unreal-cpp-standards/SKILL.md#review-and-handoff) and [Unreal shipping readiness](../../unreal-shipping-readiness/SKILL.md) audits alongside the compile gate to catch unguarded pointers, unguarded runtime tests or smoke code, risky `check()` calls, and uncookable `/Game/` paths before release.
 - Pair automated smoke runs with [Focused Game Playtest Audits](../../game-playtest-audits/SKILL.md) whenever visual fidelity, input concurrency, or replacement-route coverage is in scope.
+
+## Build hygiene
+
+- **Live Coding lock across checkouts:** An Unreal Editor session with Live Coding active can block a build from another checkout using the same Editor executable. If UnrealBuildTool reports `"Unable to build while Live Coding is active"`, identify the owning session by its executable and `.uproject` path before closing it (and confirm with its owner if another task or teammate is using it).
+- **Do not edit a checkout while building or packaging:** UnrealBuildTool compiles whatever source is on disk, so mid-build edits produce a result that matches no commit. Package from a clean, committed tree, and rebuild if edits slipped in.

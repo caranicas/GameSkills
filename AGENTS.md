@@ -14,7 +14,7 @@
 | Interactive game dialogue | [Game dialogue](skills/game-dialogue/SKILL.md) read-aloud check through the next action, plus [Focused game playtest audits](skills/game-playtest-audits/SKILL.md) for reading load and input routes |
 | Gameplay rule, prediction or replay | [Gameplay outcomes and bot predictions](skills/game-playtest-audits/references/gameplay-outcomes.md) with an activating case and a control |
 | Unreal effect | [Unreal effects review](skills/game-playtest-audits/references/unreal-effects.md) in Play |
-| Unreal project setup | [Unreal project setup handoff check](skills/unreal-project-setup/SKILL.md#verify-the-handoff) |
+| Unreal project setup | [Unreal project setup handoff check](skills/unreal-project-setup/SKILL.md#verify-the-handoff), [Unreal C++ standards audit](skills/unreal-cpp-standards/SKILL.md#review-and-handoff), and [Unreal shipping readiness audit](skills/unreal-shipping-readiness/SKILL.md#automated-pre-flight-scan) |
 | Unreal speed pass | [Performance comparison](skills/game-playtest-audits/references/performance-comparison.md) with alternating before-and-after pairs and visual parity |
 | Unreal audio and music setup | [Unreal audio handoff check](skills/unreal-audio-setup/SKILL.md#verify-the-handoff) in headless tests and Play |
 | Project documentation | [Game docs handoff check](skills/game-docs-setup-and-retrofit/SKILL.md#verify-the-handoff) |
