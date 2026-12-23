@@ -22,7 +22,7 @@ Render a small, matched lit and clay view before adding painted detail. When a r
 
 Inspect thin trim against curved armor from the front and in profile. A flat strip can look painted on from above while its ends pass through the shell. Check the seam in clay and the exported material under the same camera.
 
-If a detail changes the outline, forms an opening or casts a visible contact shadow in the drawing, inspect its geometry at the intended viewing distance. If a flush marking reads like a raised wire, test local pigment and shallow height on the supporting surface and check the result at both detail and figure scale. Under a reversed key, highlights should move while pigment boundaries stay registered.
+If a detail changes the outline, forms an opening or casts a visible contact shadow in the drawing, inspect its geometry at the intended viewing distance. Under a reversed key, highlights should move while pigment boundaries stay registered. If a flush marking reads like a raised wire or needs a different representation, use [choose how to represent a detail](../../character-surface-materials/references/maps.md#choose-how-to-represent-a-detail) and recheck the result at detail and figure scale.
 
 ## Decide what to keep
 

@@ -25,7 +25,7 @@ Use [original game character](../original-game-character/SKILL.md#refine-a-scope
 
 ### Character review deliverables
 
-For a batch, compare each figure with its own baseline. After a deformation check for flipped or collapsed faces, changed normals and movement outside the selected region. Keep the best visually sound revision per figure. Identify which received local fixes, broader revisions or no change, and label a revised sculpt separately from a new build. Label the sculpt and the mesh and clip used in any motion preview separately when their revisions differ, and repeat the motion check once the revised mesh is bound and imported.
+For a batch, run the [local or batch revision checks](../3d-model-review/SKILL.md#review-a-local-or-batch-revision) against each figure's baseline and keep the best visually sound revision per figure. Identify which figures received local fixes, broader revisions or no change, and label a revised sculpt separately from a new build. Label the sculpt and the mesh and clip used in any motion preview separately when their revisions differ, and repeat the motion check once the revised mesh is bound and imported.
 
 Lead each review with an uncropped crown-to-sole front comparison. Put the character's turnaround on the left, the immediately preceding checkpoint in the middle and the saved revision on the right. Match scale, camera, exposure and ground line across the sculpt renders. Leave a small margin above the hair and below the shoes.
 
