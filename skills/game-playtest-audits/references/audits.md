@@ -35,7 +35,7 @@ Check hierarchy, clipping, wrapping and readability with short and long labels, 
 
 Count distinct authored values within one property or palette family. Apply the budget to font sizes, spacing, border radii, and shades within one color family. Count a shared value once across uses. Keep computed scaling and asset palettes in their own rendering context.
 
-Flag an existing count above eight or a proposed ninth value for discussion with the owner. Show the count, the affected uses, the existing alternatives and where they fail. Compare reuse, adjustment or retirement of a shared value, and retaining the extra step. Record the agreed reason and scope before adopting the exception. [BrainFactory's shared decision rule](https://github.com/caranicas/BrainFactory/blob/c006218b6400855f87600082a7e95936252a5476/skills/design-consistency/SKILL.md#review-a-ninth-value)
+Flag an existing count above eight or a proposed ninth value for discussion with the owner. Show the count, the affected uses, the existing alternatives and where they fail. Compare reuse, adjustment or retirement of a shared value, and retaining the extra step. Record the agreed reason and scope before adopting the exception.
 
 <a name="compare-the-packaged-game-to-an-approved-comp"></a>
 

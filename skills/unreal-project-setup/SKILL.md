@@ -9,7 +9,7 @@ Build on Unreal Engine 5.8 built-in systems first (`Enhanced Input`, `CommonUI`,
 
 ## New project
 
-1. **Module, build, and C++ hygiene baseline.** Establish the `<Game>` (Runtime), `<Game>Editor` (Editor), and `<Game>Tests` (DeveloperTool or Editor) module split, `.Target.cs` / `.Build.cs` settings, `.clang-format` / `.editorconfig`, `DataValidation`, per-subsystem log categories, `TObjectPtr` / `ensure()` safety, and `UPrimaryDataAsset` + `TSoftObjectPtr` asset references using BrainFactory's `unreal-cpp-standards` skill. When the game benefits from fast headless replay or unit tests, keep pure rules or simulation in a module free of `UWorld` and presentation dependencies.
+1. **Module, build, and C++ hygiene baseline.** Establish the `<Game>` (Runtime), `<Game>Editor` (Editor), and `<Game>Tests` (DeveloperTool or Editor) module split, `.Target.cs` / `.Build.cs` settings, `.clang-format` / `.editorconfig`, `DataValidation`, per-subsystem log categories, `TObjectPtr` / `ensure()` safety, and `UPrimaryDataAsset` + `TSoftObjectPtr` asset references. When the game benefits from fast headless replay or unit tests, keep pure rules or simulation in a module free of `UWorld` and presentation dependencies.
 2. **Subsystems and persistence seams.** Put cross-level services in `UGameInstanceSubsystem`, level-scoped coordinators in `UWorldSubsystem`, and per-player input, UI, or profile hooks in `ULocalPlayerSubsystem`. Persist audio, display, and control preferences through `UGameUserSettings` and player progression through versioned `USaveGame` objects rather than ad-hoc config files.
 3. **Plugins and Content taxonomy.** Enable only the plugins the project actively uses in `<Project>.uproject`. Organize `Content/` by feature or domain, register primary asset directories in the Asset Manager, and avoid hardcoded `TEXT("/Game/...")` string paths that break on rename or bypass redirectors.
 4. **Wire the core engine pillars.**
@@ -24,7 +24,7 @@ Build on Unreal Engine 5.8 built-in systems first (`Enhanced Input`, `CommonUI`,
 
 ## Existing project
 
-1. **Audit before refactoring.** Run BrainFactory's `unreal-cpp-standards` and `unreal-shipping-readiness` audits (when available) alongside a review of `<Project>.uproject`, `Config/`, and subsystem ownership. Separate `Shipping` compile blockers, uncookable runtime paths, and runtime/editor coupling from opportunistic cleanup.
+1. **Audit before refactoring.** Review `<Project>.uproject`, `Config/`, module rules and subsystem ownership. Separate `Shipping` compile blockers, uncookable runtime paths, and runtime/editor coupling from opportunistic cleanup.
 2. **Isolate seams one pillar at a time.** Keep playable routes working while introducing pure state/routing interfaces in front of legacy audio, input, UI, or persistence code so engine-native backends can replace shims incrementally.
 3. **Triage deliberately.** Fix `Shipping` compile blockers, unguarded test/smoke code, `check()` calls on dynamic asset loads, and missing cook roots first. Defer wholesale module splits or mass asset renames to planned milestones so active production stays shippable.
 
@@ -33,7 +33,7 @@ Build on Unreal Engine 5.8 built-in systems first (`Enhanced Input`, `CommonUI`,
 Before handing off a greenfield setup or retrofit milestone:
 
 1. Compile both the `Editor` (`Development`) and `Game` (`Shipping`) targets cleanly, or document the exact remaining `Shipping` blocker if a retrofit is staged.
-2. Run the headless logic/automation suite and verify the primary entry route in Play in Editor. Run BrainFactory's `unreal-cpp-standards` and `unreal-shipping-readiness` scripts when available.
+2. Run the headless logic/automation suite and verify the primary entry route in Play in Editor.
 3. Confirm that each screen entry logs its timing line in a Development run, that the timing helper builds out of `Shipping`, and that shared data loads once per session.
 4. Confirm the project docs index matches the committed `.uproject`, module layout, enabled plugins, and smoke-test commands.
 

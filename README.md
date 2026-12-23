@@ -12,6 +12,7 @@ Use the [contributor guidance](AGENTS.md) to choose a first-pass workflow, run t
 | Build a playable screen from its approved comp and source its visible artwork | [Implement an approved screen comp](skills/game-art-reference-selection/SKILL.md#implement-an-approved-screen-comp) |
 | Choose interface fonts, consolidate type sizes, or justify a new step | [Interface typography](skills/interface-typography/SKILL.md) |
 | Check typography or compare the playable screen with its approved comp | [Playtest review procedures](skills/game-playtest-audits/references/audits.md) |
+| Check a rule, bot prediction or replay before a balance study | [Gameplay outcomes and bot predictions](skills/game-playtest-audits/references/gameplay-outcomes.md) |
 | Measure a repeatable player route or review a specific symptom and compare candidates | [Focused Game Playtest Audits](skills/game-playtest-audits/SKILL.md) |
 | Look up rendering or game quality techniques by an observed symptom | [Rendering and quality technique index](skills/game-playtest-audits/references/technique-index.md) |
 

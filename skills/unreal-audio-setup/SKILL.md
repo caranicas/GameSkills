@@ -24,6 +24,6 @@ When retrofitting a legacy `CreateSound2D` or JSON playback pipeline without bre
 1. **Headless director tests.** Verify route/zone cue resolution, overlay muffle state, ducking attack/hold/release envelopes, stinger preservation, unmute recovery, and missing-cue fallback without an audio device.
 2. **Single-source attenuation and mute check.** In Play in Editor (or an audio smoke run), verify each slider affects only its own bus, muting and unmuting music restores the active zone track cleanly, and no bus is attenuated twice.
 3. **Transitions and overlays in Play.** Exercise zone transitions, stinger-to-loop handoffs, and pause/settings overlays; confirm smooth equal-power or quantized fades with no clicks, leaked voices, or stuck low-pass filters.
-4. **Asset and cook check.** Verify all manifest cues resolve, follow project asset prefixes, and cook cleanly under `Shipping` (paired with BrainFactory's `unreal-shipping-readiness` audit when available).
+4. **Asset and cook check.** Verify all manifest cues resolve, follow project asset prefixes, and cook cleanly under `Shipping`.
 
 Use the [example applications](references/examples.md) to check both greenfield and retrofit workflows.
