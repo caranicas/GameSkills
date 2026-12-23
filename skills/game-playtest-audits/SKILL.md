@@ -18,6 +18,6 @@ When a screen or control is being replaced, use the [replacement route compariso
 - **Measurements mode** reports the route, observations, counts, units and coverage. Keep cause, design judgments, fixes and estimates out of the report.
 - **Review mode** starts with the same evidence, then maps each material symptom to plausible candidates, a cheap comparison that can distinguish them, and cost. State the outcome that would support each candidate, classify untested candidates as hypotheses and distinguish estimated costs from measured ones. For rendering or broader quality symptoms, select relevant rows from the [technique index](references/technique-index.md).
 
-Use the [approved comp comparison](references/audits.md#compare-the-playable-game-to-an-approved-comp) when checking fidelity through a playable route. BrainFactory's `game-ui-review` skill covers UI authoring, Unreal widget review and capture helpers when available.
+Use the [approved comp comparison](references/audits.md#compare-the-playable-game-to-an-approved-comp) when checking fidelity through a playable route.
 
 Use [playable typography review](references/audits.md#review-playable-typography) for font, size and legibility checks. Use [Unreal effects review](references/unreal-effects.md) for visual behavior, transitions and cost evidence in Play. Use the [performance comparison](references/performance-comparison.md) to check a load-time, frame-time or memory change and its visual parity. During self-review, repeat the affected route after correcting a finding.

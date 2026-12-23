@@ -12,14 +12,14 @@
 | Screen, typography or input route | [Focused game playtest audits](skills/game-playtest-audits/SKILL.md) through the normal player route |
 | Gameplay rule, prediction or replay | [Gameplay outcomes and bot predictions](skills/game-playtest-audits/references/gameplay-outcomes.md) with an activating case and a control |
 | Unreal effect | [Unreal effects review](skills/game-playtest-audits/references/unreal-effects.md) in Play |
-| Unreal project setup | [Unreal project setup handoff check](skills/unreal-project-setup/SKILL.md#verify-the-handoff), plus BrainFactory's `unreal-cpp-standards` and `unreal-shipping-readiness` audits when available |
+| Unreal project setup | [Unreal project setup handoff check](skills/unreal-project-setup/SKILL.md#verify-the-handoff) |
 | Unreal speed pass | [Performance comparison](skills/game-playtest-audits/references/performance-comparison.md) with alternating before-and-after pairs and visual parity |
 | Unreal audio and music setup | [Unreal audio handoff check](skills/unreal-audio-setup/SKILL.md#verify-the-handoff) in headless tests and Play |
 | Project documentation | [Game docs handoff check](skills/game-docs-setup-and-retrofit/SKILL.md#verify-the-handoff) |
 
 ## Pull request review
 
-Review the committed head against the base, the agreed scope and these repository instructions. Use BrainFactory's [GitHub PR review](https://github.com/caranicas/BrainFactory/blob/cc77685e799bc88c9f33ceb300729098fbe19a8c/skills/github-pr-review/SKILL.md) when available. Check applicable Standards and Spec independently and verify that author evidence matches the reviewed revision, asset and runtime.
+Review the committed head against the base, the agreed scope and these repository instructions. Check the repository standards and the agreed behavior as separate passes, and verify that author evidence matches the reviewed revision, asset and runtime.
 
 - For skill and documentation changes, follow the authoring-to-review path, check links, headings and script references, and check that any moved example or regression check still has a clear home.
 - For code, trace an affected route from normal entry through its state changes. Reuse the owning validation, and check a relevant boundary, adjacent state or regression fixture. When a visible claim depends on runtime, check the scoped review evidence on the same revision.

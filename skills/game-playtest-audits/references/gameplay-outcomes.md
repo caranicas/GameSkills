@@ -5,7 +5,7 @@ Use a small controlled case to decide whether a surprising result comes from the
 ## Start with the rule
 
 1. Name the rule source, build, content release, mode, seed and acting side. Before changing the evaluator, write down the expected target, payment, timing, change and expiry. Flag ambiguous rules for a design decision.
-2. Make the effect observable. For immunity to a forced stance change, land the same hit with and without immunity. First prove that the unprotected target changes stance. An attack that only stuns cannot establish stance immunity.
+2. Make the effect observable. For knockdown immunity, use the same knockdown attack on a protected and an unprotected target. First prove that the unprotected target falls. A hit that only deals damage cannot show knockdown immunity.
 3. Vary one relevant input. For a team buff, try zero, one and several eligible recipients. Check each recipient and an ineligible bystander. For a threshold, test both sides. For a reaction, verify which option was selected, including a pass control when relevant.
 4. Restore the same starting state between cases. For limited uses, spend one, check the next cost or refusal, rewind and repeat. Also restore after spending a use. Compare the next action with a fresh run so leaked counters and unconditional resets are visible.
 
@@ -13,7 +13,7 @@ Use a small controlled case to decide whether a surprising result comes from the
 
 | Question | Evidence |
 | --- | --- |
-| Could the player act? | Record the legal offer and the authority's response on the same board. Include resource and card changes on rejection. |
+| Could the player act? | Record the legal offer and the authority's response in the same saved state. Include resource or inventory changes on rejection. |
 | What did the bot predict? | Capture quantities before payment, from the acting side's observation. Compare damage with damage, duration with duration and recipient counts with actual recipients. A preference score alone has no equivalent in the resolved state. |
 | What actually happened? | Submit through normal authority, resolve responses and inspect the result at the named boundary. Separate payment from later refunds. Check the result against the rule even when the bot agrees. |
 | Why was the move skipped? | Compare legal options with nominations and the final choice. If a direct command succeeds, label it scripted. Check whether the benefit expires before anyone can use it. |
