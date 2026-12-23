@@ -26,7 +26,7 @@ Outside the bakery at dusk, [Tansy](../../examples/tansy/README.md) nudges a mud
   - *"My mailbag is light tonight; I can stay if that cherry pie needs a taster."*
 - **Specific follow-ups leading to the next action:**
   - After the ridge answer, Bram sets the pie on the cooling sill and hands over a spare oil tin and wrapped slice (*"Take a slice for the climb, then—the east post always drafts."*), opening the handover prompt.
-  - After the stay answer, Bram laughs, nudges the porch door open with his clog, and waves Tansy inside (*"Hang your mailbag by the oven—Tansy already earned her share."*), handing control back to walk through the doorway.
+  - After the stay answer, Bram laughs, nudges the porch door open with his clog, and motions Wick inside as Tansy trots past them toward the hearth (*"Hang your mailbag by the oven, Wick—Tansy already earned her share."*), handing control back to walk through the doorway.
 - **Read-aloud check:** Speaking each branch straight into the next prompt exposes an abrupt jump (such as Bram asking about mail schedules right after Wick warns about fog) or an ambiguous pronoun (*"set it by the sill"* when the pie, oil tin and truffle are all in view).
 
 ## Verify the handoff
