@@ -10,6 +10,8 @@
 | --- | --- |
 | Character or wearable | [Character sculpt review](skills/character-sculpt-review/SKILL.md) for matched model evidence, [3D model review](skills/3d-model-review/SKILL.md) for form, fit or motion, and [surface review](skills/3d-model-review/references/character-surfaces.md) for materials and exports |
 | Screen, typography or input route | [Focused game playtest audits](skills/game-playtest-audits/SKILL.md) through the normal player route |
+| HUD, menu or Unreal UMG screen | [Game UI review](skills/game-ui-review/SKILL.md) (and [UMG review checks](skills/game-ui-review/references/unreal-umg.md) for Unreal), then [Focused game playtest audits](skills/game-playtest-audits/SKILL.md) through the normal player route |
+| Interactive game dialogue | [Game dialogue](skills/game-dialogue/SKILL.md) read-aloud check through the next action, plus [Focused game playtest audits](skills/game-playtest-audits/SKILL.md) for reading load and input routes |
 | Gameplay rule, prediction or replay | [Gameplay outcomes and bot predictions](skills/game-playtest-audits/references/gameplay-outcomes.md) with an activating case and a control |
 | Unreal effect | [Unreal effects review](skills/game-playtest-audits/references/unreal-effects.md) in Play |
 | Unreal project setup | [Unreal project setup handoff check](skills/unreal-project-setup/SKILL.md#verify-the-handoff) |
@@ -21,7 +23,7 @@
 
 Review the committed head against the base, the agreed scope and these repository instructions. Check the repository standards and the agreed behavior as separate passes, and verify that author evidence matches the reviewed revision, asset and runtime.
 
-- For skill and documentation changes, follow the authoring-to-review path, check links, headings and script references, and check that any moved example or regression check still has a clear home.
+- For skill and documentation changes, follow the authoring-to-review path, check links, headings and script references, and check that any moved example or regression check still has a clear home. Keep skill script tests beside the script they check (with empty `__init__.py` files in `skills/<skill>/` and `skills/<skill>/scripts/`) and run `python -B -m unittest discover -s skills` (Python 3.11+).
 - For code, trace an affected route from normal entry through its state changes. Reuse the owning validation, and check a relevant boundary, adjacent state or regression fixture. When a visible claim depends on runtime, check the scoped review evidence on the same revision.
 - For asset and visual changes, compare the accepted references and saved or imported candidate with the scoped review above. Record which claim each capture, clip or playtest establishes. Use the project's normal Editor checks for internal validation and follow its release rules for standalone packaging.
 - Report actionable findings and material gaps in evidence. For this repository, do not ask an author to produce a package merely to review a skill or a source change.
