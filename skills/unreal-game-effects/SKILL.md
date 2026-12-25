@@ -1,6 +1,6 @@
 ---
 name: unreal-game-effects
-description: Build real-time Unreal effects using Niagara, materials, procedural meshes, and simulated surfaces. Use for emitters, beams, water, molten flow, and interactions between effects.
+description: Build real-time Unreal effects using Niagara, materials, procedural meshes, and simulated surfaces. Use for emitters, beams, character effect fitting, water, molten flow, and interactions between effects.
 ---
 
 # Unreal game effects
@@ -18,6 +18,17 @@ For displaced oceans, falling sheets, floating objects, molten crust, steam and 
 - **Beam.** Give the beam geometry an explicit length, orientation and bounds. Drive the emissive pulse and its contribution in crossing smoke from the same pulse value.
 - **Editable assets.** Keep authored materials and emitter settings accessible in the Content Browser. When explaining provenance, distinguish an engine emitter template or primitive from the motion, materials and interaction logic authored for the effect.
 
+## Fit effects to a character roster
+
+Use this workflow when adding a shared character effect or updating the models it uses.
+
+1. Select the effect, its variant and eligible mesh components from character or loadout data. Keep shared defaults and explicit overrides in that data so the same binding path handles each roster entry.
+2. Measure the assembled character once its intended pose is applied. Use foot contact for the ground plane, the character's intended forward axis for facing, the posed silhouette for body extent, and the top of the visible head or headgear for crown clearance. Use each anchor only where the effect needs it. Cache the fit and measure again only when a mesh, attachment, scale, or pose change affects those anchors. Invalidate affected fits after reimport even when the asset reference stays the same. Let attachments and skinning carry the effect through ordinary movement.
+3. For a surface effect, include every intended visible mesh part and material slot, such as clothing and accessories. Build the pattern in a common character rest space, then carry its coordinates with the deformed surface so the pattern stays attached as the parts move.
+4. On rebind, release the previous mesh bindings, restore overridden materials, and stop or detach old emitters before applying the new selection. Use the same cleanup when clearing the effect.
+
+For example, a protective aura can place a ring at the planted feet and size a shell to the posed body and helmet. A ripple across the jacket and gloves can share a rest-space origin so both parts follow the wearer's motion as the arms bend.
+
 ## Review the saved effect
 
-Use the [Unreal effects review](../game-playtest-audits/references/unreal-effects.md) in Play. Correct supported findings and repeat the affected transitions before handoff.
+Use the [Unreal effects review](../game-playtest-audits/references/unreal-effects.md) in Play, including the roster sweep for character effects. Correct supported findings and repeat the affected transitions before handoff.
