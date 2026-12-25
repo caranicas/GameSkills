@@ -16,6 +16,14 @@ Freeze a frame to check shape and shading, then replay the transition. A straigh
 - If a spreading fire front advances in a straight line, inspect ignition arrival times across the surface. Follow the front around a gap and confirm an isolated patch stays unlit. Shut the source off and watch existing smoke finish.
 - Inspect both launches of a replayable burst at playback speed. For a beam, compare a bright frame, a dark frame and smoke beyond its endpoints.
 
+## Sweep the roster and poses
+
+- Trigger the effect through its normal route on every roster entry in each supported fitting pose. Record the model revision, variant, pose and result for each pair. At the player camera, check ground contact, facing, body coverage and crown clearance wherever the effect uses them. Check the entire intended surface, including separate parts and material slots. Add a side or oblique view if a gap is hidden.
+- Capture matched playback before and after a fit change. Keep the character, pose sequence, camera, lighting, exposure and trigger timing fixed. Include onset, movement through a bend or turn, return to the starting pose, and a second trigger. Watch for seams or patterns sliding over the skin. Record when fit is measured through a relevant change and an unchanged repeat to catch stale fits and redundant measurements.
+- Switch characters while the effect is active, then switch back. Check the selected variant and look for leftover particles, stale mesh bindings or material overrides on the previous character. After reimport, confirm that Play uses the new mesh revision. Repeat the affected roster-by-pose pairs and playback, including any other entries using the changed mesh or binding.
+
+For example, replay a protective aura from a planted stance through a crouch and back after reimporting a helmet. Check that the ring still meets the floor, the shell clears the revised helmet, and the ripple follows the jacket and gloves through the full motion. A clip captured before the reimport cannot establish the revised clearance.
+
 ## Water and contact
 
 - Frame near reflections, the moving silhouette and the distant horizon together. If foam blankets distant water, check the crest mask for gamma conversion. For debris, hold the camera through a trough and the next crest to see the ends rise at different times.
