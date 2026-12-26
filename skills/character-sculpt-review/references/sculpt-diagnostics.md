@@ -42,7 +42,15 @@ Once the crown and temple read correctly, use that checkpoint for a rear-fit cor
 
 Compare the drawing, prior sculpt and saved candidate at matched head size. Align to landmarks outside the edit and judge the expression before zooming in. Check the relative heights of brow, eyes, nose base, mouth and chin. For a smile, measure width and opening separately. For a gaze, compare visible eye white and iris coverage through any glasses or hood shadow. Turn to both three-quarter views to check that the far eye and mouth corner still read. If the proportions agree in clay, check pigment and lighting before moving more vertices.
 
-Choose landmarks that carry this character's likeness. When an eyelid hides too much of the eye, check its thickness and where its ends meet the surrounding surface. For a smile, compare the mouth corner, lip roll and opening at bust scale and in profile. If adjacent facial hair merges with the lip, check the two contours separately. For a bent digit that looks pointed, inspect thickness across the joint and orient each cross-section along the digit.
+Choose landmarks that carry this character's likeness. When an eyelid hides too much of the eye, check its thickness and where its ends meet the surrounding surface. For a smile, compare the mouth corner, lip roll and opening at bust scale and in profile. If adjacent facial hair merges with the lip, check the two contours separately.
+
+## The thumb looks detached or the fingers pinch
+
+Compare the drawing, previous sculpt and saved hand at the same scale in profile and at three quarters. Keep the wrist in frame. If the drawing hides the thumb behind the index finger in profile, use the front view to judge how far it sits from the palm. Trace the pad into the palm, the web to the index finger and the bend to the thumb tip. Compare the opening in the intended pose. For a grip, keep the prop in place to judge contact. In [Bram’s carrying pose](../../../examples/bram/turnaround.png), compare the thumbs against the rim of the pie tin.
+
+Isolate the hand in neutral clay. Turn it to see the palm, back and thumb side. Follow each finger from knuckle to pad. Check where a gap opens or closes as the hand turns. For a pointed or pinched bend, inspect the thickness across the joint and turn the cross-sections with the finger. If the thumb still looks detached after moving its tip, reshape the pad and web together.
+
+A closed mesh can still have a pinched finger, and a whole-body outline can hide the entire hand against the thigh. Recheck the affected angles on the dressed figure and inspect both hands when a shared edit changes them. Test the grip or finger curl in motion once a rig is available.
 
 ## A small defect appears in a crop
 
