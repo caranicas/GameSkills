@@ -15,6 +15,10 @@ Model the outline and the visible and concealed attachments before adding wear. 
 
 When a carried prop hides the costume, keep the carrying pose as the grip reference and select unobstructed construction views for hidden clothing. If expression defines the character, use a larger front, three-quarter and profile study to shape the cheek, lids and mouth opening.
 
+For a portrait, shape the socket under the brow and wrap the lid margins around the eye. Fit the cheekbone and the softer plane beneath it together in three-quarter view. In profile, follow the underside of the chin to the throat and the jaw angle toward the ear. Set the neck at the collar before shaping the taper beneath the jaw. Check the [jaw and neck in clay](../character-sculpt-review/references/sculpt-diagnostics.md#the-jaw-blends-into-the-neck).
+
+For a swept cut, mark the part and follow the largest locks up over the crown before adding smaller strands. Vary the cross-section along each lock, flatten overlapping sections and stagger the tips where the drawing breaks the silhouette. Check [root direction and overlap](../character-sculpt-review/references/sculpt-diagnostics.md#swept-hair-lies-flat-or-lifts-away-at-the-nape) from the exposed side and behind the ear.
+
 For painted work, start with a small area that includes the important material boundary. Sample strokes wholly inside each material and follow the direction and scale of the original brushwork. Group and taper curls at the ear and nape, then paint highlights along each lock's sweep. Use [character surface materials](../character-surface-materials/SKILL.md) for the full texture pass.
 
 ## Refine a scoped feature

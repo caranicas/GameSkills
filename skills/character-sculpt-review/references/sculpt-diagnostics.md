@@ -32,9 +32,17 @@ On meshes with verified vertex correspondence in the same coordinate frame, meas
 
 Compare the drawing, both earlier sculpts and the candidate in matched clay and studio light. Look for the intended edge shadow in clay and the broad face above it in the painted view. Recheck the visible opening against the same front and profile traces. Sampling both sides of the opening at corresponding heights can reveal a local shift that a single width or average would hide. For a rigged eye, check the pupil in three-quarter view and turn the gaze both ways to verify that the lid still fits.
 
+## The jaw blends into the neck
+
+Hold the mouth, ear and collar fixed in the comparison. Trace the front of the throat and the nape separately in profile. Compare neck width at the collar, halfway up and just under the jaw. A long flat shelf under the chin can come from a throat set too far back. Test its position before shortening the chin or scaling the head.
+
+Check the saved correction in clay from both three-quarter angles. Reverse the key. If a second ridge appears below the ear or runs into the mouth corner, soften the end of the jaw plane and preserve the lower lip relief. If the stripe remains in unlit color, inspect the [surface layers](../../3d-model-review/references/character-surfaces.md#locate-the-cause).
+
 ## Swept hair lies flat or lifts away at the nape
 
 Trace a few visible locks from root to tip in the character's own turnaround. Mark where each leaves the scalp, its highest point, where it falls across the head and which lock overlaps it from behind. For an asymmetric swept cut, check where the locks rise from the crown before falling to one side and whether a clipped temple follows the cranium. Check the crown lift in front and three-quarter views and the temple in profile.
+
+If the locks look like identical tubes, inspect the clay portrait with fine grain hidden. Check for repeated round sections, equally spaced bends and tips that end together. Change the broad sections and overlaps first. Follow each new strand back to its root in the opposite profile. A strand crossing the part can read as a band, and a blunt end can emerge behind the ear. Check that the new sweep still exposes the intended brow, ear and hairline at portrait size.
 
 Once the crown and temple read correctly, use that checkpoint for a rear-fit correction. In the profile behind the ear, compare the skull, the underside of the rear lock and its outer silhouette at several heights. Where the drawing calls for contact, tuck the underside toward the skull and taper the tip, keeping enough thickness for the lock to read from behind. Put the turnaround, previous model and revision side by side in the same profile and rear crops. Look for daylight in profile and distinct overlapping tips from behind. If closing the gap also shortens a visible tip, record that tradeoff.
 
