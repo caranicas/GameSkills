@@ -9,6 +9,8 @@ For a new full figure, establish the [construction views](../game-art-reference-
 
 Choose a role that reads from silhouette and equipment. Give each design cue a physical reason. Wick's broad brim shelters the lamp housing, the kerchief sits over the poncho, and the satchel needs a strap that reaches both attachments. Use a common scale and foot line for the front, side and back construction views.
 
+For a human hand, block in the wrist, palm and knuckle row together. Set the palm angle from the forearm and the intended gesture. Give the thumb a broad pad on the palm and shape the web to the index finger. Use the drawing to set the opening between them. Stagger the knuckles and carry the thickness of each finger through its bends to the fingertip. Check the [hand from both sides](../character-sculpt-review/references/sculpt-diagnostics.md#the-thumb-looks-detached-or-the-fingers-pinch) before adding nails or creases.
+
 Model the outline and the visible and concealed attachments before adding wear. Fit straps against the actual clothing. Keep the editable parts named for what an artist will change.
 
 When a carried prop hides the costume, keep the carrying pose as the grip reference and select unobstructed construction views for hidden clothing. If expression defines the character, use a larger front, three-quarter and profile study to shape the cheek, lids and mouth opening.
