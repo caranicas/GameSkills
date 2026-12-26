@@ -67,6 +67,43 @@ class ShippingReadinessAudit(unittest.TestCase):
         self.assertIn("1 guarded, 0 UNGUARDED (1 in non-runtime modules)", text)
         self.assertIn("Runtime /Game/ literals outside cook roots: 0", text)
         self.assertIn("Content/Developers/ assets:              0", text)
+        self.assertIn("Unsmudged Git LFS pointer assets:        0", text)
+        self.assertNotIn("require smudged LFS assets", text)
+
+    def test_distinguishes_git_lfs_pointers_from_tiny_redirector_stubs(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            write_project(root)
+            lfs_pointer = (
+                b"version https://git-lfs.github.com/spec/v1\n"
+                b"oid sha256:0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef\n"
+                b"size 123456\n"
+            )
+            maps_dir = root / "Content" / "Maps"
+            maps_dir.mkdir(parents=True, exist_ok=True)
+            (root / "Content" / "Art" / "SM_Prop.uasset").write_bytes(lfs_pointer)
+            (maps_dir / "Main.umap").write_bytes(lfs_pointer)
+            (root / "Content" / "Art" / "OldRedirector.uasset").write_bytes(b"\x00" * 512)
+            large_with_header = root / "Content" / "Art" / "T_Banner.uasset"
+            large_with_header.write_bytes(lfs_pointer + b"\x00" * 2048)
+
+            self.assertFalse(audit.is_git_lfs_pointer(large_with_header))
+
+            out = io.StringIO()
+            with contextlib.redirect_stdout(out):
+                err, blockers = audit.audit(root)
+
+        self.assertEqual((err, blockers), (0, 0))
+        text = out.getvalue()
+        self.assertIn("Unsmudged Git LFS pointer assets:        2", text)
+        self.assertIn("Content size and redirector checks require smudged LFS assets", text)
+        self.assertIn("Tiny .uasset (<1.6 KB, redirector risk): 1", text)
+        tiny_section = text.split("Tiny .uasset (<1.6 KB, redirector risk): 1", 1)[1].split(
+            "Top 8 largest assets:", 1
+        )[0]
+        self.assertIn("[CHECK]     512 B  Art/OldRedirector.uasset", tiny_section)
+        self.assertNotIn("Art/SM_Prop.uasset", tiny_section)
+        self.assertNotIn("Maps/Main.umap", tiny_section)
 
     def test_flags_blockers_and_warnings(self):
         with tempfile.TemporaryDirectory() as temp:

@@ -20,7 +20,10 @@ Follow Epic Games' official C++ Coding Standard for code and the Gamemakin UE5 S
 3. **Commit formatting and static-analysis config before feature code:**
    - Add a UE-aware `.clang-format` (Microsoft/Allman style, `ColumnLimit: 120`, `SortIncludes: Never`, and `StatementMacros: [UCLASS, USTRUCT, UENUM, UINTERFACE, UFUNCTION, UPROPERTY, GENERATED_BODY]`).
    - Add `.editorconfig` (UTF-8, consistent indentation and line endings) and a changed-lines format check script pinned to one `clang-format` version.
-   - Expose `-StaticAnalyzer=VisualCpp` (Windows) or `-StaticAnalyzer=Clang` in the project build script so Unreal Build Tool runs compiler static analysis cleanly over UE macros without extra setup. Optionally add `.clang-tidy` backed by UBT `-Mode=GenerateClangDatabase`.
+   - Expose `-StaticAnalyzer=VisualCpp` (Windows) or `-StaticAnalyzer=Clang` in the project build script so Unreal Build Tool runs compiler static analysis over UE macros without extra setup. Optionally add `.clang-tidy` backed by UBT `-Mode=GenerateClangDatabase`. In UE 5.8, project build wrappers must handle these UBT static-analysis behaviors:
+     - Any non-`None` `-StaticAnalyzer` sets `Target.bDisableLinking = true` and `Target.bIgnoreBuildOutputs = true`. Skip post-build executable checks, binary hashing, build-manifest writes, and packaging steps during static analysis. Otherwise a clean checkout fails after analysis, and a dirty checkout attributes the current commit to a stale executable.
+     - `-StaticAnalyzer=Clang` clears `Target.bUseUnityBuild` with `report-in-main-source-file=true`, without clearing `Target.bForceUnityBuild`. Passing `-ForceUnity` with `-StaticAnalyzer=Clang` still compiles unity wrappers and suppresses project `.cpp` diagnostics without error. Reject combining `-ForceUnity` with `-StaticAnalyzer=Clang` in the build wrapper.
+     - UBT sets `IntermediateEnvironment = Analyze` and appends `SA` to produce `<Target>SA` only on source-built engines. Installed Engine builds where `Engine/Build/InstalledBuild.txt` exists force `IntermediateEnvironment` back to `Default` and use `<Target>`. Check for `Engine/Build/InstalledBuild.txt` in any PCH-warming or intermediate-path helper.
 
 ## Authoring conventions
 
@@ -51,5 +54,5 @@ The load-time hotspot counts are advisory. They report file loads near JSON pars
 ## Review and handoff
 
 1. Run `python <skill-dir>/scripts/audit_unreal_cpp.py /path/to/UnrealProject --fail-on-critical` (add `--check-format` when `clang-format` is installed) and fix newly introduced regressions before merging.
-2. Verify changed lines pass the repo's `clang-format` check and build cleanly with `-ForceUnity` (plus `-StaticAnalyzer=VisualCpp` or `Clang` on substantial C++ changes).
+2. Verify changed lines pass the repository `clang-format` check, link a build with `-ForceUnity`, and run a separate `-StaticAnalyzer=VisualCpp` or `-StaticAnalyzer=Clang` pass without `-ForceUnity` on substantial C++ changes.
 3. Before release or milestone packaging, run the companion [Unreal shipping readiness](../unreal-shipping-readiness/SKILL.md) audit.
