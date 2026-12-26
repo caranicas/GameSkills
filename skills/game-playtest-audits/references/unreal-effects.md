@@ -16,6 +16,12 @@ Freeze a frame to check shape and shading, then replay the transition. A straigh
 - If a spreading fire front advances in a straight line, inspect ignition arrival times across the surface. Follow the front around a gap and confirm an isolated patch stays unlit. Shut the source off and watch existing smoke finish.
 - Inspect both launches of a replayable burst at playback speed. For a beam, compare a bright frame, a dark frame and smoke beyond its endpoints.
 
+## Check combined outcomes
+
+- Compare the [resolved outcomes](gameplay-outcomes.md#start-with-the-rule) with what appears at each contact. Aim past a bystander and check that only the intended target reacts. For a group shield with a speed boost on successful escape, include a trapped ally and a free ally. Both get the shield. Only the ally who escapes gets the boost.
+- At the player camera, hide travel and ambient particles. Can you tell which result reached the character from the motion on the body alone? If the chest hit drifts toward the waist in a crouch, compare its anchor with the posed torso. If a surface disappears entirely, check material compilation and the active mesh slots in Play.
+- Restore the other layers. Stagger the two responses and watch the shorter one end while the other continues. Repeat from the opposite side when supported. For video review, put matched examples in one edit at normal speed and replay a brief overlap slowly if needed.
+
 ## Sweep the roster and poses
 
 - Trigger the effect through its normal route on every roster entry in each supported fitting pose. Record the model revision, variant, pose and result for each pair. At the player camera, check ground contact, facing, body coverage and crown clearance wherever the effect uses them. Check the entire intended surface, including separate parts and material slots. Add a side or oblique view if a gap is hidden.
