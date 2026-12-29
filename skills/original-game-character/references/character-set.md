@@ -38,4 +38,4 @@ Look at every view enlarged, beside the drawing, before reading the scores. A hi
 
 Run the [seam and contact scan](../../3d-model-review/SKILL.md#scan-every-frame-for-seams-and-contacts) on the body, and again after the head is joined. Keep a list of clips that need new motion instead of bending the model to hide them.
 
-Show the owner the full figure first and then the face, with the drawing beside the model. Show faces early: likeness is where opinions differ most.
+Show each new face early, while it is still cheap to change. At handover, show the full figure and then the face, with the drawing beside each.

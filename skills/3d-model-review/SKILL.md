@@ -82,7 +82,7 @@ Save the clip, frame or timestamp and keep the original camera and pose for the 
 
 A held pose can look sound while the frames around it tear. For a rigged figure, measure every whole frame of every clip with a script and look at the worst frame of each kind:
 
-- **Tear:** two corners that touch at rest and come apart. Give both the same weights.
+- **Tear:** two corners at the same spot, on surfaces meant to stay joined, that come apart. Give both the same weights.
 - **Gap:** an open edge, such as a collar, cuff or hem, that lifts away from the part it rests on. A sleeve edge lifting with the arm is natural. A visible hole is not.
 - **Stretch:** an edge that grows far beyond its rest length. Soften the weights if one spike causes it.
 - **Contact:** hands, legs or hair passing into cloth, tested over the whole surface and not only at the corners.

@@ -20,7 +20,7 @@ If repeated point edits move a pinch from one view to another, inspect the mesh 
 
 ## Facets look noisy, flat or misplaced
 
-Put the drawing and the model side by side and count the planes on one cheek. Extra edges, or edges in other places, make a face look gaunt or cracked even when the outline fits. Merge triangles that belong to one drawn plane and give them one shading direction. Recoloring a stray triangle leaves a visible block.
+Put the drawing and the model side by side and count the planes on one cheek. Extra edges, or edges in other places, make a face look gaunt or cracked even when the outline fits. Merge triangles that belong to one drawn plane and bring their shading directions most of the way together. Leave some variation so the plane keeps a soft gradient. Recoloring a stray triangle leaves a visible block.
 
 If each plane is a single flat value, the face looks cel shaded. Compare the value across one large plane in the drawing and restore its soft gradient. Compare the same border on both sides of the face; a hard edge on one side alone reads as a fault.
 
@@ -66,9 +66,9 @@ Compare the hair lock by lock with the drawing, enlarged. An outline score says 
 - Tufts cut to shared borders leave black cracks and read as broken rock. Let each tuft overlap its neighbors and keep a rounded shoulder.
 - Dark slits between locks show first in the rear three-quarter view and at the crown. Run the roots deeper under the lock above.
 - A lock on the far side of a three-quarter view can look like a loose stick. Check that its root sits under the hair or hat band.
-- A drawing projected onto the hair smears when the head turns. Replace it with one tone per facet.
+- On faceted hair, a drawing projected onto the locks smears when the head turns. Use one tone per facet.
 
-After a correction, repeat the front, both three-quarter views, one profile and the back.
+After a correction, repeat all seven views, starting with the rear three-quarter.
 
 ## A feature loses its expression or shape
 

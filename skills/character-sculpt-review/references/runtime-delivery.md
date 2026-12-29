@@ -35,7 +35,7 @@ For Unreal-specific decisions, consult the current primary documentation for [re
 
 If dark cracks follow the facets in the game and the same file looks clean in the modeling application, move the camera closer. Lines that fade up close point to the texture layout. At a distance the engine uses smaller copies of the texture, and colors that sit side by side in the layout blend. A skin patch stored beside black hair picks up a dark edge.
 
-Shrink the texture to an eighth of its size and compare each triangle's average color with the full-size version. Large differences mark the patches with unlike neighbors. Rebuild the layout so connected facets share a piece, compare the close-up colors of both files to confirm they did not change, and repeat the check in the engine at the player camera.
+Shrink the texture to an eighth of its size and compare each triangle's average color with the full-size version. Large differences mark the patches with unlike neighbors. Rebuild the layout so connected facets of similar color share a piece and unlike colors sit apart, compare the close-up colors of both files to confirm they did not change, and repeat the check in the engine at the player camera.
 
 ## Check movement and export at handoff
 
