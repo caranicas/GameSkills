@@ -15,6 +15,7 @@ Set up input routing and screen navigation once at the foundation layer so indiv
 
 ## Focus, Back routing, and transitions
 
+- Build the whole loop before the second screen: main menu, a playable place, pause, back to the main menu, and quit. Follow [give every screen a way back](../../game-ui-review/SKILL.md#give-every-screen-a-way-back), with one shared Back action and a visible control that calls it.
 - Define up front whether Back/Cancel cancels an active entry transition or is gated until the screen settles, and test both early and settled presses on every modal.
 - Restore focus to a valid control whenever a modal or overlay pops so gamepad and keyboard navigation never strand the player.
 - Pair screen typography with [Interface typography](../../interface-typography/SKILL.md) and check live routes, replacement screens, and input gaps with [Focused Game Playtest Audits](../../game-playtest-audits/SKILL.md).
