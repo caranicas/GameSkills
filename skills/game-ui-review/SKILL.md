@@ -17,6 +17,18 @@ Use [UMG authoring](references/author-unreal-umg.md) to build an Unreal HUD or m
 
 When comparing captures or turning an approved interaction into a repeatable check, use the [evidence helpers](references/evidence-tools.md) on the project's recorded frames and state.
 
+## Give every screen a way back
+
+Build this with the first playable screen, prototypes and test rooms included. Players need it before anything else on the screen is finished.
+
+- Give each screen a way in from a menu, a way back to the screen that opened it, and a route to the main menu. Give the main menu a way to leave the game.
+- Make each route work with every supported device on its own. Put a Back control on the screen that a pointer can click and directional focus can reach, and bind the usual cancel inputs to the same action. A cancel key alone leaves out a player who is using only the mouse or doesn't know the key.
+- Open the pause menu the same way in every playable place, and keep the main menu one choice away from it.
+- On the way back, put focus on the entry the player came from and keep the choices they made.
+- When adding a screen, write down what opens it and where Back leads. Put both in the shared menu code so the next screen gets them without extra work.
+
+Before handoff, walk every screen from the main menu and out again, once per supported device with the others untouched. For example, open pause, then the skill tree, using only the mouse. Return to pause, go on to the main menu and quit. A screen that can't be left on one of the devices blocks the handoff. Keep the walk as an automated test when the project has a harness for it.
+
 ## Actions and choices
 
 - Teach actions through placement, movement, light, sound and clear control states before reaching for explanatory text. For example, [Bram](../../examples/bram/README.md)'s pie cooling on a lit sill beside an empty plate shows the next action without a caption. If a playtest reveals ambiguity that still needs words, describe the specific problem to the owner before adding copy.
