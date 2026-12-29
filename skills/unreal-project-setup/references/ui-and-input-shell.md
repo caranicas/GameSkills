@@ -7,6 +7,7 @@ Set up input routing and screen navigation once at the foundation layer so indiv
 - Enable `EnhancedInput` and author `UInputAction` assets grouped into layered `UInputMappingContext` assets (for example `IMC_Gameplay`, `IMC_Menu`, and `IMC_Modal`).
 - Add and remove mapping contexts by priority through `UEnhancedInputLocalPlayerSubsystem` when switching between gameplay and modal overlays.
 - Avoid scattering raw `WasInputKeyJustPressed` checks across actors or HUD widgets; route gameplay and UI actions through the active mapping context or UI activation stack.
+- For gamepads, follow [Game controller support](../../game-controller-support/SKILL.md) and its [Unreal notes](../../game-controller-support/references/unreal.md). Limit vibration messages in a PlayerController base class from the start.
 
 ## Choose CommonUI vs. plain UMG or Slate
 

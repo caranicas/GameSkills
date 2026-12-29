@@ -13,6 +13,7 @@
 | 3D scene or environment | [3D scene review](skills/3d-scene-review/SKILL.md) from the intended cameras and playable states |
 | Screen, typography or input route | [Focused game playtest audits](skills/game-playtest-audits/SKILL.md) through the normal player route |
 | HUD, menu or Unreal UMG screen | [Game UI review](skills/game-ui-review/SKILL.md) (and [UMG review checks](skills/game-ui-review/references/unreal-umg.md) for Unreal), then [Focused game playtest audits](skills/game-playtest-audits/SKILL.md) through the normal player route |
+| Controller support, vibration or a selection wheel | [Game controller support](skills/game-controller-support/SKILL.md#prove-it-with-the-real-controller) with a physical controller, and [controller diagnosis](skills/game-playtest-audits/references/controller-input.md) when a press goes missing |
 | Interactive game dialogue | [Game dialogue](skills/game-dialogue/SKILL.md) read-aloud check through the next action, plus [Focused game playtest audits](skills/game-playtest-audits/SKILL.md) for reading load and input routes |
 | Gameplay rule, prediction or replay | [Gameplay outcomes and bot predictions](skills/game-playtest-audits/references/gameplay-outcomes.md) with an activating case and a control |
 | Unreal effect | [Unreal effects review](skills/game-playtest-audits/references/unreal-effects.md) in Play |
