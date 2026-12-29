@@ -28,6 +28,10 @@ Inspect thin trim against curved armor from the front and in profile. A flat str
 
 If a detail changes the outline, forms an opening or casts a visible contact shadow in the drawing, inspect its geometry at the intended viewing distance. Under a reversed key, highlights should move while pigment boundaries stay registered. If a flush marking reads like a raised wire or needs a different representation, use [choose how to represent a detail](../../character-surface-materials/references/maps.md#choose-how-to-represent-a-detail) and recheck the result at detail and figure scale.
 
+## Compare contrast on faceted cloth
+
+Compare the spread of lightness inside the same rectangle of the drawing and the finished render, with the fabric grain on. Too much contrast between neighboring planes reads as camouflage, and too little reads as a flat sheet. Check thin light edge lines on the whole figure. Lines that look right in a close-up can read as wireframe on dark cloth.
+
 ## Decide what to keep
 
 If a mark appears only on the reopened export, compare it with the source from the same camera. Trace it to the receiving triangles and check the baked channels for a folded UV, a seam through the marking or color leaking across an island boundary. Compare a revised layout at the same resolution before increasing texture size.

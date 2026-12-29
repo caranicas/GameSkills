@@ -78,6 +78,17 @@ When a closed mouth line continues into overlapping cheek plates, trace it on bo
 
 Save the clip, frame or timestamp and keep the original camera and pose for the before-and-after comparison. If a dark seam hides the contact, add a side or rear view with neutral material and enough fill light to read both surfaces. Check the neighboring panel after the repair; correcting the joint can move the distortion into its support.
 
+### Scan every frame for seams and contacts
+
+A held pose can look sound while the frames around it tear. For a rigged figure, measure every whole frame of every clip with a script and look at the worst frame of each kind:
+
+- **Tear:** two corners at the same spot, on surfaces meant to stay joined, that come apart. Give both the same weights.
+- **Gap:** an open edge, such as a collar, cuff or hem, that lifts away from the part it rests on. A sleeve edge lifting with the arm is natural. A visible hole is not.
+- **Stretch:** an edge that grows far beyond its rest length. Soften the weights if one spike causes it.
+- **Contact:** hands, legs or hair passing into cloth, tested over the whole surface and not only at the corners.
+
+Report the clip, frame, place and distance. If the motion itself forces the fault, list the clip for new motion and leave the accepted shape alone.
+
 ## Review a local or batch revision
 
 Compare each saved asset with its prior version and protected regions. After deformation, inspect for collapsed or flipped faces, changed normals and movement outside the intended region. If successive edits lose an accepted feature, compare a local correction on the last version that preserved it before carrying over other changes.

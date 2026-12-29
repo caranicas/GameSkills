@@ -31,6 +31,12 @@ For runtime performance acceptance, use a revision-pinned packaged scene on targ
 
 For Unreal-specific decisions, consult the current primary documentation for [rendering budgets](https://dev.epicgames.com/documentation/unreal-engine/guidelines-for-optimizing-rendering-for-real-time-in-unreal-engine), [skeletal LODs](https://dev.epicgames.com/documentation/unreal-engine/skeletal-mesh-lods-in-unreal-engine) and [modular pose sharing](https://dev.epicgames.com/documentation/unreal-engine/working-with-modular-characters-in-unreal-engine). In particular, sharing a pose does not by itself reduce material sections or render-thread submission cost.
 
+### Dark lines appear only in the engine
+
+If dark cracks follow the facets in the game and the same file looks clean in the modeling application, move the camera closer. Lines that fade up close point to the texture layout. At a distance the engine uses smaller copies of the texture, and colors that sit side by side in the layout blend. A skin patch stored beside black hair picks up a dark edge.
+
+Shrink the texture to an eighth of its size and compare each triangle's average color with the full-size version. Large differences mark the patches with unlike neighbors. Rebuild the layout so connected facets of similar color share a piece and unlike colors sit apart, compare the close-up colors of both files to confirm they did not change, and repeat the check in the engine at the player camera.
+
 ## Check movement and export at handoff
 
 Compare the first and last frames of a loop and the frame of maximum motion. For a non-looping entrance, check the final pose and the [transition back to idle](../../3d-model-review/SKILL.md#check-the-fit-in-motion) in the receiving engine. On a two-handed carry, inspect the grip at both footfalls and peak lift. Check planted-foot drift against a visible floor at the intended travel speed. For modular topology, inspect the shared skeleton at seams in a squat, arm raise and cross-legged pose. Compare the authoring source with a fresh import at the same camera and verify decoded material images and animated attachments. Record the exact derivative and clip.
