@@ -5,6 +5,8 @@ description: Build or revise an original game-neutral character from a turnaroun
 
 # Original game character
 
+For several characters that share one finish, start with [build a set of characters](references/character-set.md).
+
 For a new full figure, establish the [construction views](../game-art-reference-selection/SKILL.md#check-the-turnaround) before sculpting. Compare the blockout and each shape pass with [seven-view overlays](../character-sculpt-review/references/seven-views.md). Fit the head including the hair mass in front, three-quarter and profile. Resolve crown height, temple width, cheek taper and jaw depth before cutting sockets. Measure eye spacing separately from opening width and height.
 
 Choose a role that reads from silhouette and equipment. Give each design cue a physical reason. Wick's broad brim shelters the lamp housing, the kerchief sits over the poncho, and the satchel needs a strap that reaches both attachments. Use a common scale and foot line for the front, side and back construction views.
@@ -18,6 +20,12 @@ When a carried prop hides the costume, keep the carrying pose as the grip refere
 For a portrait, shape the socket under the brow and wrap the lid margins around the eye. Fit the cheekbone and the softer plane beneath it together in three-quarter view. In profile, follow the underside of the chin to the throat and the jaw angle toward the ear. Set the neck at the collar before shaping the taper beneath the jaw. Check the [jaw and neck in clay](../character-sculpt-review/references/sculpt-diagnostics.md#the-jaw-blends-into-the-neck).
 
 For a swept cut, mark the part and follow the largest locks up over the crown before adding smaller strands. Vary the cross-section along each lock, flatten overlapping sections and stagger the tips where the drawing breaks the silhouette. Check [root direction and overlap](../character-sculpt-review/references/sculpt-diagnostics.md#swept-hair-lies-flat-or-lifts-away-at-the-nape) from the exposed side and behind the ear.
+
+For faceted hair, build whole locks. Give each one a broad middle, one ridge and a pointed tip, and hide its root under the lock above, like shingles. Trace neighboring locks from one view and seat them on one smooth hair volume that fits all the outlines, so they do not cut through each other. For full or curly hair, build each tuft as a rounded dome that runs into its neighbors. Give each facet one clean tone. Check the locks for [strips, rubble and gaps](../character-sculpt-review/references/sculpt-diagnostics.md#hair-reads-as-strips-or-rubble).
+
+For a faceted face, enlarge the drawing and list its planes before cutting any. Name each group of triangles after its drawn plane, keep the borders between planes crisp and let a soft gradient remain inside each one. Every edge should be one you can point to on the sheet.
+
+For a bare arm or a sleeve, measure ring sections on the sheet from shoulder to wrist and build one continuous surface through them. Add a few large pointed folds where the drawing has them. Weight coat skirts, hems and hip items partly to the thigh beneath them, test several amounts and keep the best measured result.
 
 For painted work, start with a small area that includes the important material boundary. Sample strokes wholly inside each material and follow the direction and scale of the original brushwork. Group and taper curls at the ear and nape, then paint highlights along each lock's sweep. Use [character surface materials](../character-surface-materials/SKILL.md) for the full texture pass.
 

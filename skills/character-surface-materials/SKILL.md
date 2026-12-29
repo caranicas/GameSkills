@@ -22,6 +22,10 @@ Before baking fine detail, inspect the destination UVs around narrow rims and pa
 
 For a game-bound derivative, distinguish authoring material regions from runtime material sections. Many solid-color regions can share a palette, atlas or supported vertex-color shader while preserving their roughness and metal response. Compare the section savings with texture memory and shader cost before choosing. Bake only inputs that vary: use constants for uniform channels, including black emissive, and test resolution at the actual portrait and figure sizes. A constant channel inside an otherwise useful packed map does not make that whole texture redundant. See [runtime delivery checks](../character-sculpt-review/references/runtime-delivery.md) when preparing or assessing an export.
 
+On faceted cloth, match the contrast between neighboring planes to the drawing. Compare the spread of lightness inside the same rectangle of the drawing and the finished render, with the fabric grain on. Too much contrast reads as camouflage and too little as a flat sheet. Where the drawing shows thin light lines along plane edges, test them on the whole figure: lines that look right in a close-up can read as wireframe on dark cloth.
+
+When every facet has its own texture patch, keep patches that touch on the model together in the layout, group pieces of similar color and extend each piece's own color well past its edge. Then run the [distance check](../character-sculpt-review/references/runtime-delivery.md#dark-lines-appear-only-in-the-engine).
+
 On worn equipment and props, apply edge wear to exposed bevels and fit raised bindings to the underlying cross sections. Keep contact surfaces clear of paint and light effects.
 
 ## Save and review

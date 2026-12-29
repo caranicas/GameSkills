@@ -18,6 +18,18 @@ When an eye corner looks pinched, compare clay and unlit color from the same ang
 
 If repeated point edits move a pinch from one view to another, inspect the mesh across the whole transition. Where crowded edges or overlapping patches interrupt a broad plane, rebuild that span between stable landmarks on a copy. Check the previously accepted outline and the new interior planes before restoring the finish.
 
+## Facets look noisy, flat or misplaced
+
+Put the drawing and the model side by side and count the planes on one cheek. Extra edges, or edges in other places, make a face look gaunt or cracked even when the outline fits. Merge triangles that belong to one drawn plane and give them one shading direction. Recoloring a stray triangle leaves a visible block.
+
+If each plane is a single flat value, the face looks cel shaded. Compare the value across one large plane in the drawing and restore its soft gradient. Compare the same border on both sides of the face; a hard edge on one side alone reads as a fault.
+
+A shaded patch that follows one plane's border can come from a stored shading direction that differs from the real surface. Compare the two before repainting.
+
+## An arm or sleeve looks blocky
+
+A shoulder with its own closed ring reads as a cap set onto the arm. Trace the outline from the neck to the elbow in front and back views and look for a step the drawing lacks. Rebuild that span as one surface. For a hand, separate finger pieces read as spikes; check that the back of the hand runs into the fingers without a break.
+
 ## A flush joint casts a second crease
 
 Trace the intended line on the drawing and mark where it rises, branches or ends. If the sculpt shows a second line across a broad face, take sections at the start of the extra line, its strongest point and just beyond its end. Sample both surfaces a little back from their bevels. Compare their depths and slopes in the closed pose. Two edges can line up in profile while one face sits well behind the other.
@@ -45,6 +57,18 @@ Trace a few visible locks from root to tip in the character's own turnaround. Ma
 If the locks look like identical tubes, inspect the clay portrait with fine grain hidden. Check for repeated round sections, equally spaced bends and tips that end together. Change the broad sections and overlaps first. Follow each new strand back to its root in the opposite profile. A strand crossing the part can read as a band, and a blunt end can emerge behind the ear. Check that the new sweep still exposes the intended brow, ear and hairline at portrait size.
 
 Once the crown and temple read correctly, use that checkpoint for a rear-fit correction. In the profile behind the ear, compare the skull, the underside of the rear lock and its outer silhouette at several heights. Where the drawing calls for contact, tuck the underside toward the skull and taper the tip, keeping enough thickness for the lock to read from behind. Put the turnaround, previous model and revision side by side in the same profile and rear crops. Look for daylight in profile and distinct overlapping tips from behind. If closing the gap also shortens a visible tip, record that tradeoff.
+
+## Hair reads as strips or rubble
+
+Compare the hair lock by lock with the drawing, enlarged. An outline score says nothing about the locks inside it.
+
+- Narrow locks side by side read as strips or planks. Merge them into fewer, wider leaves with a curved upper edge and one tip.
+- Tufts cut to shared borders leave black cracks and read as broken rock. Let each tuft overlap its neighbors and keep a rounded shoulder.
+- Dark slits between locks show first in the rear three-quarter view and at the crown. Run the roots deeper under the lock above.
+- A lock on the far side of a three-quarter view can look like a loose stick. Check that its root sits under the hair or hat band.
+- A drawing projected onto the hair smears when the head turns. Replace it with one tone per facet.
+
+After a correction, repeat the front, both three-quarter views, one profile and the back.
 
 ## A feature loses its expression or shape
 
