@@ -8,6 +8,7 @@ class ADirectionalLight;
 class ASpringPool;
 class AReplayEffects;
 class AStormStudy;
+class ASnowExhibit;
 class UNiagaraComponent;
 class UNiagaraSystem;
 class UProceduralMeshComponent;
@@ -60,6 +61,7 @@ private:
     UPROPERTY() TObjectPtr<UNiagaraComponent> Steam;
     UPROPERTY() TObjectPtr<UNiagaraComponent> Spray;
     UPROPERTY() TObjectPtr<UNiagaraComponent> Smoke;
+    UPROPERTY(Transient) TObjectPtr<ASnowExhibit> Snow;
     UPROPERTY(Transient) TObjectPtr<ACameraActor> StudyCamera;
     UPROPERTY(Transient) TObjectPtr<UMaterialInstanceDynamic> Molten;
     int32 View = 2;
@@ -68,6 +70,8 @@ private:
     bool bQuenching = true;
     float CooledFraction = 0.f;
     float Orbit = 0.f;
+    void SnowfieldView();
+    void SnowstormView();
     void ChooseView(int32 Index);
     void PositionCamera();
     void UpdateSources();

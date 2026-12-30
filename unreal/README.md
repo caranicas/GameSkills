@@ -35,6 +35,8 @@ Open **Content → EffectsRoom → EffectsRoom** and press **Play**. Play opens 
 | **5** | Gold firework | Press **Space** to launch one burst. Follow the rising trail through the bloom and falling embers. [Watch the firework](firework.mp4). |
 | **6** | Oil slick | **Space** ignites one edge. Watch the flame tips lift away and the dark smoke drift past the last burning patch. Press **Space** again to restore the sheen. [Watch the fire and smoke](oil-slick.mp4), [compare the flame revisions](oil-fire-comparison.mp4), or [compare the earlier spread patterns](oil-spread-comparison.mp4). |
 | **7** | Storm sea and wreckage | Follow the broken hull section and loose timbers over crossing swells. **Space** triggers lightning and thunder. Press **7** again to reset the debris. [Watch the storm sea with sound](storm-sea-and-wreckage.mp4) or [compare the earlier wet-floor study](dark-storm.mp4). |
+| **9** | Interactive snowfield | Stamp footprints, roll the ball, and shake snow from the branch. |
+| **0** | Winter light and snowstorm | Carry the tracks into a lower view and compare sunlight, moonlight, whiteout and an ice halo. |
 
 Hold **←** or **→** to orbit in views 2–7. [Compare the original and revised ocean, lily pool, and steam](water-revision.mp4) or [watch the original room tour](water-studies.mp4).
 
@@ -47,6 +49,27 @@ The revised lava is the approved GameSkills reference for molten flow. It has ra
 The ocean material retains the displaced swells and uses the studio lights for specular highlights. Fine wind ripples fade as they approach pixel size in the distance. The lily-pool renderer builds a continuous waterfall through dense groups of falling parcels and draws separated drops individually. The contact steam uses translucent wisps, upward launch, curl noise, and a crosswind that bends the plume as it rises.
 
 [Compare the same spray with the rainbow off and on](spray-rainbow.png). In the contact view at 1280 × 720 on an RTX 5090, median whole-frame GPU time ranged from 0.85 to 0.86 ms across four 210-frame samples with the tint enabled or disabled.
+
+### Snowfield and winter weather
+
+Open the Effects Room in Unreal Engine 5.8 and press **Play**. Use **9** for a higher snowfield camera and **0** for the low weather camera. The cameras share the same tracks and snow loads. The surface pauses while another exhibit is open.
+
+| Key | Action |
+| --- | --- |
+| **Left click / drag** in **9** | Press one boot print into the snow or walk a trail where you drag. |
+| **Enter** | Walk a repeatable line of alternating footprints. |
+| **Space** | Send the ball across the snow and into the loaded branch. |
+| **B** | Shake snow from the branch at its current load. |
+| **Backspace** | Clear tracks, restore branch snow and reset the ball. |
+| **[** / **]** | Cycle low sun, noon, moonlight, whiteout and ice halo. |
+| **↑** / **↓** | Raise or lower the wind. |
+| **Page Up** / **Page Down** | Raise or lower snowfall. Heavy snowfall refills tracks when refill is on. |
+| **←** / **→** | Orbit the active camera. |
+
+Each comparison switch is available in either view. **Q** drifts, **E** tracks, **T** refill, **U** accumulation, **I** contact powder, **O** snowfall, **P** spindrift, **G** grains, **H** glints, **N** soft backlit edges, **M** blue sky fill, **Y** ice halo. Hide the tracks with **E**, then press it again to see the stored cuts and rims. Use **T** to hold them through a weather change. The snow, branch and lighting rig spawn at runtime.
+
+[Watch the snowfield and winter weather comparison](snowfield-weather.mp4). This clip is a visual benchmark candidate pending approval.
+
 
 Open **NS_Flames**, **NS_Smoke**, or **NS_Laser** in Niagara to edit an effect. Select **Effects controls** in the level to adjust the laser pulse period in seconds.
 
