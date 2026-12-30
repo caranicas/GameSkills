@@ -16,6 +16,18 @@ If the issue follows one asset across views, isolate it with [3D model review](.
 
 For Niagara, real-time materials and simulated surfaces, use the [Unreal effects review](../game-playtest-audits/references/unreal-effects.md).
 
+## Hold the view still
+
+A single screenshot can hide flicker. Run the scene in the player's renderer with the camera at rest and save about eight frames in a row. Subtract the darkest value of each pixel from its brightest and view the result as a picture. Only things meant to move should show, such as a breathing character or a flame. Include a floor seen at a low angle, a ceiling or beam from below, and any flat sheet such as a sign, card or painted mark.
+
+When a resting surface lights up in that picture, use the pattern to find the cause:
+
+- **Whole surface switches between two looks.** A material is comparing a position with a value the surface sits exactly on. Look for a height, edge or side test with no blend and no off switch.
+- **Torn or striped patches that change with the camera.** Two surfaces share the same place. Hide one. If the tearing stops, separate them or remove the covered part.
+- **Shimmer only along shadows or thin edges.** Turn off that shadow or the temporal smoothing in turn and see which one the movement follows.
+
+Change one thing at a time and repeat the same frames. Swapping the mesh can stop the flicker while the faulty material stays in use elsewhere, so put the original mesh back once and confirm that the correction holds there too.
+
 ## Modular layout and overlay checks
 
 - Reopen two populated modular layouts. Check connector alignment at landings and verify key paths and spans from each authored camera. A roof fixture or overhang can obscure a joined span even when the walkable surface is clear.

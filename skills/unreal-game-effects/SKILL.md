@@ -26,12 +26,22 @@ Give each response a recognizable origin, direction and finish. For example, let
 
 If several responses share a mesh overlay, give each its own start time and mask on that recipient. Clear each channel when it finishes and restore the original material when the last one ends. Check [combined outcomes in Play](../game-playtest-audits/references/unreal-effects.md#check-combined-outcomes).
 
+## Materials that measure their own object
+
+Some materials read a pixel's height or position on its object, for example to darken the foot of a wall or stop paint at a set line.
+
+- Give each optional band its own on/off test, such as `Height > 0 && z < Height`. Keep the "off" value out of the comparison itself.
+- Blend across a small width wherever a position decides between two looks. Flat sheets and the undersides of blocks lie exactly at height zero, and rounding there changes from frame to frame.
+- Preview the material on a thin sheet, on the underside of a block and on a tall wall before using it across a level.
+
+For example, a plaster material with an optional damp line at the floor should look the same on Bram's ceiling whether the line is set to zero or left out. Then [hold the view still](../3d-scene-review/SKILL.md#hold-the-view-still) in the running game.
+
 ## Fit effects to a character roster
 
 Use this workflow when adding a shared character effect or updating the models it uses.
 
 1. Select the effect, its variant and eligible mesh components from character or loadout data. Keep shared defaults and explicit overrides in that data so the same binding path handles each roster entry.
-2. Measure the assembled character once its intended pose is applied. Use foot contact for the ground plane, the character's intended forward axis for facing, the posed silhouette for body extent, and the top of the visible head or headgear for crown clearance. Use each anchor only where the effect needs it. Cache the fit and measure again only when a mesh, attachment, scale, or pose change affects those anchors. Invalidate affected fits after reimport even when the asset reference stays the same. Let attachments and skinning carry the effect through ordinary movement.
+2. Measure the assembled character once its intended pose is applied. Use foot contact for the ground plane, the character's intended forward axis for facing, the posed silhouette for body extent, and the top of the visible head or headgear for crown clearance. Use each anchor only where the effect needs it. For something held or worn on a hand or foot, measure the middle of the modeled hand or foot from its skinned vertices, leaving out held props, and save it as a socket when the model is imported. A shared skeleton can place the wrist joint well outside a character sculpted with closer arms. Cache the fit and measure again only when a mesh, attachment, scale, or pose change affects those anchors. Invalidate affected fits after reimport even when the asset reference stays the same. Let attachments and skinning carry the effect through ordinary movement.
 3. For a surface effect, include every intended visible mesh part and material slot, such as clothing and accessories. Build the pattern in a common character rest space, then carry its coordinates with the deformed surface so the pattern stays attached as the parts move.
 4. On rebind, release the previous mesh bindings, restore overridden materials, and stop or detach old emitters before applying the new selection. Use the same cleanup when clearing the effect.
 
