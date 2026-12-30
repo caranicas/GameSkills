@@ -34,6 +34,8 @@ For example, replay a protective aura from a planted stance through a crouch and
 
 ## Water and contact
 
+For feedback such as “the water looks wrong,” “the puddle barely ripples” or “the wake disappears from above,” use [water diagnosis](water-diagnosis.md) to isolate the visible layer in Play.
+
 - Frame near reflections, the moving silhouette and the distant horizon together. If foam blankets distant water, check the crest mask for gamma conversion. For debris, hold the camera through a trough and the next crest to see the ends rise at different times.
 - At waterfall shutoff, check that the last parcels land, the sheet clears and waves can still tilt floating objects away from the impact. Restart the source and repeat. If the sheet looks beaded, check how dense parcels are grouped into a continuous surface.
 - Compare freshly quenched lava and hot lava at the same flow time. The contact region should change while upstream channels match. Divert the waterfall and check that spray moves to the new landing point while existing steam drifts from the old one.

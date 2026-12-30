@@ -1,13 +1,13 @@
 ---
 name: unreal-game-effects
-description: Build real-time Unreal effects using Niagara, materials, procedural meshes, and simulated surfaces. Use for emitters, beams, character effect fitting, water, molten flow, and interactions between effects.
+description: Build real-time Unreal effects using Niagara, materials, procedural meshes, and simulated surfaces. Use for emitters, beams, character effect fitting, water, molten flow, and interactions between effects. Also use when someone says their water does not look right or needs help choosing a realistic or stylized water look.
 ---
 
 # Unreal game effects
 
 Choose a visible event to judge at the player camera. For example, when a fire goes out, the flame collapses, the light fades, and the last smoke continues upward. Preview the event against a simple background with enough contrast to see both bright edges and thin translucent regions.
 
-For displaced oceans, falling sheets, floating objects, molten crust, steam and spray optics, follow the [water and contact studies](references/water-and-contact.md).
+For water art direction, start with [choose the water look](references/water-and-contact.md#choose-the-water-look). The same reference covers displaced oceans, falling sheets, floating objects, molten crust, steam and spray optics. For a visible problem with existing water, use [water diagnosis](../game-playtest-audits/references/water-diagnosis.md).
 
 ## Fire, smoke and beams
 
