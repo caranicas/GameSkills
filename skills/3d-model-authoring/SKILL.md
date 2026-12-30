@@ -9,6 +9,8 @@ Start from the selected reference and the latest approved editable source. For a
 
 For a new full-body character, establish the [construction views](../game-art-reference-selection/SKILL.md#check-the-turnaround) and [seven-view turnaround](../character-sculpt-review/references/seven-views.md) before modeling. Reuse the selected sheet when it already exists. Otherwise, prepare it from the chosen references at one consistent level of detail. If the user requested design approval first, present the sheet and wait for that approval before sculpting. For revisions, keep the approved sheet as the comparison baseline.
 
+Before using a new or revised character sheet, [review the hands and feet](../game-art-reference-selection/SKILL.md#review-hands-and-feet) in each affected view.
+
 ## Build the form
 
 - Establish scale, axes and the support or attachment point. Use the view that resolves each dimension. A front drawing can fix width while leaving depth uncertain.

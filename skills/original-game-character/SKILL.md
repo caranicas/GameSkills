@@ -9,6 +9,8 @@ For several characters that share one finish, start with [build a set of charact
 
 For a new full figure, establish the [construction views](../game-art-reference-selection/SKILL.md#check-the-turnaround) before sculpting. Compare the blockout and each shape pass with [seven-view overlays](../character-sculpt-review/references/seven-views.md). Fit the head including the hair mass in front, three-quarter and profile. Resolve crown height, temple width, cheek taper and jaw depth before cutting sockets. Measure eye spacing separately from opening width and height.
 
+Use the [hands and feet review](../game-art-reference-selection/SKILL.md#review-hands-and-feet) on new or revised figure drawings before sculpting and on revised pose renders before handoff.
+
 Choose a role that reads from silhouette and equipment. Give each design cue a physical reason. Wick's broad brim shelters the lamp housing, the kerchief sits over the poncho, and the satchel needs a strap that reaches both attachments. Use a common scale and foot line for the front, side and back construction views.
 
 For a human hand, block in the wrist, palm and knuckle row together. Set the palm angle from the forearm and the intended gesture. Give the thumb a broad pad on the palm and shape the web to the index finger. Use the drawing to set the opening between them. Stagger the knuckles and carry the thickness of each finger through its bends to the fingertip. Check the [hand from both sides](../character-sculpt-review/references/sculpt-diagnostics.md#the-thumb-looks-detached-or-the-fingers-pinch) before adding nails or creases.

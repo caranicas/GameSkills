@@ -6,6 +6,8 @@ Use this when several characters must reach the same finish, whether one artist 
 
 Give every character the same sheets: one full-figure sheet and one head sheet, each with the same views in the same order. Write down which side carries each asymmetric item. Compare leg order, waist height, hair length and parting between views before modeling. When two views contradict each other, record which one governs. A model can match only one of them.
 
+[Review hands and feet](../../game-art-reference-selection/SKILL.md#review-hands-and-feet) across the sheets before modeling. Group crops by figure and view so each revised drawing can be checked against its own pose.
+
 ## Approve one character as the target
 
 Take one character to the finish you want and get the owner's approval on the whole figure and on the face. Show the drawing and the model side by side under the same background and light. Use that character as the bar for the rest. Compare each new figure with its own drawing for likeness and with the approved character for finish.
