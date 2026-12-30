@@ -64,6 +64,10 @@ Compare the hair lock by lock with the drawing, enlarged. An outline score says 
 
 - Narrow locks side by side read as strips or planks. Merge them into fewer, wider leaves with a curved upper edge and one tip.
 - Tufts cut to shared borders leave black cracks and read as broken rock. Let each tuft overlap its neighbors and keep a rounded shoulder.
+- Slivers, wobbling borders and blade-thin tips mean separate locks are passing through each other. Sample points on each lock and test whether any lie inside another. If they do, rebuild the area as [overlapping tiers](../../original-game-character/SKILL.md#original-game-character) with shared valley points. Nudging single locks apart moves the fault to another view.
+- Hair that was clean and turned to scraps after an outline fix usually had single tip points pulled outward. Return to the last clean version and move each free end as one piece.
+- Level rows with a zigzag hem read as roof tiles or scales. Compare the lock direction in profile and from behind, turn the tiers to follow the sweep and vary where the tips end.
+- Level bands across a wavy lock read as a flat ribbon. Run its edges along the lock and give it depth.
 - Dark slits between locks show first in the rear three-quarter view and at the crown. Run the roots deeper under the lock above.
 - A lock on the far side of a three-quarter view can look like a loose stick. Check that its root sits under the hair or hat band.
 - On faceted hair, a drawing projected onto the locks smears when the head turns. Use one tone per facet.
