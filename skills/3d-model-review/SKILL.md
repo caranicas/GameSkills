@@ -48,6 +48,7 @@ Label the finished view **Studio light** and use it to judge the intended appear
 | The ridge or dent persists in neutral clay | Check the silhouette, surface normals and intersections around the edge. An oblique view can reveal which part casts the shadow. |
 | A stripe or highlight persists in unlit base color | Inspect the pigment, UVs and projection boundaries on the visible surface. |
 | The same crease appears in clay and unlit color | [Check for overlapping causes](../character-sculpt-review/references/sculpt-diagnostics.md#a-small-defect-appears-in-a-crop). Compare the two edges again after correcting the form. |
+| Skin or background shows through a strap or panel in jagged triangles | Check for faces that point inward before moving the part. In a closed piece, recalculate the facing and compare. One-sided materials hide those faces from outside. |
 | The mark appears only in the lit material | Disable the normal map and bump separately, then together. If the mark remains, move the key and check contact shadows, roughness and reflections. |
 
 For a suspected false shadow, compare grayscale values in the affected patch and on an adjoining plane of the same material. Balanced light helps when the key favors one side. Return to color and inspect the actual edge for a hue or saturation shift even when the values agree.

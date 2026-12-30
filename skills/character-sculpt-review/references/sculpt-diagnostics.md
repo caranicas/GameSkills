@@ -69,6 +69,8 @@ Compare the hair lock by lock with the drawing, enlarged. An outline score says 
 - Level rows with a zigzag hem read as roof tiles or scales. Compare the lock direction in profile and from behind, turn the tiers to follow the sweep and vary where the tips end.
 - Level bands across a wavy lock read as a flat ribbon. Run its edges along the lock and give it depth.
 - Dark slits between locks show first in the rear three-quarter view and at the crown. Run the roots deeper under the lock above.
+- Check swept hair in the profile and three-quarter view that show the side of the face it sweeps away from. If the locks past the face fall apart or barely show there, the side the hair falls toward has only one row or reaches too little forward. [Build its depth](../../original-game-character/SKILL.md#original-game-character), then compare the outline in these views with the previous version as well as the drawing. A gain in the other views can hide a loss in these.
+- Neighboring facets that jump between light and dark make sound locks look broken. Compare the tones within one lock and each facet's shading direction with the [authoring settings](../../original-game-character/SKILL.md#original-game-character) before reshaping.
 - A lock on the far side of a three-quarter view can look like a loose stick. Check that its root sits under the hair or hat band.
 - On faceted hair, a drawing projected onto the locks smears when the head turns. Use one tone per facet.
 
