@@ -51,6 +51,8 @@ private:
     UPROPERTY() TObjectPtr<UProceduralMeshComponent> Water;
     UPROPERTY() TObjectPtr<UProceduralMeshComponent> Smoke;
     UPROPERTY(Transient) TObjectPtr<UMaterialInstanceDynamic> Slick;
+    UPROPERTY() TObjectPtr<UMaterialInterface> FireworkSmokeMaterial;
+    UPROPERTY() TObjectPtr<UMaterialInterface> FireworkWaterMaterial;
     UPROPERTY(Transient) TObjectPtr<UProceduralMeshComponent> FireworkSmoke;
     UPROPERTY(Transient) TObjectPtr<UProceduralMeshComponent> FireworkWater;
     UPROPERTY(Transient) TObjectPtr<UProceduralMeshComponent> Reflection;

@@ -14,7 +14,7 @@ Freeze a frame to check shape and shading, then replay the transition. A straigh
 
 - If a launch disappears on the first capture, let materials finish compiling and replay from a fresh start before judging brightness.
 - If a spreading fire front advances in a straight line, inspect ignition arrival times across the surface. Follow the front around a gap and confirm an isolated patch stays unlit. Shut the source off and watch existing smoke finish.
-- Inspect both launches of a replayable burst at playback speed. For a beam, compare a bright frame, a dark frame and smoke beyond its endpoints.
+- Inspect both launches of a replayable burst at playback speed. Use the [replayable firework checks](replayable-fireworks.md) for paused layer comparisons, backward and forward seeks, and cleanup. For a beam, compare a bright frame, a dark frame and smoke beyond its endpoints.
 
 ## Check combined outcomes
 
