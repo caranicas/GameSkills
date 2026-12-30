@@ -3,6 +3,7 @@
 #include "SpringPool.h"
 #include "ReplayEffects.h"
 #include "StormStudy.h"
+#include "RainPuddleStudy.h"
 #include "Camera/CameraActor.h"
 #include "Camera/CameraComponent.h"
 #include "Components/InputComponent.h"
@@ -112,6 +113,7 @@ void AWaterExhibit::BeginPlay()
     Spray->SetAllowScalability(false);
     Molten = Lava->CreateDynamicMaterialInstance(0);
     StudyCamera = GetWorld()->SpawnActor<ACameraActor>();
+    Puddles = GetWorld()->SpawnActor<ARainPuddleStudy>(GetActorLocation(), FRotator::ZeroRotator);
     GetWorldTimerManager().SetTimerForNextTick(this, &AWaterExhibit::ContactView);
     EnableInput(GetWorld()->GetFirstPlayerController());
     if (!InputComponent)
@@ -123,11 +125,14 @@ void AWaterExhibit::BeginPlay()
     InputComponent->BindKey(EKeys::Five, IE_Pressed, this, &AWaterExhibit::FireworkView);
     InputComponent->BindKey(EKeys::Six, IE_Pressed, this, &AWaterExhibit::OilView);
     InputComponent->BindKey(EKeys::Seven, IE_Pressed, this, &AWaterExhibit::StormView);
+    InputComponent->BindKey(EKeys::Eight, IE_Pressed, this, &AWaterExhibit::PuddleView);
     InputComponent->BindKey(EKeys::SpaceBar, IE_Pressed, this, &AWaterExhibit::ReplayStudy);
     InputComponent->BindKey(EKeys::J, IE_Pressed, this, &AWaterExhibit::ToggleWater);
     InputComponent->BindKey(EKeys::K, IE_Pressed, this, &AWaterExhibit::ToggleLava);
     InputComponent->BindKey(EKeys::D, IE_Pressed, this, &AWaterExhibit::DivertWater);
     InputComponent->BindKey(EKeys::R, IE_Pressed, this, &AWaterExhibit::ToggleBow);
+    InputComponent->BindKey(EKeys::C, IE_Pressed, this, &AWaterExhibit::TogglePuddleAngle);
+    InputComponent->BindKey(EKeys::P, IE_Pressed, this, &AWaterExhibit::TogglePuddleMotion);
 }
 
 void AWaterExhibit::StudioView()
@@ -152,10 +157,16 @@ void AWaterExhibit::StormView()
 {
     if (Storm) ChooseView(7);
 }
+void AWaterExhibit::PuddleView()
+{
+    if (Puddles)
+        ChooseView(8);
+}
 void AWaterExhibit::ReplayStudy()
 {
     if(ReplayStudies && (View==5 || View==6)) ReplayStudies->Replay();
     if (View == 7 && Storm) Storm->Strike();
+    if (View == 8 && Puddles) Puddles->Footstep();
 }
 void AWaterExhibit::ChooseView(int32 Index)
 {
@@ -170,6 +181,8 @@ void AWaterExhibit::ChooseView(int32 Index)
         ReplayStudies->SelectStudy(View == 5, View == 6);
     if (Storm)
         Storm->SetRunning(View == 7);
+    if (Puddles)
+        Puddles->SetRunning(View == 8);
     Sea->SetVisibility(View == 3);
     Smoke->SetVisibility(View == 2);
     UpdateSources();
@@ -214,6 +227,12 @@ void AWaterExhibit::PositionCamera()
         Offset = FRotator(11, Orbit, 0).Vector() * 1270;
         Fov = 66.f;
     }
+    else if (View == 8 && Puddles)
+    {
+        Pivot = Puddles->GetActorLocation() + FVector(0, 0, bPuddleHighAngle ? 10 : 24);
+        Offset = FRotator(bPuddleHighAngle ? 53 : 28, -9 + Orbit, 0).Vector() * (bPuddleHighAngle ? 625 : 570);
+        Fov = 57.f;
+    }
     else
         return;
     StudyCamera->GetCameraComponent()->SetFieldOfView(Fov);
@@ -225,6 +244,11 @@ void AWaterExhibit::PositionCamera()
 
 void AWaterExhibit::ToggleWater()
 {
+    if (View == 8 && Puddles)
+    {
+        Puddles->ToggleRain();
+        return;
+    }
     if (View == 4 && Pool)
     {
         Pool->ToggleFlow();
@@ -245,8 +269,28 @@ void AWaterExhibit::DivertWater()
 }
 void AWaterExhibit::ToggleBow()
 {
+    if (View == 8 && Puddles)
+    {
+        Puddles->ToggleRefraction();
+        return;
+    }
     bBow = !bBow;
     UpdateSources();
+}
+
+void AWaterExhibit::TogglePuddleAngle()
+{
+    if (View == 8 && Puddles)
+    {
+        bPuddleHighAngle = !bPuddleHighAngle;
+        PositionCamera();
+    }
+}
+
+void AWaterExhibit::TogglePuddleMotion()
+{
+    if (View == 8 && Puddles)
+        Puddles->ToggleMotion();
 }
 
 void AWaterExhibit::UpdateSources()
@@ -255,6 +299,8 @@ void AWaterExhibit::UpdateSources()
     Fall->SetVisibility(bWater && View == 2);
     Lava->SetVisibility(bHot && View == 2);
     LavaGlow->SetVisibility(bHot && View == 2);
+    Spray->SetVisibility(View == 2);
+    Steam->SetVisibility(View == 2);
     const float V = (Foot.Y - LavaStart) / LavaLength;
     bQuenching = false;
     if (bWater && bHot && V >= 0.f && V <= 1.f)
