@@ -1,6 +1,6 @@
 ---
 name: unreal-game-effects
-description: Build real-time Unreal effects using Niagara, materials, procedural meshes, and simulated surfaces. Use for emitters, beams, character effect fitting, water, molten flow, and interactions between effects.
+description: Build real-time Unreal effects using Niagara, materials, procedural meshes, and simulated surfaces. Use for emitters, beams, character effect fitting, water, molten flow, deformable snow and winter weather, and interactions between effects.
 ---
 
 # Unreal game effects
@@ -46,6 +46,10 @@ Use this workflow when adding a shared character effect or updating the models i
 4. On rebind, release the previous mesh bindings, restore overridden materials, and stop or detach old emitters before applying the new selection. Use the same cleanup when clearing the effect.
 
 For example, a protective aura can place a ring at the planted feet and size a shell to the posed body and helmet. A ripple across the jacket and gloves can share a rest-space origin so both parts follow the wearer's motion as the arms bend.
+
+## Snow and winter weather
+
+Use [snowfield and winter weather](references/snow-and-winter-weather.md) when snow must hold a track, collect on objects, or respond to wind and changing light.
 
 ## Review the saved effect
 

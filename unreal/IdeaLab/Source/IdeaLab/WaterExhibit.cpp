@@ -1,4 +1,5 @@
 #include "WaterExhibit.h"
+#include "SnowExhibit.h"
 #include "WaterSurfaceGrid.h"
 #include "SpringPool.h"
 #include "ReplayEffects.h"
@@ -123,6 +124,8 @@ void AWaterExhibit::BeginPlay()
     InputComponent->BindKey(EKeys::Five, IE_Pressed, this, &AWaterExhibit::FireworkView);
     InputComponent->BindKey(EKeys::Six, IE_Pressed, this, &AWaterExhibit::OilView);
     InputComponent->BindKey(EKeys::Seven, IE_Pressed, this, &AWaterExhibit::StormView);
+    InputComponent->BindKey(EKeys::Nine, IE_Pressed, this, &AWaterExhibit::SnowfieldView);
+    InputComponent->BindKey(EKeys::Zero, IE_Pressed, this, &AWaterExhibit::SnowstormView);
     InputComponent->BindKey(EKeys::SpaceBar, IE_Pressed, this, &AWaterExhibit::ReplayStudy);
     InputComponent->BindKey(EKeys::J, IE_Pressed, this, &AWaterExhibit::ToggleWater);
     InputComponent->BindKey(EKeys::K, IE_Pressed, this, &AWaterExhibit::ToggleLava);
@@ -157,19 +160,30 @@ void AWaterExhibit::ReplayStudy()
     if(ReplayStudies && (View==5 || View==6)) ReplayStudies->Replay();
     if (View == 7 && Storm) Storm->Strike();
 }
+void AWaterExhibit::SnowfieldView(){ChooseView(9);}
+void AWaterExhibit::SnowstormView(){ChooseView(0);}
+
 void AWaterExhibit::ChooseView(int32 Index)
 {
+    const bool bSnowView = Index == 9 || Index == 0;
+    if (bSnowView && !Snow)
+        Snow = GetWorld()->SpawnActor<ASnowExhibit>(FVector(0, 0, 55000), FRotator::ZeroRotator);
     View = Index;
     Orbit = 0;
     PositionCamera();
-    if (auto* PC = GetWorld()->GetFirstPlayerController())
-        PC->SetViewTarget(View == 1 && OriginalCamera ? OriginalCamera.Get() : StudyCamera.Get());
+    if (!bSnowView)
+    {
+        if (auto* PC = GetWorld()->GetFirstPlayerController())
+            PC->SetViewTarget(View == 1 && OriginalCamera ? OriginalCamera.Get() : StudyCamera.Get());
+    }
     if (Pool)
         Pool->SetRunning(View == 4);
     if (ReplayStudies)
         ReplayStudies->SelectStudy(View == 5, View == 6);
     if (Storm)
         Storm->SetRunning(View == 7);
+    if (Snow)
+        Snow->SetView(bSnowView, View == 0);
     Sea->SetVisibility(View == 3);
     Smoke->SetVisibility(View == 2);
     UpdateSources();
@@ -299,7 +313,7 @@ void AWaterExhibit::Tick(float DeltaSeconds)
     if (Molten && Next != CooledFraction)
         Molten->SetScalarParameterValue(TEXT("Contact"), Next);
     CooledFraction = Next;
-    if (View == 1)
+    if (View == 1 || View == 9 || View == 0)
         return;
     if (auto* PC = GetWorld()->GetFirstPlayerController())
     {

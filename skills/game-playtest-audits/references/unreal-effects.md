@@ -38,3 +38,7 @@ For example, replay a protective aura from a planted stance through a crouch and
 - At waterfall shutoff, check that the last parcels land, the sheet clears and waves can still tilt floating objects away from the impact. Restart the source and repeat. If the sheet looks beaded, check how dense parcels are grouped into a continuous surface.
 - Compare freshly quenched lava and hot lava at the same flow time. The contact region should change while upstream channels match. Divert the waterfall and check that spray moves to the new landing point while existing steam drifts from the old one.
 - Orbit spray at a frozen frame with the rainbow contribution enabled and disabled. Check that the color stays within visible spray and disappears at other angles.
+
+## Snow and winter weather
+
+Use the [snow review](snow-and-winter-weather.md) for persistent tracks, branch shedding, ground spindrift, and light changes across connected views.
