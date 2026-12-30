@@ -18,6 +18,14 @@ For displaced oceans, falling sheets, floating objects, molten crust, steam and 
 - **Beam.** Give the beam geometry an explicit length, orientation and bounds. Drive the emissive pulse and its contribution in crossing smoke from the same pulse value.
 - **Editable assets.** Keep authored materials and emitter settings accessible in the Content Browser. When explaining provenance, distinguish an engine emitter template or primitive from the motion, materials and interaction logic authored for the effect.
 
+## Compose character effects by outcome
+
+Map each resolved change to its recipient and contact time. Let the ability define the launch and path. Reuse the same response whenever a character receives the same outcome. For a preview, specify which conditions succeeded and which recipients were skipped.
+
+Give each response a recognizable origin, direction and finish. For example, let a shield close inward around the torso while a speed boost sweeps up from the boots. Fit a chest impact to the posed torso or a chest socket. Add fine highlights along the moving edge once the larger motion reads at the player camera.
+
+If several responses share a mesh overlay, give each its own start time and mask on that recipient. Clear each channel when it finishes and restore the original material when the last one ends. Check [combined outcomes in Play](../game-playtest-audits/references/unreal-effects.md#check-combined-outcomes).
+
 ## Fit effects to a character roster
 
 Use this workflow when adding a shared character effect or updating the models it uses.
