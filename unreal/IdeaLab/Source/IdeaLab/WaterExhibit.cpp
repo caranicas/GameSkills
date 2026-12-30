@@ -233,8 +233,10 @@ void AWaterExhibit::PositionCamera()
     }
     else if (View == 5 && ReplayStudies)
     {
-        Pivot = ReplayStudies->GetActorLocation() + FVector(0, 0, 251);
-        Offset = FRotator(4, Orbit, 0).Vector() * 1020;
+        // Include the launch and the mirrored bloom below the waterline.
+        Pivot = ReplayStudies->GetActorLocation() + FVector(0, 0, 60);
+        Offset = FRotator(3, Orbit, 0).Vector() * 1220;
+        Fov = 68.f;
     }
     else if (View == 6 && ReplayStudies)
     {

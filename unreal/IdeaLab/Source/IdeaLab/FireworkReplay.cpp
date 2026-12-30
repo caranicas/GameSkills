@@ -10,7 +10,7 @@ constexpr float RiseTime = 1.15f;
 constexpr float Duration = 8.f;
 constexpr float WaterHeight = 1.5f;
 constexpr float ReflectionHeight = WaterHeight + 1.1f;
-constexpr float WaterExtent = 960.f;
+constexpr float WaterExtent = 1580.f;
 constexpr int32 ShellCount = 2;
 
 FVector Rise(float Age)
@@ -46,10 +46,8 @@ void AReplayEffects::InitializeFirework()
     FireworkSmoke = AddMesh(TEXT("Firework smoke"));
     FireworkWater = AddMesh(TEXT("Firework water"));
     Reflection = AddMesh(TEXT("Firework reflection"));
-    FireworkSmoke->SetMaterial(0, LoadObject<UMaterialInterface>(nullptr,
-        TEXT("/Game/EffectsRoom/Replay/M_BurstSmoke.M_BurstSmoke")));
-    FireworkWater->SetMaterial(0, LoadObject<UMaterialInterface>(nullptr,
-        TEXT("/Game/EffectsRoom/Replay/M_BurstWater.M_BurstWater")));
+    FireworkSmoke->SetMaterial(0, FireworkSmokeMaterial);
+    FireworkWater->SetMaterial(0, FireworkWaterMaterial);
     Reflection->SetMaterial(0, SparkMaterial);
     FireworkSmoke->TranslucencySortPriority = -1;
     const TArray<FVector> Points{
@@ -240,7 +238,17 @@ void AReplayEffects::RenderFireworks(FVector Eye, float DeltaSeconds)
     }
 
     if (WaterSurface)
+    {
         WaterSurface->SetScalarParameterValue(TEXT("ReplayTime"), FireworkTime);
+        const FName BurstParameters[] = {TEXT("BurstA"), TEXT("BurstB")};
+        for (int32 Index = 0; Index < ShellCount; ++Index)
+        {
+            const FVector Center = Centers.IsValidIndex(Index) ? Centers[Index] : FVector::ZeroVector;
+            const float FlashLevel = bLights && Flashes.IsValidIndex(Index) ? Flashes[Index] : 0.f;
+            WaterSurface->SetVectorParameterValue(BurstParameters[Index], FLinearColor(
+                .5f + Center.X / (2.f * WaterExtent), .5f + Center.Y / (2.f * WaterExtent), FlashLevel, 0));
+        }
+    }
 
     auto Streak = [&](FVector A, FVector B, float Width, FLinearColor Color, bool bGlint)
     {
@@ -258,9 +266,9 @@ void AReplayEffects::RenderFireworks(FVector Eye, float DeltaSeconds)
         const float Wave = FMath::Sin(P.X * .25f + P.Y * .074f + FireworkTime * 5.4f)
             + .42f * FMath::Sin(P.X * .41f - P.Y * .16f - FireworkTime * 4.2f);
         P += Across * (Wave * 7.f);
-        const float Length = 1.4f + 1.8f * FMath::Abs(Wave);
-        Color.A *= (.21f + .22f * FMath::Abs(Wave)) * FMath::SmoothStep(0.0, 30.0, B.Z);
-        Glints.Strip(P - Forward * Length, P + Forward * Length, Across, Width * 4.8f, Width * 5.4f, Color);
+        const float Length = 1.5f + 2.2f * FMath::Abs(Wave);
+        Color.A *= (.19f + .20f * FMath::Abs(Wave)) * FMath::SmoothStep(0.0, 30.0, B.Z);
+        Glints.Strip(P - Forward * Length, P + Forward * Length, Across, Width * 3.f, Width * 3.6f, Color);
     };
 
     const float Drag = Shell == EShell::Willow ? 1.55f : 1.24f;
@@ -317,7 +325,7 @@ void AReplayEffects::RenderFireworks(FVector Eye, float DeltaSeconds)
                     if (Glimmer > .23f)
                     {
                         const FVector Grain = B - FVector(0, 0, K * 1.7f);
-                        Streak(Grain - FVector(0, 0, 2), Grain, .68f,
+                        Streak(Grain - FVector(0, 0, 2), Grain, .90f,
                             FLinearColor(1, .82f, .40f, Glimmer * Alpha), false);
                     }
                 }

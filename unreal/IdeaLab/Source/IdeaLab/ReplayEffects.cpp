@@ -8,6 +8,7 @@
 #include "Widgets/SOverlay.h"
 #include "Widgets/Text/STextBlock.h"
 #include "Styling/CoreStyle.h"
+#include "UObject/ConstructorHelpers.h"
 
 namespace
 {
@@ -35,6 +36,13 @@ float FilmDensity(FVector P)
 
 AReplayEffects::AReplayEffects()
 {
+    static ConstructorHelpers::FObjectFinder<UMaterialInterface> BurstSmoke(
+        TEXT("/Game/EffectsRoom/Replay/M_BurstSmoke.M_BurstSmoke"));
+    static ConstructorHelpers::FObjectFinder<UMaterialInterface> BurstWater(
+        TEXT("/Game/EffectsRoom/Replay/M_BurstWater.M_BurstWater"));
+    FireworkSmokeMaterial = BurstSmoke.Object;
+    FireworkWaterMaterial = BurstWater.Object;
+
     PrimaryActorTick.bCanEverTick = true;
     SetRootComponent(CreateDefaultSubobject<USceneComponent>(TEXT("Study origin")));
     Particles = CreateDefaultSubobject<UProceduralMeshComponent>(TEXT("Visual particles"));
