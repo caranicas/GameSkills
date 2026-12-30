@@ -1,19 +1,25 @@
 ---
 name: unreal-game-effects
-description: Build real-time Unreal effects using Niagara, materials, procedural meshes, and simulated surfaces. Use for emitters, beams, character effect fitting, water, molten flow, and interactions between effects.
+description: Build real-time Unreal effects using Niagara, materials, procedural meshes, and simulated surfaces. Use for emitters, beams, character effect fitting, water art direction and troubleshooting, molten flow, deformable snow and winter weather, and interactions between effects.
 ---
 
 # Unreal game effects
 
 Choose a visible event to judge at the player camera. For example, when a fire goes out, the flame collapses, the light fades, and the last smoke continues upward. Preview the event against a simple background with enough contrast to see both bright edges and thin translucent regions.
 
-For displaced oceans, falling sheets, floating objects, molten crust, steam and spray optics, follow the [water and contact studies](references/water-and-contact.md).
+For water art direction, start with [choose the water look](references/water-and-contact.md#choose-the-water-look). The same reference covers displaced oceans, falling sheets, floating objects, [interactive rain puddles](references/water-and-contact.md#interactive-rain-puddles), molten crust, steam and spray optics. For a visible problem with existing water, use [water diagnosis](../game-playtest-audits/references/water-diagnosis.md).
+
+## Build a first pass the user can tune
+
+1. Restate what the user sees and what should read at the intended camera. Pick a visual benchmark with them when available. Record the source or revision, the specific cue it demonstrates, and whether it is exploratory or approved. See [effects references](../game-art-reference-selection/SKILL.md#effects-references).
+2. Build the largest readable shape and the main motion first. Add contact, shading and accents where the shot needs them. Explain each relevant term through a control and its on-screen result. For a boat, displacement raises the surface under the hull, and foam gives the wake a white trail the player can follow from above. Give the user a short request they can reuse in those terms.
+3. Expose independent preview toggles or sliders for the layers the user needs to compare. Use the existing preview controls when possible. Save a baseline preset and provide a repeatable trigger and reset with the same starting state, inputs and camera. For example, replay one boat pass and toggle wake foam while the swell and boat motion continue.
 
 ## Fire, smoke and beams
 
 - **Spreading surface fire.** Vary travel time smoothly across connected patches and give each patch its own burnout time. Drive the surface glow and flame births from those same times.
 - **Carry a flame look to a moving source.** Sample the reference emitter at its base, edge and lifted tips. Drive its heat colors and scrolling noise with each new particle’s phase. Anchor the bright base to the active patch and let short-lived tips detach and cool. Release smoke at the patch’s position during its burn, then advance each puff from its stored birth position. Record through burnout so the rise, expansion and fade remain visible.
-- **Replayable bursts.** Frame the launch trail, peak bloom and last falling embers in one shot. Set up a second trigger after the first fades.
+- **Replayable bursts.** Frame the launch trail, peak bloom and last falling embers in one shot. Set up a second trigger to light the earlier smoke. Use the [replayable firework construction guide](references/replayable-fireworks.md) for shell shapes, timed layers and comparison controls.
 - **Flame and smoke.** Give the flame a compact, bright base and a faster-breaking tip. Give the smoke its own emitter, rise speed, lifetime and opacity envelope. Fade the nearby light independently of those remaining particles.
 - **Beam.** Give the beam geometry an explicit length, orientation and bounds. Drive the emissive pulse and its contribution in crossing smoke from the same pulse value.
 - **Editable assets.** Keep authored materials and emitter settings accessible in the Content Browser. When explaining provenance, distinguish an engine emitter template or primitive from the motion, materials and interaction logic authored for the effect.
@@ -46,6 +52,10 @@ Use this workflow when adding a shared character effect or updating the models i
 4. On rebind, release the previous mesh bindings, restore overridden materials, and stop or detach old emitters before applying the new selection. Use the same cleanup when clearing the effect.
 
 For example, a protective aura can place a ring at the planted feet and size a shell to the posed body and helmet. A ripple across the jacket and gloves can share a rest-space origin so both parts follow the wearer's motion as the arms bend.
+
+## Snow and winter weather
+
+Use [snowfield and winter weather](references/snow-and-winter-weather.md) when snow must hold a track, collect on objects, or respond to wind and changing light.
 
 ## Review the saved effect
 

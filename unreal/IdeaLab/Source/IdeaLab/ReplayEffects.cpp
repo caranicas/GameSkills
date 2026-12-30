@@ -8,21 +8,10 @@
 #include "Widgets/SOverlay.h"
 #include "Widgets/Text/STextBlock.h"
 #include "Styling/CoreStyle.h"
+#include "UObject/ConstructorHelpers.h"
 
 namespace
 {
-constexpr float RiseTime = 1.35f;
-FVector Rise(float Age)
-{
-    const float U = FMath::Clamp(Age / RiseTime, 0.f, 1.f);
-    return FVector(6 * U, 13 * U + 1.7f * FMath::Sin(U * 8), 9 + 337 * U * (1.48f - .48f * U));
-}
-
-FVector StarPosition(FVector Velocity, float T)
-{
-    return Velocity * ((1. - FMath::Exp(-1.32 * T)) / 1.32) + FVector(0, 3.2 * T * T, -23 * T * T);
-}
-
 constexpr int32 Across = 83, Along = 109;
 constexpr float Cell = 4.f, TimeRange = 12.f, MaxFlameLife = 2.3f;
 constexpr float MaxSmokeLife = 3.6f;
@@ -47,6 +36,13 @@ float FilmDensity(FVector P)
 
 AReplayEffects::AReplayEffects()
 {
+    static ConstructorHelpers::FObjectFinder<UMaterialInterface> BurstSmoke(
+        TEXT("/Game/EffectsRoom/Replay/M_BurstSmoke.M_BurstSmoke"));
+    static ConstructorHelpers::FObjectFinder<UMaterialInterface> BurstWater(
+        TEXT("/Game/EffectsRoom/Replay/M_BurstWater.M_BurstWater"));
+    FireworkSmokeMaterial = BurstSmoke.Object;
+    FireworkWaterMaterial = BurstWater.Object;
+
     PrimaryActorTick.bCanEverTick = true;
     SetRootComponent(CreateDefaultSubobject<USceneComponent>(TEXT("Study origin")));
     Particles = CreateDefaultSubobject<UProceduralMeshComponent>(TEXT("Visual particles"));
@@ -66,17 +62,18 @@ void AReplayEffects::BeginPlay()
     Smoke->SetMaterial(0, SmokeMaterial);
     Water->SetMaterial(0, SlickMaterial);
     Slick = Water->CreateDynamicMaterialInstance(0);
+    InitializeFirework();
     SelectStudy(false, false);
     if (auto* Viewport = GetWorld()->GetGameViewport())
     {
         auto HintText = [this]()
         {
             if (bFirework)
-                return FText::FromString(TEXT("Space  |  Launch firework"));
+                return FireworkHint();
             return FText::FromString(BurnAge < 0 ? TEXT("Space  |  Ignite slick") : TEXT("Space  |  Reset slick"));
         };
         Hint = SNew(SOverlay)
-            .Visibility_Lambda([this]() { return bOil || bFirework ? EVisibility::HitTestInvisible : EVisibility::Collapsed; })
+            .Visibility_Lambda([this]() { return bOil || (bFirework && bShowFireworkHint) ? EVisibility::HitTestInvisible : EVisibility::Collapsed; })
             + SOverlay::Slot().HAlign(HAlign_Center).VAlign(VAlign_Bottom).Padding(0, 0, 0, 20)
             [
                 SNew(STextBlock)
@@ -93,13 +90,19 @@ void AReplayEffects::EndPlay(const EEndPlayReason::Type Reason)
     if (auto* Viewport = GetWorld()->GetGameViewport(); Viewport && Hint)
         Viewport->RemoveViewportWidgetContent(Hint.ToSharedRef());
     Hint.Reset();
+    ResetFirework();
     Super::EndPlay(Reason);
 }
 void AReplayEffects::SelectStudy(bool Firework, bool Oil)
 {
     bFirework = Firework;
     bOil = Oil;
-    Blooms.Reset();
+    ResetFirework();
+    FireworkWater->SetVisibility(Firework);
+    if (Firework)
+        EnableInput(GetWorld()->GetFirstPlayerController());
+    else
+        DisableInput(GetWorld()->GetFirstPlayerController());
     BurnAge = -1;
     Particles->ClearAllMeshSections();
     Smoke->ClearAllMeshSections();
@@ -112,20 +115,7 @@ void AReplayEffects::SelectStudy(bool Firework, bool Oil)
 void AReplayEffects::Replay()
 {
     if (bFirework)
-    {
-        FBloom& B = Blooms.AddDefaulted_GetRef();
-        B.Origin = FVector(0, float(Random.FRandRange(-9, 9)), 0);
-        constexpr int32 Count = 128;
-        const float Rotation = float(Random.FRandRange(0.f, 2 * PI));
-        for (int32 I = 0; I < Count; ++I)
-        {
-            const float Z = 1 - 2 * (I + .5f) / Count, R = FMath::Sqrt(1 - Z * Z);
-            const float Angle = I * 2.399963f + Rotation + float(Random.FRandRange(-.08f, .08f));
-            const FVector Dir(R * FMath::Cos(Angle), R * FMath::Sin(Angle), Z);
-            B.Stars.Add({Dir * float(Random.FRandRange(222, 275)), float(Random.FRandRange(1.50f, 2.66f)),
-                         float(Random.FRandRange(0.f, 2 * PI)), float(Random.FRandRange(.70f, 1.32f))});
-        }
-    }
+        StartFirework();
     else if (bOil)
     {
         BurnAge = BurnAge < 0 ? 0.f : -1.f;
@@ -133,59 +123,6 @@ void AReplayEffects::Replay()
             Slick->SetScalarParameterValue(TEXT("BurnAge"), BurnAge);
     }
 }
-void AReplayEffects::RenderFireworks(FVector Eye)
-{
-    FEffectCards Cards;
-    auto Streak = [&](FVector A, FVector B, float W, FLinearColor Color)
-    {
-        FVector Side = FVector::CrossProduct(B - A, Eye - A).GetSafeNormal();
-        Cards.Strip(A, B, Side, W * .64f, W, Color);
-    };
-    for (const FBloom& B : Blooms)
-    {
-        for (int32 K = 0; K < 23; ++K)
-        {
-            const float T = B.Age - K * .022f;
-            if (T <= 0 || T > RiseTime)
-                continue;
-            const float F = 1.f - K / 23.f;
-            const FVector Spark = B.Origin + Rise(T) - FVector(0, 0, 2.f * (1 - F));
-            Streak(Spark - FVector(0, .4, 2.6), Spark, .5f + F * 1.3f,
-                   FLinearColor(1, .35f + .46f * F, .085f, F * F));
-        }
-        const float Age = B.Age - RiseTime;
-        if (Age < 0)
-            continue;
-        const FVector Center = B.Origin + Rise(RiseTime);
-        if (Age < .13f)
-        {
-            float F = 1 - Age / .13f;
-            Streak(Center - FVector(0, 0, 6 * F), Center + FVector(0, 0, 6 * F), 7 * F,
-                   FLinearColor(1, .95f, .72f, F));
-        }
-        for (const FStar& S : B.Stars)
-        {
-            const float Tail = .16f + .27f * FMath::Min(Age, 1.f);
-            for (int32 K = 0; K < 8; ++K)
-            {
-                const float End = Age - Tail * K / 8.f;
-                if (End <= 0 || End > S.Life)
-                    continue;
-                const float Start = FMath::Max(0.f, End - Tail / 8.f);
-                float Fade = 1.f - FMath::SmoothStep(.30f, 1.f, End / S.Life);
-                float Twinkle = FMath::Lerp(1.f, .58f + .42f * FMath::Cos(End * 25 + S.Phase),
-                                            FMath::SmoothStep(.5f, 1.f, End / S.Life));
-                const float Trail = 1.f - K / 8.f;
-                const float Glow = FMath::Clamp(Fade * Twinkle * Trail * Trail, 0.f, 1.f);
-                Streak(Center + StarPosition(S.Velocity, Start), Center + StarPosition(S.Velocity, End),
-                       S.Width * (.48f + .67f * Trail),
-                       FLinearColor(1, .30f + .45f * Fade, .035f + .19f * Fade, Glow));
-            }
-        }
-    }
-    Cards.Draw(Particles);
-}
-
 void AReplayEffects::BuildPool()
 {
     TArray<FVector> Points, Normals;
@@ -368,12 +305,7 @@ void AReplayEffects::Tick(float DeltaSeconds)
     const FVector Eye =
         GetActorTransform().InverseTransformPosition(PC->PlayerCameraManager->GetCameraLocation());
     if (bFirework)
-    {
-        for (FBloom& B : Blooms)
-            B.Age += DeltaSeconds;
-        Blooms.RemoveAll([](const FBloom& B) { return B.Age > RiseTime + 3.2f; });
-        RenderFireworks(Eye);
-    }
+        RenderFireworks(Eye, DeltaSeconds);
     if (bOil && BurnAge >= 0 && BurnAge < BurnEnd + MaxSmokeLife)
     {
         BurnAge = FMath::Min(BurnEnd + MaxSmokeLife, BurnAge + DeltaSeconds);
