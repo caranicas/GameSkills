@@ -6,9 +6,10 @@ Usage:
 Checks for Shipping compile blockers (unguarded automation tests in runtime
 modules), unguarded smoke/probe runtime files, dynamic LoadObject/IO check()
 calls, Config/DefaultGame.ini and Config/DefaultEngine.ini release/cook
-settings, and Content/ hygiene (Developers/, bad filenames, WIP copies, tiny
-uassets, largest assets). Exits 2 on invalid project_root, 1 when
---fail-on-blockers is set and blockers exist, and 0 otherwise.
+settings, and Content/ hygiene (Developers/, bad filenames, WIP copies,
+unsmudged Git LFS pointers, tiny uassets, largest assets). Exits 2 on invalid
+project_root, 1 when --fail-on-blockers is set and blockers exist, and 0
+otherwise.
 """
 from __future__ import annotations
 
@@ -29,6 +30,25 @@ NON_RUNTIME_MODULE_TYPES = {
     "UncookedOnly",
     "Program",
 }
+GIT_LFS_POINTER_PREFIX = b"version https://git-lfs.github.com/spec/v1"
+GIT_LFS_POINTER_MAX_BYTES = 1024
+
+
+def is_git_lfs_pointer(path: pathlib.Path, size: int | None = None) -> bool:
+    """Return True when path is a small file starting with the Git LFS pointer header."""
+    if size is None:
+        try:
+            size = path.stat().st_size
+        except OSError:
+            return False
+    if size < len(GIT_LFS_POINTER_PREFIX) or size >= GIT_LFS_POINTER_MAX_BYTES:
+        return False
+    try:
+        with path.open("rb") as handle:
+            head = handle.read(len(GIT_LFS_POINTER_PREFIX))
+    except OSError:
+        return False
+    return head == GIT_LFS_POINTER_PREFIX
 
 
 def is_skipped_path(rel_path: pathlib.Path) -> bool:
@@ -263,28 +283,36 @@ def audit(root: pathlib.Path) -> tuple[int, int]:
         print("  No Content/ directory found.")
         return 0, blockers
 
-    assets = list(content.rglob("*.uasset")) + list(content.rglob("*.umap"))
+    assets = [
+        p
+        for p in list(content.rglob("*.uasset")) + list(content.rglob("*.umap"))
+        if p.is_file()
+    ]
     by_top: dict[str, list[int]] = defaultdict(lambda: [0, 0])
     sizes: list[tuple[int, str]] = []
     dev_assets: list[str] = []
     bad_chars: list[str] = []
     wip_names: list[str] = []
+    lfs_pointers: list[str] = []
     tiny_stubs: list[tuple[int, str]] = []
 
     for p in assets:
         rel = str(p.relative_to(content)).replace("\\", "/")
         top = p.relative_to(content).parts[0]
         sz = p.stat().st_size
+        lfs_pointer = is_git_lfs_pointer(p, sz)
         by_top[top][0] += 1
         by_top[top][1] += sz
         sizes.append((sz, rel))
+        if lfs_pointer:
+            lfs_pointers.append(rel)
         if top == "Developers":
             dev_assets.append(rel)
         if " " in rel or not re.match(r"^[A-Za-z0-9_/.-]+$", rel):
             bad_chars.append(rel)
         if re.search(r"(^|_)(copy|temp|tmp|old|wip|backup|untitled|newasset|test)(_|\d|$)", p.stem, re.I):
             wip_names.append(rel)
-        if sz < 1600 and p.suffix.lower() == ".uasset":
+        if sz < 1600 and p.suffix.lower() == ".uasset" and not lfs_pointer:
             tiny_stubs.append((sz, rel))
 
     total_mb = sum(sz for _, sz in by_top.values()) / (1024 * 1024)
@@ -301,6 +329,12 @@ def audit(root: pathlib.Path) -> tuple[int, int]:
     print(f"  Temp/Copy/WIP/Test-named assets:         {len(wip_names)}")
     for item in wip_names[:15]:
         print(f"    [WARN]    {item}")
+    print(f"  Unsmudged Git LFS pointer assets:        {len(lfs_pointers)}")
+    if lfs_pointers:
+        print(
+            "    [NOTE]    Content size and redirector checks require smudged LFS assets"
+            " (run git lfs pull)."
+        )
     print(f"  Tiny .uasset (<1.6 KB, redirector risk): {len(tiny_stubs)}")
     for sz, rel in sorted(tiny_stubs)[:15]:
         print(f"    [CHECK]   {sz:5d} B  {rel}")
