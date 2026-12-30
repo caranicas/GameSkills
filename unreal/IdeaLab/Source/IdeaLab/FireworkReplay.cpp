@@ -384,6 +384,6 @@ void AReplayEffects::RenderFireworks(FVector Eye, float DeltaSeconds)
     }
 
     Haze.Draw(FireworkSmoke);
-    Glints.Draw(Reflection);
-    Sparks.Draw(Particles);
+    Glints.Draw(Reflection, /*bSRGBConversion=*/true);
+    Sparks.Draw(Particles, /*bSRGBConversion=*/true);
 }

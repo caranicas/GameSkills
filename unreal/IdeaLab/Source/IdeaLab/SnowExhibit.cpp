@@ -571,6 +571,10 @@ void ASnowExhibit::ClearSnow()
     BranchLoad = .86f;
     BallLoad = 0;
     WalkStep = 0;
+    WalkClock = 0;
+    LastStep = FVector2D::ZeroVector;
+    StepSide = 1;
+    bDragging = false;
     Powder.Reset();
     bSurfaceDirty = true;
 }

@@ -7,7 +7,7 @@ description: Build real-time Unreal effects using Niagara, materials, procedural
 
 Choose a visible event to judge at the player camera. For example, when a fire goes out, the flame collapses, the light fades, and the last smoke continues upward. Preview the event against a simple background with enough contrast to see both bright edges and thin translucent regions.
 
-For water art direction, start with [choose the water look](references/water-and-contact.md#choose-the-water-look). The same reference covers displaced oceans, falling sheets, floating objects, molten crust, steam and spray optics. For a visible problem with existing water, use [water diagnosis](../game-playtest-audits/references/water-diagnosis.md).
+For water art direction, start with [choose the water look](references/water-and-contact.md#choose-the-water-look). The same reference covers displaced oceans, falling sheets, floating objects, [interactive rain puddles](references/water-and-contact.md#interactive-rain-puddles), molten crust, steam and spray optics. For a visible problem with existing water, use [water diagnosis](../game-playtest-audits/references/water-diagnosis.md).
 
 ## Build a first pass the user can tune
 

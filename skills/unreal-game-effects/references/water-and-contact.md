@@ -45,6 +45,12 @@ A display waterfall can use a curved sheet with a visible lip, accelerating stre
 
 Use falling parcels for dynamics and reconstruct a continuous sheet through dense groups. Draw separated parcels as droplets. Spread each impact over neighboring cells with a balanced displacement so the grid produces traveling rings.
 
+## Interactive rain puddles
+
+Build a shallow water surface and a wider damp border from the same irregular footprint. Give the water a readable reflection and place it over floor detail that can reveal refraction. Sample each drop's landing point once and use it for the streak, the surface impulse and any splash. Let rain, footsteps and other contacts call one water entry point with a world position, strength and radius. Check the footprint there so a hit on dry floor never starts a water ring.
+
+Keep recent contacts on the surface. Expand and damp a radial wave from each hit, then combine their slopes in the material normals. Use those normals for the highlights and screen-space refraction. Give rain births, the motion clock and refraction their own preview controls. In [IdeaLab view 8](../../../unreal/README.md#standalone-effects-room), stop the rain and let its last rings fade before triggering a single footstep. Freeze the result and toggle refraction while the reflections stay visible.
+
 ## Lava and quenching
 
 Start with a low, rounded tongue that meets the ground. Build an uneven footprint, raised folds and thicker shoulders into the mesh so the mass reads with emission turned down. In the lit material, concentrate emission in exposed channels between darker crust. Advect the hotter center faster than the banks. Judge the crust under the scene key and tune the warm spill on the ground separately.
