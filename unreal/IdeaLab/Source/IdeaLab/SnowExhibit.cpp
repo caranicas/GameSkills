@@ -88,8 +88,10 @@ float DriftAt(float X, float Y)
 {
     const float Ridge = X * .011f + Y * .017f + 1.05f * FMath::Sin(Y * .010f);
     const float Bank = FMath::Exp(-FMath::Square((X - 365.f) / 180.f) - FMath::Square((Y + 180.f) / 190.f));
-    return 5 + 11 * FMath::Sin(Ridge) + 6 * FMath::Sin(Y * .019f - X * .006f) + 44 * Bank +
-           5 * FMath::PerlinNoise2D(FVector2D(X, Y) * .023f);
+    const FVector2D Position(X, Y);
+    const float EdgeFade = 1 - FMath::SmoothStep(260., 435., Position.Size());
+    return (5 + 12 * FMath::Sin(Ridge) + 6 * FMath::Sin(Y * .019f - X * .006f) + 44 * Bank +
+            2 * FMath::PerlinNoise2D(Position * .018f)) * EdgeFade;
 }
 
 void AddQuad(TArray<int32>& Triangles, int32 First)
@@ -107,10 +109,12 @@ ASnowExhibit::ASnowExhibit()
     Camera->SetupAttachment(RootComponent);
     Camera->SetFieldOfView(62);
     auto& Post = Camera->PostProcessSettings;
-    Post.bOverride_AutoExposureMinBrightness = true;
-    Post.bOverride_AutoExposureMaxBrightness = true;
-    Post.AutoExposureMinBrightness = 0;
-    Post.AutoExposureMaxBrightness = 0;
+    Post.bOverride_AutoExposureMethod = true;
+    Post.AutoExposureMethod = AEM_Manual;
+    Post.bOverride_AutoExposureApplyPhysicalCameraExposure = true;
+    Post.AutoExposureApplyPhysicalCameraExposure = false;
+    Post.bOverride_AutoExposureBias = true;
+    Post.AutoExposureBias = -.28f;
     Post.bOverride_LocalExposureHighlightContrastScale = true;
     Post.LocalExposureHighlightContrastScale = 1;
     Post.bOverride_LocalExposureShadowContrastScale = true;
@@ -236,8 +240,7 @@ void ASnowExhibit::BuildTerrain()
         {
             const int32 I = Y * Columns + X;
             const FVector2D P(X * Step - HalfX, Y * Step - HalfY);
-            const float Edge = FMath::Min(HalfX - FMath::Abs(P.X), HalfY - FMath::Abs(P.Y));
-            Cells[I].Drift = DriftAt(P.X, P.Y) * FMath::SmoothStep(0.f, 85.f, Edge);
+            Cells[I].Drift = DriftAt(P.X, P.Y);
             Vertices[I] = FVector(P, Cells[I].Drift);
             if (X + 1 < Columns && Y + 1 < Rows)
                 Indices.Append({I, I + Columns, I + 1, I + 1, I + Columns, I + Columns + 1});
@@ -251,7 +254,7 @@ void ASnowExhibit::BuildTerrain()
     const TArray<FVector2D> Corners = {{HalfX, HalfY}, {-HalfX, HalfY}, {-HalfX, -HalfY}, {HalfX, -HalfY}};
     constexpr int32 Segments = 80;
     constexpr int32 RingSize = 4 * Segments;
-    const float Rings[] = {0, 160, 430, 900, 1750, 3600, 6900, 10500};
+    const float Rings[] = {0, 40, 170, 430, 900, 1750, 3600, 6900, 10500};
     for (int32 R = 0; R < UE_ARRAY_COUNT(Rings); ++R)
     {
         for (int32 S = 0; S < RingSize; ++S)
@@ -259,9 +262,8 @@ void ASnowExhibit::BuildTerrain()
             const FVector2D Edge =
                 FMath::Lerp(Corners[S / Segments], Corners[(S / Segments + 1) % 4], float(S % Segments) / Segments);
             const FVector2D P = Edge + Edge.GetSafeNormal() * Rings[R];
-            const float Dune =
-                R ? 5 * FMath::Sin(P.X * .0026 + P.Y * .005f) * FMath::Min(Rings[R] * .03f, 16.f) - Rings[R] * .018f
-                  : 0;
+            const float Dune = (74 * FMath::Sin(P.X * .0026 + P.Y * .005f) - Rings[R] * .018f) *
+                               FMath::SmoothStep(70.f, 1400.f, Rings[R]);
             Apron.Add(FVector(P, Dune));
             if (R)
             {
@@ -436,11 +438,11 @@ void ASnowExhibit::UpdateCamera(float DeltaSeconds)
             DeltaSeconds * 21 * (int32(PC->IsInputKeyDown(EKeys::Right)) - int32(PC->IsInputKeyDown(EKeys::Left)));
         Orbit = FMath::Clamp(Orbit, -55.f, 55.f);
     }
-    const FVector Focus = bWeather ? FVector(410, 76, 185) : FVector(30, 25, 23);
-    const FRotator Angle = bWeather ? FRotator(6, 4 + Orbit, 0) : FRotator(-31, 12 + Orbit, 0);
-    const FVector Offset = Angle.Vector() * (bWeather ? 990 : 835);
+    const FVector Focus = bWeather ? FVector(410, 76, 205) : FVector(-20, 28, 48);
+    const FRotator Angle = bWeather ? FRotator(8, 4 + Orbit, 0) : FRotator(-33, 13 + Orbit, 0);
+    const FVector Offset = Angle.Vector() * (bWeather ? 990 : 970);
     Camera->SetRelativeLocationAndRotation(Focus - Offset, Angle);
-    Camera->SetFieldOfView(bWeather ? 66 : 59);
+    Camera->SetFieldOfView(bWeather ? 72 : 63);
 }
 
 void ASnowExhibit::ReadControls()

@@ -68,6 +68,8 @@ Open the Effects Room in Unreal Engine 5.8 and press **Play**. Use **9** for a h
 
 Each comparison switch is available in either view. **Q** drifts, **E** tracks, **T** refill, **U** accumulation, **I** contact powder, **O** snowfall, **P** spindrift, **G** grains, **H** glints, **N** soft backlit edges, **M** blue sky fill, **Y** ice halo. Hide the tracks with **E**, then press it again to see the stored cuts and rims. Use **T** to hold them through a weather change. The snow, branch and lighting rig spawn at runtime.
 
+[Watch the snowfield and winter weather comparison](snowfield-weather.mp4). This clip is a visual benchmark candidate pending approval.
+
 
 Open **NS_Flames**, **NS_Smoke**, or **NS_Laser** in Niagara to edit an effect. Select **Effects controls** in the level to adjust the laser pulse period in seconds.
 

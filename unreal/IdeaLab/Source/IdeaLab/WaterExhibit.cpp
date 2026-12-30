@@ -160,8 +160,15 @@ void AWaterExhibit::ReplayStudy()
     if(ReplayStudies && (View==5 || View==6)) ReplayStudies->Replay();
     if (View == 7 && Storm) Storm->Strike();
 }
-void AWaterExhibit::SnowfieldView(){ChooseView(9);}
-void AWaterExhibit::SnowstormView(){ChooseView(0);}
+void AWaterExhibit::SnowfieldView()
+{
+    ChooseView(9);
+}
+
+void AWaterExhibit::SnowstormView()
+{
+    ChooseView(0);
+}
 
 void AWaterExhibit::ChooseView(int32 Index)
 {
