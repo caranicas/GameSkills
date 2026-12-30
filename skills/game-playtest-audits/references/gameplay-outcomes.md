@@ -18,6 +18,14 @@ Use a small controlled case to decide whether a surprising result comes from the
 | What actually happened? | Submit through normal authority, resolve responses and inspect the result at the named boundary. Separate payment from later refunds. Check the result against the rule even when the bot agrees. |
 | Why was the move skipped? | Compare legal options with nominations and the final choice. If a direct command succeeds, label it scripted. Check whether the benefit expires before anyone can use it. |
 
+## Turn a strong player's move into a test
+
+Ask what the player or agent expected to gain, which reply they feared and what would change their choice. Reconstruct only the information available to that seat. Keep a discovered tactic separate from the explanation until play confirms it.
+
+From the same decision, compare the unaided bot, the proposed move and a credible alternative. Let normal play resume through the reply and the first turn the investment can pay off. Check the cost elsewhere on the team. A shield can save its wearer while redirecting lethal damage to an ally. If another line works, grade the outcome or repair the setup before tuning the bot.
+
+Reverse one decisive fact and try the idea with another loadout. Report which cases guided the change and which were held back to check transfer. Keep tactical success separate from matched full-game strength.
+
 ## Make the result reusable
 
 Keep the smallest failing pair in the project's normal regression suite. For catalog-driven games, enumerate active variants and levels from the tested release. Require a named outcome check for each claimed entry. Exercise the checker with missing evidence and a wrong outcome, including one where the prediction is wrong in the same way.
