@@ -9,6 +9,7 @@ For a [skin color cast](#repair-a-transferred-surface), compare hue as well as l
 - Use [3D model review](../SKILL.md#identify-what-makes-a-mark) to distinguish form, paint and lighting. Register the illustrated facial landmarks and inspect both profiles when the key favors one side. For a suspected painted band, use the [skin lightness sampling method](#repair-a-transferred-surface).
 - When a dark marking stays on the face in unlit color and disappears in clay, trace it in the active paint or projection. Inspect both sides independently. Sample clean pigment from the adjoining plane and mask up to the actual boundary on each side. Check the repair at the angle that first exposed it.
 - For a muddy marking, trace its main contour, width changes and taper on the supporting surface. Test that shape with fine detail muted. If the old boundary shows through, isolate the new pigment with a local mask. Reduce overlapping bump or normal detail only where it repeats the obsolete edge. Rotate past the projection angle to catch stretched tips and check the result at viewing size before adding fine strokes.
+- Smudged skin beside the hair is easy to miss at full size. Enlarge the cheek, jaw and neck next to the same crop of the drawing. Hair color blended into the skin there reads as dirt. [Resample the skin](../../character-surface-materials/SKILL.md#build-the-surface) from inside each plane, keep the plane's soft gradient and carry it to a clean, unbroken hair edge.
 - When transferring facial pigment from a frontal drawing, intersect the painted skin mask with skin on the receiving model and check camera depth from the registration camera as well. Hair, a hood or a beard behind the cheek can pick up the same pigment on rotation. Check the repair from three-quarter and profile before keeping it.
 - For a gaze correction, register the inner and outer corners of each eye independently. Compare where the iris sits between those corners, how much of it the lid covers and how much white shows on either side. Judge both eyes together at portrait size, head-on and from both three-quarter views. Follow the gaze and asymmetry in the art. For projected facial features, also inspect a view withheld from paint registration.
 
@@ -28,11 +29,11 @@ Inspect thin trim against curved armor from the front and in profile. A flat str
 
 If a detail changes the outline, forms an opening or casts a visible contact shadow in the drawing, inspect its geometry at the intended viewing distance. Under a reversed key, highlights should move while pigment boundaries stay registered. If a flush marking reads like a raised wire or needs a different representation, use [choose how to represent a detail](../../character-surface-materials/references/maps.md#choose-how-to-represent-a-detail) and recheck the result at detail and figure scale.
 
-## Compare contrast on faceted cloth
+## Compare tones on faceted cloth and skin
 
 Compare the spread of lightness inside the same rectangle of the drawing and the finished render, with the fabric grain on. Too much contrast between neighboring planes reads as camouflage, and too little reads as a flat sheet. Check thin light edge lines on the whole figure. Lines that look right in a close-up can read as wireframe on dark cloth.
 
-A matching spread can still put the light and dark planes in the wrong places, on skin as well as cloth. Blur both pictures until the facets disappear, then compare each region, such as the chest, a shoulder or a thigh, with the same region of the drawing. Move the tones where they differ before changing the contrast.
+A matching spread can still put the light and dark planes in the wrong places. Blur both pictures until the facets disappear, then compare each region, such as the chest, a shoulder or a thigh, with the same region of the drawing. Move the tones where they differ before changing the contrast.
 
 ## Decide what to keep
 
