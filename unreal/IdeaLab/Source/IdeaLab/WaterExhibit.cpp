@@ -277,18 +277,27 @@ void AWaterExhibit::ToggleWater()
         Pool->ToggleFlow();
         return;
     }
-    bWater = !bWater;
-    UpdateSources();
+    if (View == 2)
+    {
+        bWater = !bWater;
+        UpdateSources();
+    }
 }
 void AWaterExhibit::ToggleLava()
 {
-    bHot = !bHot;
-    UpdateSources();
+    if (View == 2)
+    {
+        bHot = !bHot;
+        UpdateSources();
+    }
 }
 void AWaterExhibit::DivertWater()
 {
-    bDiverted = !bDiverted;
-    UpdateSources();
+    if (View == 2)
+    {
+        bDiverted = !bDiverted;
+        UpdateSources();
+    }
 }
 void AWaterExhibit::ToggleBow()
 {
@@ -297,8 +306,11 @@ void AWaterExhibit::ToggleBow()
         Puddles->ToggleRefraction();
         return;
     }
-    bBow = !bBow;
-    UpdateSources();
+    if (View == 2)
+    {
+        bBow = !bBow;
+        UpdateSources();
+    }
 }
 
 void AWaterExhibit::TogglePuddleAngle()
