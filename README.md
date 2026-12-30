@@ -11,6 +11,7 @@ Use the [contributor guidance](AGENTS.md) to choose a first-pass workflow, run t
 | Start a game's documentation or organize an existing project's scattered sources | [Game Docs Setup and Retrofit](skills/game-docs-setup-and-retrofit/SKILL.md) |
 | Build a playable screen from its approved comp and source its visible artwork | [Implement an approved screen comp](skills/game-art-reference-selection/SKILL.md#implement-an-approved-screen-comp) |
 | Author or review game HUDs, menus, Unreal UMG screens, and interaction cues | [Game UI review](skills/game-ui-review/SKILL.md) |
+| Add controller support, vibration, selection wheels and button prompts, and prove them on a physical controller | [Game controller support](skills/game-controller-support/SKILL.md) |
 | Author and review branching game dialogue exchanges through the next action | [Game dialogue](skills/game-dialogue/SKILL.md) |
 | Choose interface fonts, consolidate type sizes, or justify a new step | [Interface typography](skills/interface-typography/SKILL.md) |
 | Check typography or compare the playable screen with its approved comp | [Playtest review procedures](skills/game-playtest-audits/references/audits.md) |

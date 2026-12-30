@@ -13,6 +13,8 @@ For a rules change, a bot forecast or a surprising balance result, use [gameplay
 
 Pick the requested audits from the [audit procedures](references/audits.md). Match claims to evidence and scope, including the number of runs and coverage gaps. If the project lacks launch or route documentation, use [Game Docs Setup and Retrofit](../game-docs-setup-and-retrofit/SKILL.md) when asked to establish it.
 
+When a controller does nothing or stops partway, follow the [controller diagnosis](references/controller-input.md).
+
 When a screen or control is being replaced, use the [replacement route comparison](references/audits.md#compare-a-replacement-route). Name the entry point and active screen in each result. Identify any step supplied by a shortcut, fixture or direct service call.
 
 - **Measurements mode** reports the route, observations, counts, units and coverage. Keep cause, design judgments, fixes and estimates out of the report.
