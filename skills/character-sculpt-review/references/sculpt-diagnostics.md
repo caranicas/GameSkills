@@ -26,6 +26,8 @@ If each plane is a single flat value, the face looks cel shaded. Compare the val
 
 A shaded patch that follows one plane's border can come from a stored shading direction that differs from the real surface. Compare the two before repainting.
 
+Smudged skin beside the hair is easy to miss at full size. Enlarge the cheek, jaw and neck next to the same crop of the drawing. Hair color blended into the skin there reads as dirt. Give each drawn plane its own skin tone up to a clean, unbroken hair edge.
+
 ## An arm or sleeve looks blocky
 
 A shoulder with its own closed ring reads as a cap set onto the arm. Trace the outline from the neck to the elbow in front and back views and look for a step the drawing lacks. Rebuild that span as one surface. For a hand, separate finger pieces read as spikes; check that the back of the hand runs into the fingers without a break.
@@ -69,6 +71,8 @@ Compare the hair lock by lock with the drawing, enlarged. An outline score says 
 - Level rows with a zigzag hem read as roof tiles or scales. Compare the lock direction in profile and from behind, turn the tiers to follow the sweep and vary where the tips end.
 - Level bands across a wavy lock read as a flat ribbon. Run its edges along the lock and give it depth.
 - Dark slits between locks show first in the rear three-quarter view and at the crown. Run the roots deeper under the lock above.
+- Swept hair that reads well up close and falls apart past the face in the opposite three-quarter view is one thin layer. Give that side a second row and more forward depth, then compare its outline there with the previous version as well as the drawing. A gain in the near views can hide a loss in this one.
+- Neighboring facets that jump between light and dark make sound locks look broken. Lean each facet's shading direction about halfway toward the smooth hair volume and keep the tones within one lock close.
 - A lock on the far side of a three-quarter view can look like a loose stick. Check that its root sits under the hair or hat band.
 - On faceted hair, a drawing projected onto the locks smears when the head turns. Use one tone per facet.
 

@@ -32,6 +32,8 @@ If a detail changes the outline, forms an opening or casts a visible contact sha
 
 Compare the spread of lightness inside the same rectangle of the drawing and the finished render, with the fabric grain on. Too much contrast between neighboring planes reads as camouflage, and too little reads as a flat sheet. Check thin light edge lines on the whole figure. Lines that look right in a close-up can read as wireframe on dark cloth.
 
+A matching spread can still put the light and dark planes in the wrong places, on skin as well as cloth. Blur both pictures until the facets disappear, then compare each region, such as the chest, a shoulder or a thigh, with the same region of the drawing. Move the tones where they differ before changing the contrast.
+
 ## Decide what to keep
 
 If a mark appears only on the reopened export, compare it with the source from the same camera. Trace it to the receiving triangles and check the baked channels for a folded UV, a seam through the marking or color leaking across an island boundary. Compare a revised layout at the same resolution before increasing texture size.

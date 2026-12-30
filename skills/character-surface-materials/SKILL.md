@@ -24,7 +24,7 @@ For a game-bound derivative, distinguish authoring material regions from runtime
 
 On faceted cloth, match the contrast between neighboring planes to the drawing. Add its thin light lines along plane edges only where the drawing shows them, and keep them faint. Then [compare the contrast and the lines](../3d-model-review/references/character-surfaces.md#compare-contrast-on-faceted-cloth) on the whole figure.
 
-When every facet has its own texture patch, keep touching facets of similar color together in one piece, store unlike neighbors such as skin and hair apart, and extend each piece's own color past its edge by at least the shrink factor you will test, such as 8 pixels for a check at one eighth size. Then run the [distance check](../character-sculpt-review/references/runtime-delivery.md#dark-lines-appear-only-in-the-engine).
+When every facet has its own texture patch, keep touching facets of similar color together in one piece, store unlike neighbors such as skin and hair apart even when their facets meet at a shallow angle, and extend each piece's own color past its edge by at least the shrink factor you will test, such as 8 pixels for a check at one eighth size. Then run the [distance check](../character-sculpt-review/references/runtime-delivery.md#dark-lines-appear-only-in-the-engine).
 
 On worn equipment and props, apply edge wear to exposed bevels and fit raised bindings to the underlying cross sections. Keep contact surfaces clear of paint and light effects.
 
