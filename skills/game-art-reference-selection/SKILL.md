@@ -1,6 +1,6 @@
 ---
 name: game-art-reference-selection
-description: Select game art references, review hands and feet in figure art, and use approved screen comps and production assets to author player-facing visuals.
+description: Select game art references, review limb anatomy, hands and feet in figure art, and use approved screen comps and production assets to author player-facing visuals.
 ---
 
 # Game art reference selection
@@ -37,7 +37,8 @@ For [Bram](../../examples/bram/README.md), the pie-carry drawing governs silhoue
 Use the approved pose and character design when reviewing a figure drawing, turnaround or posed render. Inspect every figure in each full-size image. Label grouped detail crops by image, figure and body side. Include enough of the arm or leg and nearby surfaces to judge the join and contact. Use the full image to resolve any ambiguity in a crop.
 
 - Establish the figure's left and right and the view of each palm, back of hand, sole or top of foot. Check thumb and big-toe placement against that orientation, especially on a turned wrist, a fist seen from behind or a foreshortened foot.
-- Trace each hand through the wrist and forearm to the elbow, and each foot through the ankle and lower leg to the knee. Follow the limb through overlaps so an isolated fist or foot still has a plausible path to the body. Check contact where a hand grips or presses, feet bear weight, or figures touch. Match placement and overlap to the intended pose.
+- Trace each arm from shoulder through elbow and wrist to hand, and each leg from hip through knee and ankle to foot. Then trace back from each hand or foot to its owner. Look for a missing segment, a second bend in a forearm or a joint implied only by a clothing fold. Compare segment lengths and bend direction with a reference from a similar angle. Allow for foreshortening.
+- For a grip, a weight-bearing foot or other contact, check which surface presses, which supports and which passes in front. For example, if a palm supports a tray from below, account for how any fingers visible on top reach around its edge. Check the whole interaction alongside the detail crop. If the pose is still ambiguous, change the view or separate the overlapping shapes and check again.
 - Account for the thumb, fingers and toes expected by the design. On an exposed human hand, look for four fingers and one thumb. On an exposed bare human foot, look for five toes. Trace each visible digit from its base through its bends to its tip. Check the overlap that explains partially hidden digits and limbs. Use another available view, a pose reference or the editable source when the image leaves the anatomy uncertain. Record what is hidden by a fist, another form, clothing or framing and any intentional design exception, such as a four-fingered character.
 
 After each edit or regeneration, repeat the full-size and grouped crop checks for every revised image, including both hands and feet on every figure. Compare the entire pose, gesture and contact points with the approved pose or last accepted version. A corrected foot can accompany a lost finger or a changed stance elsewhere in the same image. Check every revised image in its final framing at the intended display size for readable gestures, clear overlaps and intended clipping.
