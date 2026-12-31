@@ -1,6 +1,6 @@
 ---
 name: game-dialogue
-description: Author and review branching game dialogue exchanges so each line grows out of the current moment, lets the player answer in character, follows up specifically, and flows cleanly into the next action. Use when drafting, revising or playtesting NPC conversations and dialogue choices.
+description: Author and review game dialogue exchanges so each line grows out of the current moment and flows cleanly into the next action. Use when drafting, revising or playtesting linear or branching NPC conversations, dialogue choices and illustrated exchanges.
 ---
 
 # Game dialogue
@@ -32,3 +32,5 @@ Outside the bakery at dusk, [Tansy](../../examples/tansy/README.md) nudges a mud
 ## Verify the handoff
 
 Read every branch aloud through its next player action and fix abrupt pivots or ambiguous references before handoff. Check dialogue choice wording, prompt visibility and redundant labels with [Game UI review](../game-ui-review/SKILL.md), and verify reading load and input routes in play with [Focused Game Playtest Audits](../game-playtest-audits/SKILL.md).
+
+For illustrated dialogue, read the current linear exchange or each existing branch through the next player action. Use the [portrait workflow](../game-art-reference-selection/references/illustrated-dialogue-portraits.md) to choose expressions for those lines and run the [speaker transition checks](../game-ui-review/SKILL.md#review-dialogue-speaker-transitions) on the same route.
