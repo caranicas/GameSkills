@@ -8,7 +8,7 @@
 4. Keep the current expression, brief blink and speaking mouth motion independently controllable on the actor. Blinks should return to the current expression. Speech should stop when the actor becomes the listener. Treat a persistent injury and its side as continuity that survives both, including across lines. Check that the face still reads when these states occur together.
 5. Bring in a second speaker and try the existing exchange at play size. Use the [speaker transition checks](../../game-ui-review/SKILL.md#review-dialogue-speaker-transitions) before committing to more expressions, outfits or characters.
 
-For a first exercise, use [Bram's head study and smile comparison](../../../examples/bram/README.md#modeling-references) to locate the lids, nose and moustache curls. Use [Wick's portrait](../../../examples/wick/portrait.jpg) as the second face in [the bakery exchange](../../game-dialogue/SKILL.md#example). The comparison sheets establish landmarks and framing for the exercise. Use a single registered base for any expression set you author from them.
+For a first exercise, use [Bram's head study](../../../examples/bram/head-study.png) and [smile comparison](../../../examples/bram/smile-review.jpg) to locate the lids, nose and moustache curls. Use [Wick's portrait](../../../examples/wick/portrait.jpg) as the second face in [the bakery exchange](../../game-dialogue/SKILL.md#example). The comparison sheets establish landmarks and framing for the exercise. Use a single registered base for any expression set you author from them.
 
 ## Optional outfit variants
 

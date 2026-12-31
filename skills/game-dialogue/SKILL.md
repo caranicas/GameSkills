@@ -10,10 +10,9 @@ Ground every exchange in what is happening on screen right now. Dialogue should 
 ## Draft the exchange
 
 1. **Give each speaker a reason to speak now.** Anchor the opening line to a visible prop, arrival, interruption or change in the world rather than an idle greeting.
-2. **Let a question grow out of what just happened.** Ask something the speaker naturally wonders because of that event, so the player already understands the stakes before reading the choices.
-3. **Let the player answer in character.** Write distinct choices that express the player character's role, priorities or temperament instead of neutral yes/no toggles or disguised lore menus.
-4. **Have the listener follow up on that particular answer.** Acknowledge what the player actually said with a matching reaction, gesture or world change before moving the scene along. Do not funnel different answers into the same generic reply.
-5. **Read each branch aloud through the next action.** Speak every path from the trigger through the choice, the follow-up line, and the first prompt or movement that follows. Reading aloud catches abrupt subject changes, stiff phrasing and vague references such as pronouns that could point to two different objects on screen.
+2. **Build each turn from what just happened.** Let the next line respond to what someone said or did. If the exchange offers a choice, pose a question that grows out of that moment so the stakes are clear before the player reads the options.
+3. **Write choices in character when the player can answer.** Let each answer express a different priority or side of the player character. Have the listener acknowledge the selected answer with a specific reaction, gesture or world change before moving the scene along.
+4. **Read the exchange aloud through the next action.** Follow the linear route or every existing branch from the trigger through the first prompt or movement that follows. Listen for abrupt subject changes, stiff phrasing and vague references such as pronouns that could point to two different objects on screen.
 
 ## Example
 
@@ -31,6 +30,6 @@ Outside the bakery at dusk, [Tansy](../../examples/tansy/README.md) nudges a mud
 
 ## Verify the handoff
 
-Read every branch aloud through its next player action and fix abrupt pivots or ambiguous references before handoff. Check dialogue choice wording, prompt visibility and redundant labels with [Game UI review](../game-ui-review/SKILL.md), and verify reading load and input routes in play with [Focused Game Playtest Audits](../game-playtest-audits/SKILL.md).
+Fix any abrupt pivots or ambiguous references from the read-aloud pass. Review prompt visibility, redundant labels and any choice wording with [Game UI review](../game-ui-review/SKILL.md), and verify reading load and input routes in play with [Focused Game Playtest Audits](../game-playtest-audits/SKILL.md).
 
-For illustrated dialogue, read the current linear exchange or each existing branch through the next player action. Use the [portrait workflow](../game-art-reference-selection/references/illustrated-dialogue-portraits.md) to choose expressions for those lines and run the [speaker transition checks](../game-ui-review/SKILL.md#review-dialogue-speaker-transitions) on the same route.
+For illustrated dialogue, use the [portrait workflow](../game-art-reference-selection/references/illustrated-dialogue-portraits.md) to choose expressions for the existing lines and run the [speaker transition checks](../game-ui-review/SKILL.md#review-dialogue-speaker-transitions) on the same routes.
