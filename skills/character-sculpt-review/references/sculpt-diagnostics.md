@@ -128,6 +128,14 @@ A skin-colored strip across the back of a skirt can be an exposed leg or pigment
 
 For an open shoe, keep the visible instep continuous through the ankle. Fit the sole, heel counter and vamp to that foot. Inspect the shoe opening and the space under the arch in profile. For an instep strap, sample the supporting surface across its width as well as its length before adding thickness.
 
+## A mark runs from skin onto clothing
+
+Ask which surface carries the mark, even when the front view matches the drawing. The drawing can show the same overlap. Then turn to a three-quarter view. A mark that stays flat while the chest curves away, or that floats in front of a robe's folds, was built as a separate plate held clear of both.
+
+If it belongs to the body, [rebuild it from the skin](../../original-game-character/SKILL.md#decide-what-each-mark-belongs-to) so the garment covers it. A mark that belongs to the garment should bend with its folds. A free-standing object should show what holds it or a clear gap.
+
+After the change, compare the front and both three-quarter views and make sure the visible part still reads as the intended shape. Look at the cloth the old mark hid, which may lack the edge lines or shading of the cloth around it.
+
 ## Flexible material looks rigid or repetitive
 
 For overlapping rigid plates, register the drawing and convert a copy to grayscale. Follow where the wide lit face narrows and the underside comes into view along one plate. In neutral clay, move the key from the free end toward the root while holding the fill and camera fixed. If the drawing shows two faces but the clay stays one value, adjust the cross-section and twist. Recheck the tip and both visible edges against the color drawing after lifting the ridge.

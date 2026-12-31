@@ -9,6 +9,8 @@ For several characters that share one finish, start with [build a set of charact
 
 For a new full figure, establish the [construction views](../game-art-reference-selection/SKILL.md#check-the-turnaround) before sculpting. Compare the blockout and each shape pass with [seven-view overlays](../character-sculpt-review/references/seven-views.md). Fit the head including the hair mass in front, three-quarter and profile. Resolve crown height, temple width, cheek taper and jaw depth before cutting sockets. Measure eye spacing separately from opening width and height.
 
+Before sculpting, list every glowing mark, tattoo, inlaid gem and pattern on the sheet and [decide what each mark belongs to](#decide-what-each-mark-belongs-to).
+
 Use the [hands and feet review](../game-art-reference-selection/SKILL.md#review-hands-and-feet) on new or revised figure drawings before sculpting and on revised pose renders before handoff.
 
 Choose a role that reads from silhouette and equipment. Give each design cue a physical reason. Wick's broad brim shelters the lamp housing, the kerchief sits over the poncho, and the satchel needs a strap that reaches both attachments. Use a common scale and foot line for the front, side and back construction views.
@@ -40,6 +42,17 @@ For a bare arm or a sleeve, measure ring sections on the sheet from shoulder to 
 Continue the skin a few centimeters under every collar, cuff, strap and hairline, give cloth edges real thickness, and look down inside a wide collar for holes. Build each hand as one surface from wrist to fingertips, with the thumb growing out of the palm.
 
 For painted work, start with a small area that includes the important material boundary. Sample strokes wholly inside each material and follow the direction and scale of the original brushwork. Group and taper curls at the ear and nape, then paint highlights along each lock's sweep. Use [character surface materials](../character-surface-materials/SKILL.md) for the full texture pass.
+
+## Decide what each mark belongs to
+
+A mark belongs to the skin, to a garment, or to an object that stands free of both. A sheet often draws a glowing mark at full brightness across a robe's edge, so its outline alone does not settle this. Read the design for the answer. Light that comes from the body belongs to the skin, and clothing worn over it hides the part underneath. If the design allows two readings, ask the owner before building it.
+
+- **Skin, glowing or raised:** cut its shape from the skin's own planes so it bends where they bend. Raise it a millimeter or two and give it the skin's weights. Run it two or three centimeters under the edge of the garment and leave out the rest.
+- **Skin, flush:** for a tattoo or face paint, [choose how to represent it](../character-surface-materials/references/maps.md#choose-how-to-represent-a-detail).
+- **Garment:** build embroidery or a glowing trim from that garment's surface and weights.
+- **Free-standing object:** keep an amulet or floating light in front, and make its support or its deliberate gap visible.
+
+Look at what still shows once the clothes are on. If a garment leaves an unreadable scrap of a skin mark, move the mark onto bare skin until its main shape is whole, and tell the owner how far it moved from the drawing. Check the [mark against the clothes](../character-sculpt-review/references/sculpt-diagnostics.md#a-mark-runs-from-skin-onto-clothing) from the front and both three-quarter views.
 
 ## Refine a scoped feature
 
