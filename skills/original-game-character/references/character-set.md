@@ -29,6 +29,7 @@ Keep the shared method in one page and give each character a short brief of its 
 - what makes this person recognizable, in plain words taken from the drawing
 - how they differ from the character they most resemble, so a reused head or suit does not turn them into a twin
 - which items belong to the left or right side
+- what each glowing mark, tattoo or inlaid gem belongs to: skin, clothing or a free-standing object, and what covers it
 - the limits: triangles, skeleton, sockets, clips that must stay unchanged
 - the pictures and measurements to deliver
 

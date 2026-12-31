@@ -126,6 +126,8 @@ For a skirt slit or open coat, locate both legs in front and profile before repl
 
 A skin-colored strip across the back of a skirt can be an exposed leg or pigment on intact cloth. Compare the matching clay and unlit views, then trace the first surface hit from the review camera. If a leg intersects the garment, fit the covered cross-sections within the cloth and preserve clearance through the slit. If the first hit is cloth, restrict the paint repair to that panel.
 
+When a glowing mark or tattoo crosses from bare skin onto clothing, ask which surface carries it. Turn to a three-quarter view. A mark that stays flat while the chest curves away, or that floats in front of a robe's folds, was built as a separate plate held clear of both. If it belongs to the body, [rebuild it from the skin](../../original-game-character/SKILL.md#original-game-character) so the garment covers it. A close match to the drawing's front view does not clear this check, because the drawing can show the same overlap. After the change, compare the front and both three-quarter views and make sure the visible part still reads as the intended shape. Edge lines on the cloth that the old mark covered may need restoring.
+
 For an open shoe, keep the visible instep continuous through the ankle. Fit the sole, heel counter and vamp to that foot. Inspect the shoe opening and the space under the arch in profile. For an instep strap, sample the supporting surface across its width as well as its length before adding thickness.
 
 ## Flexible material looks rigid or repetitive

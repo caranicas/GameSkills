@@ -87,6 +87,7 @@ A held pose can look sound while the frames around it tear. For a rigged figure,
 - **Gap:** an open edge, such as a collar, cuff or hem, that lifts away from the part it rests on. A sleeve edge lifting with the arm is natural. A visible hole is not.
 - **Stretch:** an edge that grows far beyond its rest length. Soften the weights if one spike causes it.
 - **Contact:** hands, legs or hair passing into cloth, tested over the whole surface and not only at the corners.
+- **Slip:** hidden skin that shows through the garment over it. In the rest pose, list the skin faces that are wholly covered. In each frame, cast short rays outward from many points on every listed face, right up to its corners, and flag any point the cloth no longer covers. A test of face centers misses a corner a few millimeters wide. Look at each flagged place: skin that shows because a loose hem or sleeve moved aside is natural, but skin that comes through the cloth is not. Take out the hidden faces that come through, then run the same scan again.
 
 Report the clip, frame, place and distance. If the motion itself forces the fault, list the clip for new motion and leave the accepted shape alone.
 

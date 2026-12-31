@@ -37,6 +37,16 @@ For a faceted face, enlarge the drawing and list its planes before cutting any. 
 
 For a bare arm or a sleeve, measure ring sections on the sheet from shoulder to wrist and build one continuous surface through them. Add a few large pointed folds where the drawing has them, then check for a [blocky arm or sleeve](../character-sculpt-review/references/sculpt-diagnostics.md#an-arm-or-sleeve-looks-blocky). Weight coat skirts, hems and hip items partly to the thigh beneath them, and the part of a narrow skirt below the knee to the shin. Test several amounts and keep the one with the least sinking and stretch when the figure crouches and sits, measured with the [seam and contact scan](../3d-model-review/SKILL.md#scan-every-frame-for-seams-and-contacts).
 
+Before modeling the chest, arms or face, list every glowing mark, tattoo, inlaid gem and pattern on the sheet. Write down what each one belongs to: the skin, a garment, or an object that stands free of both. A sheet often draws a glowing mark at full brightness across a robe's edge, so its outline alone does not settle this. Read the design for the answer. Light that comes from the body belongs to the skin, and clothing worn over it hides the part underneath. If the design allows two readings, ask the owner before building it.
+
+For a mark that belongs to the skin:
+
+1. Cut its shape from the skin's own planes so it bends where they bend. Raise it a millimeter or two and give it the skin's weights.
+2. Run it two or three centimeters under the edge of the garment and leave out the rest.
+3. Look at what still shows. If the garment leaves an unreadable scrap, move the mark onto bare skin until its main shape is whole, and tell the owner how far it moved from the drawing.
+
+Check the [mark against the clothes](../character-sculpt-review/references/sculpt-diagnostics.md#layers-intersect-float-or-look-too-thick) from the front and both three-quarter views.
+
 Continue the skin a few centimeters under every collar, cuff, strap and hairline, give cloth edges real thickness, and look down inside a wide collar for holes. Build each hand as one surface from wrist to fingertips, with the thumb growing out of the palm.
 
 For painted work, start with a small area that includes the important material boundary. Sample strokes wholly inside each material and follow the direction and scale of the original brushwork. Group and taper curls at the ear and nape, then paint highlights along each lock's sweep. Use [character surface materials](../character-surface-materials/SKILL.md) for the full texture pass.
