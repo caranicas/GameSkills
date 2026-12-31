@@ -15,6 +15,7 @@ Build on Unreal Engine 5.8 built-in systems first (`Enhanced Input`, `CommonUI`,
 4. **Wire the core engine pillars.**
    - Set up the native bus hierarchy, mix control, adaptive music seams, and cue manifest with [Unreal audio setup](../unreal-audio-setup/SKILL.md).
    - Set up Enhanced Input layering and the UI navigation stack with the [UI and input shell](references/ui-and-input-shell.md) reference and [Interface typography](../interface-typography/SKILL.md).
+   - Give the first menu full screen and windowed modes and lock the picture's shape with [Game display settings](../game-display-settings/SKILL.md).
    - Set up headless logic tests, Unreal Automation tests, deterministic smoke flags, and an early `Shipping` compile gate with the [smoke and test harness](references/smoke-and-test-harness.md) reference.
 5. **Build in performance from day one.** With the first screen, adopt these defaults from the [Unreal speed pass](../unreal-speed-pass/SKILL.md), which explains each one and how to measure later costs.
    - A development-only [timing scope](../unreal-speed-pass/SKILL.md#measure-before-changing) at each screen entry, compiled out of `Shipping`.
