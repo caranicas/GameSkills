@@ -1,6 +1,6 @@
 ---
 name: game-ui-review
-description: Review game HUD and menu interactions during design, implementation, or playtesting. Use for fidelity to approved comps, action placement, choice visibility, inspector readability, motion defects and Unreal HUD or menu authoring.
+description: Review game HUD and menu interactions during design, implementation, or playtesting. Use for fidelity to approved comps, action placement, choice visibility, inspector readability, dialogue speaker transitions, motion defects and Unreal HUD or menu authoring.
 ---
 
 # Game UI review
@@ -54,6 +54,14 @@ Before handoff, walk every screen from the main menu and out again, once per sup
 - For a status badge beside buttons, switch between the shortest and widest captions in the displayed font. Check both insets against the painted plate, the gaps on either side of the divider, and the shared vertical center with the buttons. Repeat with the subtitle present and absent to catch a row that moves when its parent recenters. Use widget bounds to locate the badge in a native-resolution screenshot, then measure the painted border and glyph insets on all four sides. A vertically centered text widget can paint its capital letters several pixels above center.
 - For jitter or flicker, record continuous movement through entry, overlapping targets, pauses and exit. Find a pointer path that shows the symptom on the reported build and replay it on the candidate. Still images can establish alignment. A motion fix needs evidence over time.
 - For announcements linked to a live history, trigger a burst from different actors while the first message is visible. Include a message that wraps. Open history during the burst and check that each event appears once, in order, with the newest identified. While reading an older entry, trigger an update that changes the pinned row's height and check that the same entry stays at the same position on screen.
+
+## Review dialogue speaker transitions
+
+- Open an existing two-speaker exchange through the normal player route. Pause on each side of a speaker handoff and check that the line, active-speaker cue, portrait and any accent agree. Watch the former speaker settle into listening while keeping their own expression, gaze and persistent marks. Repeat across consecutive lines from the same speaker and through the next player action.
+- Advance rapidly across the handoff while a blink, speaking motion or portrait transition is still active. Check the intermediate frames and the final line. A delayed update from the previous line can restore a stale mouth pose, accent or portrait. Trace changes to their actor and current line, then replay the same inputs after a fix.
+- If outfits vary, put two differently colored actors that share one model on screen together. Change one actor's variant and check that only that actor's world outfit, portrait and speaker treatment respond. Verify both accents against the panel at play size and use the other speaker cues to confirm the active actor without relying on color.
+
+Record the input sequence and a continuous capture for timing. Pair it with actor and line state when a mismatch could come from either the art or the binding. Use [the portrait workflow](../game-art-reference-selection/references/illustrated-dialogue-portraits.md) to compare the saved art at its displayed size.
 
 ## When to clarify
 
