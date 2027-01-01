@@ -11,11 +11,12 @@ Ground every exchange in what is happening on screen right now. Dialogue should 
 
 Do this before the first line, even for placeholder text. Working only from a list of story beats gives every character the same voice.
 
-1. **Collect how they already talk.** Search the project's scripts, chapter drafts and character notes for lines each speaker has actually said. Real lines show more than a list of traits. Where there are none, write four or five sample lines for that character and check them with the owner before drafting whole scenes.
+1. **Collect how they already talk.** Search the project's scripts, chapter drafts and character notes for lines each speaker has actually said. Prefer lines the owner wrote or approved, and don't take a voice from placeholder text. Where there are none, write four or five sample lines for that character and check them with the owner before drafting whole scenes.
 2. **Write a voice sheet.** Give each speaker one row and keep it with the dialogue, so the next scene and the next writer start from it.
    - What they do under pressure, such as joke, give orders, play it down or say what everyone is feeling.
-   - Words and habits of their own, such as a nickname they use or a subject they keep coming back to.
+   - How they sound: short or rambling, formal or not, any dialect, a nickname they use, a subject they keep coming back to.
    - Their history with each person they meet, and what they know that others don't.
+   - One or two approved lines that sound most like them.
 3. **Pick one habit to lead each scene.** Let the others show up later. A character who uses every habit at once becomes a parody.
 
 ## Draft the exchange
@@ -26,7 +27,7 @@ Do this before the first line, even for placeholder text. Working only from a li
 4. **Be exact.** Use the price, the day or the number of missing things. "Nine lamps out since Monday" gives the listener something to react to. "The lamps are a problem" doesn't.
 5. **Use words that are clear the first time they are heard.** Replace a clever line if the listener would have to ask what it means.
 6. **Carry forward what they have just learned.** If someone heard the news in the last scene, have them say so and move on to what is new.
-7. **Give the player's character the line that starts the action.** End a standoff on their answer, then hand over control.
+7. **Build a standoff toward the player's character.** Let whoever stands to lose say what it costs them, then give the player's character the answer that starts the action.
 8. **Read the exchange aloud through the next action.** Follow the linear route or every existing branch from the trigger through the first prompt or movement that follows. Listen for abrupt subject changes, stiff phrasing and vague references such as pronouns that could point to two different objects on screen.
 
 When the same scene can be played as several characters, keep the facts the same in every version: what happened, when and what it costs. Change how the character answers, and what the others say because of who they are talking to.
@@ -35,10 +36,10 @@ When the same scene can be played as several characters, keep the facts the same
 
 [Bram](../../examples/bram/README.md) feeds everybody and plays down his own troubles. [Wick](../../examples/wick/README.md) counts things and keeps to his rounds.
 
-Written from the story beat alone, either of them could say either line:
+Written from the story beat alone, the lines are tidy, but either of them could say either one:
 
-- **Wick:** *"The lamps have gone out. It is dangerous."*
-- **Bram:** *"That is bad. Somebody should fix them."*
+- **Wick:** *"The lane's gone dark. Not for long."*
+- **Bram:** *"Then we'd better get to work."*
 
 Written from the voice sheet, with the same news:
 
@@ -62,13 +63,14 @@ Outside the bakery at dusk, [Tansy](../../examples/tansy/README.md) nudges a mud
 
 ## Review it with the owner
 
+- Cover the speakers' names and read the lines first. Rewrite any line another character could say unchanged, unless it is a plain fact the scene needs.
 - Show one scene or level at a time as a plain script, in the order it is heard. Start with one or two characters and carry what you learn to the rest.
 - Use the owner's own wording where they give it, and point out any line you added to join theirs together.
-- When they turn a line down, work out why and check the other lines for the same problem. Record the reason on the voice sheet when it says something about the character. For example, "she wouldn't apologize for winning" rules out more than one line.
+- Add the lines they like to the voice sheet. When they turn a line down, work out why and check the other lines for the same problem. Record the reason too when it says something about the character. For example, "she wouldn't apologize for winning" rules out more than one line.
 
 ## Verify the handoff
 
-Cover the speakers' names and read the lines again. Rewrite any line another character could say unchanged, unless it is a plain fact the scene needs. Check that names, prices, days and who knows what agree across scenes.
+Check that names, prices, days and who knows what agree across scenes.
 
 Fix any abrupt pivots or ambiguous references from the read-aloud pass. Review prompt visibility, redundant labels and any choice wording with [Game UI review](../game-ui-review/SKILL.md), and verify reading load and input routes in play with [Focused Game Playtest Audits](../game-playtest-audits/SKILL.md).
 
