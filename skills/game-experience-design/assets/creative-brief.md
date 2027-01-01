@@ -21,6 +21,7 @@ Copy this template and fill the sections that matter to your game or scene.
 - **Recommended** [The proposed direction and why it serves the experience.]
 - **Alternatives** [Other viable choices and the tradeoff that matters.]
 - **Open** [Any working assumption or uncertainty that could change this direction.]
+- **Approved visual reference** [Image link or revision, the specific choice it settles, and what the player route still needs to prove.]
 
 ## First playable
 

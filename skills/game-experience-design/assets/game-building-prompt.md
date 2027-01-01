@@ -7,6 +7,8 @@ Implement a small playable version of [scene or game idea]. The player should fe
 
 Use [existing project and relevant entry point, or confirmed tools and target device]. Preserve [relevant existing rules, controls, tone, or assets]. Treat [open technical choice] as a recommendation to verify against [project constraint or small test].
 
+Use [approved image link or revision] for [specific approved visual choice]. In normal play, compare [matching camera and states] with that image, then exercise [movement or transition] to check [open question]. Bring any playtest finding that calls the approved choice into question back as a targeted revision.
+
 Start the player at [initial state]. Signal the opportunity through [what they see or hear]. Let them [input or action]. Show [immediate feedback] while [other relevant world action] continues. If the player [interrupts, waits, or tries a relevant alternate action], show [expected world and player response]. End with [consequence and way to continue or try again].
 
 Limit this version to [one scene, a few objects, or another meaningful boundary]. Use [acceptable placeholders]. Defer [work outside the first test].
