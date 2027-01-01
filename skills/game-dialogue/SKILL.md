@@ -1,20 +1,52 @@
 ---
 name: game-dialogue
-description: Author and review game dialogue exchanges so each line grows out of the current moment and flows cleanly into the next action. Use when drafting, revising or playtesting linear or branching NPC conversations, dialogue choices and illustrated exchanges.
+description: Author and review game dialogue exchanges so each character sounds like themselves, each line grows out of the current moment and the talk flows into the next action. Use when drafting, revising or playtesting linear or branching NPC conversations, dialogue choices and illustrated exchanges.
 ---
 
 # Game dialogue
 
 Ground every exchange in what is happening on screen right now. Dialogue should grow out of the immediate situation and hand momentum back to play rather than pausing the scene for generic exposition.
 
+## Find the voices first
+
+Do this before the first line, even for placeholder text. Working only from a list of story beats gives every character the same voice.
+
+1. **Collect how they already talk.** Search the project's scripts, chapter drafts and character notes for lines each speaker has actually said. Real lines show more than a list of traits. Where there are none, write four or five sample lines for that character and check them with the owner before drafting whole scenes.
+2. **Write a voice sheet.** Give each speaker one row and keep it with the dialogue, so the next scene and the next writer start from it.
+   - What they do under pressure, such as joke, give orders, play it down or say what everyone is feeling.
+   - Words and habits of their own, such as a nickname they use or a subject they keep coming back to.
+   - Their history with each person they meet, and what they know that others don't.
+3. **Pick one habit to lead each scene.** Let the others show up later. A character who uses every habit at once becomes a parody.
+
 ## Draft the exchange
 
 1. **Give each speaker a reason to speak now.** Anchor the opening line to a visible prop, arrival, interruption or change in the world rather than an idle greeting.
 2. **Build each turn from what just happened.** Let the next line respond to what someone said or did. If the exchange offers a choice, pose a question that grows out of that moment so the stakes are clear before the player reads the options.
 3. **Write choices in character when the player can answer.** Let each answer express a different priority or side of the player character. Have the listener acknowledge the selected answer with a specific reaction, gesture or world change before moving the scene along.
-4. **Read the exchange aloud through the next action.** Follow the linear route or every existing branch from the trigger through the first prompt or movement that follows. Listen for abrupt subject changes, stiff phrasing and vague references such as pronouns that could point to two different objects on screen.
+4. **Be exact.** Use the price, the day or the number of missing things. "Nine lamps out since Monday" gives the listener something to react to. "The lamps are a problem" doesn't.
+5. **Use words that are clear the first time they are heard.** Replace a clever line if the listener would have to ask what it means.
+6. **Carry forward what they have just learned.** If someone heard the news in the last scene, have them say so and move on to what is new.
+7. **Give the player's character the line that starts the action.** End a standoff on their answer, then hand over control.
+8. **Read the exchange aloud through the next action.** Follow the linear route or every existing branch from the trigger through the first prompt or movement that follows. Listen for abrupt subject changes, stiff phrasing and vague references such as pronouns that could point to two different objects on screen.
 
-## Example
+When the same scene can be played as several characters, keep the facts the same in every version: what happened, when and what it costs. Change how the character answers, and what the others say because of who they are talking to.
+
+## Example: two voices
+
+[Bram](../../examples/bram/README.md) feeds everybody and plays down his own troubles. [Wick](../../examples/wick/README.md) counts things and keeps to his rounds.
+
+Written from the story beat alone, either of them could say either line:
+
+- **Wick:** *"The lamps have gone out. It is dangerous."*
+- **Bram:** *"That is bad. Somebody should fix them."*
+
+Written from the voice sheet, with the same news:
+
+- **Wick:** *"Nine lamps out since Monday. That's the whole lane."*
+- **Bram:** *"Nine! And I've been blaming my eyes. Sit down, there's pie."*
+- **Wick:** *"One slice. Then I start at the east post."*
+
+## Example: a choice
 
 Outside the bakery at dusk, [Tansy](../../examples/tansy/README.md) nudges a muddy black truffle onto the porch step just as [Wick](../../examples/wick/README.md) arrives with a dimming lantern and [Bram](../../examples/bram/README.md) steps out holding a fresh cherry pie.
 
@@ -28,7 +60,15 @@ Outside the bakery at dusk, [Tansy](../../examples/tansy/README.md) nudges a mud
   - After the stay answer, Bram laughs, nudges the porch door open with his clog, and motions Wick inside as Tansy trots past them toward the hearth (*"Hang your mailbag by the oven, Wick—Tansy already earned her share."*), handing control back to walk through the doorway.
 - **Read-aloud check:** Speaking each branch straight into the next prompt exposes an abrupt jump (such as Bram asking about mail schedules right after Wick warns about fog) or an ambiguous pronoun (*"set it by the sill"* when the pie, oil tin and truffle are all in view).
 
+## Review it with the owner
+
+- Show one scene or level at a time as a plain script, in the order it is heard. Start with one or two characters and carry what you learn to the rest.
+- Use the owner's own wording where they give it, and point out any line you added to join theirs together.
+- When they turn a line down, work out why and check the other lines for the same problem. Record the reason on the voice sheet when it says something about the character. For example, "she wouldn't apologize for winning" rules out more than one line.
+
 ## Verify the handoff
+
+Cover the speakers' names and read the lines again. Rewrite any line another character could say unchanged, unless it is a plain fact the scene needs. Check that names, prices, days and who knows what agree across scenes.
 
 Fix any abrupt pivots or ambiguous references from the read-aloud pass. Review prompt visibility, redundant labels and any choice wording with [Game UI review](../game-ui-review/SKILL.md), and verify reading load and input routes in play with [Focused Game Playtest Audits](../game-playtest-audits/SKILL.md).
 
