@@ -23,8 +23,8 @@ Do this before the first line, even for placeholder text. Working only from a li
 
 Before drafting a scene, list what the player has seen so far, what each speaker has been told, and which props are really in the place. Work from the built level where there is one.
 
-- Use a fact from the background notes only if the player has seen it or the line explains it. If a baker's apprentices never appear in the game, have her worry about her customers.
-- Give a detail to one character. Two people who both worry about their pupils start to blur together.
+- Don't let a line depend on background the game leaves out. If a baker's apprentices never appear, have her worry about her customers. A passing mention is fine when the line still makes sense without it.
+- Give each character their own main worry and habit. Two people who both worry about their pupils start to blur together. Others can still mention it, and anyone can share the facts of the scene.
 - Hold every line kept from an earlier draft to the same list.
 
 ## Draft the exchange
@@ -34,8 +34,8 @@ Before drafting a scene, list what the player has seen so far, what each speaker
 3. **Write choices in character when the player can answer.** Let each answer express a different priority or side of the player character. Have the listener acknowledge the selected answer with a specific reaction, gesture or world change before moving the scene along.
 4. **Be exact.** Use the price, the day or the number of missing things. "Nine lamps out since Monday" gives the listener something to react to. "The lamps are a problem" doesn't.
 5. **Use words that are clear the first time they are heard.** Replace a clever line if the listener would have to ask what it means.
-6. **Carry forward what they have just learned.** If someone heard the news in the last scene, have them say so and move on to what is new. Nobody should puzzle out something the story has already settled. When everyone knows the lamps were sabotaged, the next scene can show how it was done.
-7. **Let jokes come from the person.** A joke works when it shows how that character sees things or what they have been through. Wordplay about the situation could come from anyone.
+6. **Carry forward what they have just learned.** If someone heard the news in the last scene, have them say so and move on to what is new. Don't have characters puzzle out what they already know. When everyone knows the lamps were sabotaged, the next scene can show how it was done.
+7. **Let jokes come from the person.** A joke works when it shows how that character sees things or what they have been through. Rework wordplay that only points at the situation, unless it suits this speaker.
 8. **Bring things back.** A small detail from an early scene, such as a broken lamp or a promised slice of pie, can return later and change meaning. Keep a list of these beside the voice sheet, and pay off the best ones at the end.
 9. **Build a standoff toward the player's character.** Let whoever stands to lose say what it costs them, then give the player's character the answer that starts the action.
 10. **Read the exchange aloud through the next action.** Follow the linear route or every existing branch from the trigger through the first prompt or movement that follows. Listen for abrupt subject changes, stiff phrasing and vague references such as pronouns that could point to two different objects on screen.
