@@ -55,6 +55,14 @@ Before handoff, walk every screen from the main menu and out again, once per sup
 - For jitter or flicker, record continuous movement through entry, overlapping targets, pauses and exit. Find a pointer path that shows the symptom on the reported build and replay it on the candidate. Still images can establish alignment. A motion fix needs evidence over time.
 - For announcements linked to a live history, trigger a burst from different actors while the first message is visible. Include a message that wraps. Open history during the burst and check that each event appears once, in order, with the newest identified. While reading an older entry, trigger an update that changes the pinned row's height and check that the same entry stays at the same position on screen.
 
+## Review frames and panels
+
+When frames share a treatment across a family, start with the [matched family comparison](../game-art-reference-selection/references/visual-family-review.md). Inspect each assembled frame with its wells empty, then populated, where both states occur. Follow shared edges through the joins and look for steps in the outline, jumps in texture scale or direction, and shifts in hue where the material should read as continuous.
+
+At delivery size, check the shortest and widest real labels in the displayed font, plus the densest supported content at the tightest supported layout. Judge clearance from the painted glyphs, icons and outlines to the nearest ornament or trim. Center related content as a group against the visible compartment, with attention to the visual weight of the ink. Use layout bounds to locate a mismatch and measure the painted insets on the rendered result to judge the correction.
+
+For example, an empty inventory frame can show a continuous rim while the populated frame puts the end of a wide title inside a corner flourish. A short title beside an icon can also read off center even when the title widget is centered. Adjust the title and icon as a group within the painted opening. Recheck actual titles at both extremes in every frame that shares the layout. After a change to a join, repeat the empty and populated checks across the affected set.
+
 ## Review dialogue speaker transitions
 
 - Open an existing two-speaker exchange through the normal player route. Pause on each side of a speaker handoff and check that the line, active-speaker cue, portrait and any accent agree. Watch the former speaker settle into listening while keeping their own expression, gaze and persistent marks. Repeat across consecutive lines from the same speaker and through the next player action.

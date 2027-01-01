@@ -1,6 +1,6 @@
 ---
 name: game-art-reference-selection
-description: Select game art references, build illustrated dialogue portrait sets, review limb anatomy, hands and feet in figure art, and use approved screen comps and production assets to author player-facing visuals.
+description: Select game art references, author visual families and illustrated dialogue portraits, review figure anatomy, hands and feet, and use approved screen comps and production assets to author player-facing visuals.
 ---
 
 # Game art reference selection
@@ -18,6 +18,14 @@ Match each reference to a decision. Concept art can establish identity and palet
 For each pass, record the editable source, selected reference, and evidence for the decision. Keep trial renders in the project's scratch area. At handoff, record the specific export and revision imported by the engine. Use [3D model review](../3d-model-review/SKILL.md) to isolate a defect in form, paint or light.
 
 The [example gallery](../../examples/README.md) pairs the original construction drawings with editable models, fitted props and animated exports.
+
+## Establish a visual family
+
+Get one representative member approved before expanding an illustration set or a family of screens. Save that revision as the comparison target. Name the roles that carry across the family, such as landmarks, proportions and joint placement for related figures, or title, artwork, content well and actions for related screens. Record the presentation they share and the differences that identify each member.
+
+Use small changes in silhouette, edge shape or material to distinguish themes. Start with the shared construction and use those cues before adding a literal themed prop. For example, rounded glazed trim and squared brushed trim can distinguish two inventory categories while keeping the same title and content roles.
+
+Review a first group together with the [approved reference at delivery size](references/visual-family-review.md) before extending the treatment. For composed screens and frames, also check the [joins and content fit](../game-ui-review/SKILL.md#review-frames-and-panels).
 
 ## Implement an approved screen comp
 
