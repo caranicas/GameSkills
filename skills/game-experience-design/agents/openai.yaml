@@ -1,0 +1,4 @@
+interface:
+  display_name: "Game Experience Design"
+  short_description: "Shape a game idea into a playable first moment"
+  default_prompt: "Use $game-experience-design to help me find my game idea and show me what its best moment could feel like."
