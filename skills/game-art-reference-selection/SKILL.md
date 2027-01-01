@@ -25,7 +25,7 @@ Get one representative member approved before expanding an illustration set or a
 
 Use small changes in silhouette, edge shape or material to distinguish themes. Start with the shared construction and use those cues before adding a literal themed prop. For example, rounded glazed trim and squared brushed trim can distinguish two inventory categories while keeping the same title and content roles.
 
-Review a first group together with the [approved reference at delivery size](references/visual-family-review.md) before extending the treatment. For composed screens and frames, also check the [joins and content fit](../game-ui-review/SKILL.md#review-related-frames-and-panels).
+Review a first group together with the [approved reference at delivery size](references/visual-family-review.md) before extending the treatment. For composed screens and frames, also check the [joins and content fit](../game-ui-review/SKILL.md#review-frames-and-panels).
 
 ## Implement an approved screen comp
 

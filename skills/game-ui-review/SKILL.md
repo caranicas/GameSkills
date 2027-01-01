@@ -55,9 +55,9 @@ Before handoff, walk every screen from the main menu and out again, once per sup
 - For jitter or flicker, record continuous movement through entry, overlapping targets, pauses and exit. Find a pointer path that shows the symptom on the reported build and replay it on the candidate. Still images can establish alignment. A motion fix needs evidence over time.
 - For announcements linked to a live history, trigger a burst from different actors while the first message is visible. Include a message that wraps. Open history during the burst and check that each event appears once, in order, with the newest identified. While reading an older entry, trigger an update that changes the pinned row's height and check that the same entry stays at the same position on screen.
 
-## Review related frames and panels
+## Review frames and panels
 
-Start with the [matched family comparison](../game-art-reference-selection/references/visual-family-review.md). Inspect each assembled frame with its wells empty, then populated. Follow shared edges through the joins and look for steps in the outline, jumps in texture scale or direction, and shifts in hue where the material should read as continuous.
+When frames share a treatment across a family, start with the [matched family comparison](../game-art-reference-selection/references/visual-family-review.md). Inspect each assembled frame with its wells empty, then populated, where both states occur. Follow shared edges through the joins and look for steps in the outline, jumps in texture scale or direction, and shifts in hue where the material should read as continuous.
 
 At delivery size, check the shortest and widest real labels in the displayed font, plus the densest supported content at the tightest supported layout. Judge clearance from the painted glyphs, icons and outlines to the nearest ornament or trim. Center related content as a group against the visible compartment, with attention to the visual weight of the ink. Use layout bounds to locate a mismatch and measure the painted insets on the rendered result to judge the correction.
 
