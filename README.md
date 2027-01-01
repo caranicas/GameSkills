@@ -13,7 +13,7 @@ Use the [contributor guidance](AGENTS.md) to choose a first-pass workflow, run t
 | Author or review game HUDs, menus, Unreal UMG screens, and interaction cues | [Game UI review](skills/game-ui-review/SKILL.md) |
 | Add controller support, vibration, selection wheels and button prompts, and prove them on a physical controller | [Game controller support](skills/game-controller-support/SKILL.md) |
 | Add full screen, borderless and windowed modes, window sizes and a locked aspect ratio to a game's first menu | [Game display settings](skills/game-display-settings/SKILL.md) |
-| Author and review branching game dialogue exchanges through the next action | [Game dialogue](skills/game-dialogue/SKILL.md) |
+| Write game dialogue in each character's own voice, and review it through the next action | [Game dialogue](skills/game-dialogue/SKILL.md) |
 | Choose interface fonts, consolidate type sizes, or justify a new step | [Interface typography](skills/interface-typography/SKILL.md) |
 | Check typography or compare the playable screen with its approved comp | [Playtest review procedures](skills/game-playtest-audits/references/audits.md) |
 | Check a rule, bot prediction or replay before a balance study | [Gameplay outcomes and bot predictions](skills/game-playtest-audits/references/gameplay-outcomes.md) |
