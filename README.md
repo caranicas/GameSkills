@@ -4,6 +4,12 @@ GameSkills is a workshop for game art and Unreal experiments. Open [IdeaLab](unr
 
 Use the [contributor guidance](AGENTS.md) to choose a first-pass workflow, run the scoped self-review and review the committed change.
 
+## Game experience design
+
+Start with “Help me come up with a game,” “Turn this idea into something playable,” or “Make this moment in my game feel better.” [Game Experience Design](skills/game-experience-design/SKILL.md) helps you picture what a player does, make visual choices with concept art, and plan the first playable test.
+
+Ask with `$game-experience-design` in Codex when the skill is installed, or paste the [guided creation prompt](skills/game-experience-design/assets/guided-creation-prompt.md) into a new chat. Use the [creative brief](skills/game-experience-design/assets/creative-brief.md) and [game-building prompt](skills/game-experience-design/assets/game-building-prompt.md) templates to carry your decisions into a prototype.
+
 ## Game documentation and playtesting
 
 | Task | Skill |
