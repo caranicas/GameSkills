@@ -1,6 +1,6 @@
 # GameSkills
 
-GameSkills is a workshop for game art and Unreal experiments. Open [IdeaLab](unreal/IdeaLab/IdeaLab.uproject) in Unreal Engine 5.8 and press **Play** to inspect Wick, Bram and Tansy together in the checkerboard character room.
+GameSkills is a workshop for game art and Unreal experiments. [Build IdeaLab](unreal/README.md#build-idealab) with Unreal Engine 5.9, open [IdeaLab.uproject](unreal/IdeaLab/IdeaLab.uproject), then press **Play** to inspect Wick, Bram and Tansy in the checkerboard character room.
 
 Use the [contributor guidance](AGENTS.md) to choose a first-pass workflow, run the scoped self-review and review the committed change.
 
@@ -24,11 +24,11 @@ Use the [contributor guidance](AGENTS.md) to choose a first-pass workflow, run t
 
 | Task | Skill |
 | --- | --- |
-| Bootstrap a new Unreal Engine 5.8 project foundation or retrofit an existing project's modules, subsystems, UI/input shell, and smoke harness | [Unreal project setup](skills/unreal-project-setup/SKILL.md) |
+| Bootstrap a new Unreal Engine 5.9 project foundation or retrofit an existing project's modules, subsystems, UI/input shell, and smoke harness | [Unreal project setup](skills/unreal-project-setup/SKILL.md) |
 | Establish and audit Unreal C++ conventions, module layout, formatting, pointer safety, and advisory load-time hotspots | [Unreal C++ standards](skills/unreal-cpp-standards/SKILL.md) |
 | Audit Shipping build compilation, debug/test stripping, release Config defaults, cooked asset coverage, and Content hygiene | [Unreal shipping readiness](skills/unreal-shipping-readiness/SKILL.md) |
 | Speed up loading, frame time or memory without changing visuals or behavior | [Unreal speed pass](skills/unreal-speed-pass/SKILL.md) |
-| Set up an Unreal Engine 5.8 audio mix graph, adaptive music architecture, and cue manifest, or retrofit legacy playback | [Unreal audio setup](skills/unreal-audio-setup/SKILL.md) |
+| Set up an Unreal Engine 5.9 audio mix graph, adaptive music architecture, and cue manifest, or retrofit legacy playback | [Unreal audio setup](skills/unreal-audio-setup/SKILL.md) |
 
 ## Unreal character room
 

@@ -4,7 +4,7 @@ These two tabletop fixtures use fictional project inputs to illustrate greenfiel
 
 ## New project · Tidewatch
 
-**Inputs.** A new Unreal Engine 5.8 coastal stealth game needs exploration and alert music with smooth bar-synced intensity changes, a continuous rain ambience bed, dialogue ducking, and a pause menu that muffles music and ambience.
+**Inputs.** A new Unreal Engine 5.9 coastal stealth game needs exploration and alert music with smooth bar-synced intensity changes, a continuous rain ambience bed, dialogue ducking, and a pause menu that muffles music and ambience.
 
 **Walkthrough.** Follow the **New project** path:
 1. Author `SC_Master` / `SMX_Master` and child buses `Music`, `Ambience`, `SFX`, `UI`, and `Voice`; wire defaults in `Config/DefaultEngine.ini` and enable `PlayWhenSilent` on looping music and rain assets.
@@ -14,7 +14,7 @@ These two tabletop fixtures use fictional project inputs to illustrate greenfiel
 
 ## Retrofit · Clockwork Arena
 
-**Inputs.** An existing Unreal 5.8 arena game ported from another engine plays `.wav` files via `UGameplayStatics::CreateSound2D` and a JSON cue map. Tracks cut abruptly on screen transitions, pause menus leave music full-volume, and user sliders multiply directly onto component volumes.
+**Inputs.** An existing Unreal 5.9 arena game ported from another engine plays `.wav` files via `UGameplayStatics::CreateSound2D` and a JSON cue map. Tracks cut abruptly on screen transitions, pause menus leave music full-volume, and user sliders multiply directly onto component volumes.
 
 **Walkthrough.** Follow the **Existing project** path and [retrofit bridges](retrofit-bridges.md):
 1. Introduce a pure presentation Music Director and `IMusicTransport` interface so screens push declarative state (zone, overlays, combat events) instead of calling `PlayMusic` directly.

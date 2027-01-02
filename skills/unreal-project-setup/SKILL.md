@@ -1,11 +1,11 @@
 ---
 name: unreal-project-setup
-description: Set up a new Unreal Engine 5.8 project foundation or retrofit an existing Unreal project's module boundaries, subsystems, UI/input shell, settings persistence, and smoke-test harness. Use when bootstrapping a fresh Unreal project, auditing an existing project's technical architecture, or aligning engine setup with project docs.
+description: Set up a new Unreal Engine 5.9 project foundation or retrofit an existing Unreal project's module boundaries, subsystems, UI/input shell, settings persistence, and smoke-test harness. Use when bootstrapping a fresh Unreal project, auditing an existing project's technical architecture, or aligning engine setup with project docs.
 ---
 
 # Unreal project setup
 
-Build on Unreal Engine 5.8 built-in systems first (`Enhanced Input`, `CommonUI`, `AudioModulation`, `MetaSounds`, `Quartz`, `DataValidation`, Subsystems, and the Asset Manager). Add third-party plugins only for a verified gap, and write custom C++ only for domain state, deterministic seams, or retrofit bridges.
+Build on Unreal Engine 5.9 built-in systems first (`Enhanced Input`, `CommonUI`, `AudioModulation`, `MetaSounds`, `Quartz`, `DataValidation`, Subsystems, and the Asset Manager). Add third-party plugins only for a verified gap, and write custom C++ only for domain state, deterministic seams, or retrofit bridges.
 
 ## New project
 
@@ -28,6 +28,12 @@ Build on Unreal Engine 5.8 built-in systems first (`Enhanced Input`, `CommonUI`,
 1. **Audit before refactoring.** Run the [Unreal C++ standards](../unreal-cpp-standards/SKILL.md#audit-an-existing-project) and [Unreal shipping readiness](../unreal-shipping-readiness/SKILL.md#automated-pre-flight-scan) audits alongside reviewing `<Project>.uproject`, `Config/`, module rules, and subsystem ownership. Separate `Shipping` compile blockers, uncookable runtime paths, and runtime/editor coupling from opportunistic cleanup.
 2. **Isolate seams one pillar at a time.** Keep playable routes working while introducing pure state/routing interfaces in front of legacy audio, input, UI, or persistence code so engine-native backends can replace shims incrementally.
 3. **Triage deliberately.** Separate pre-release blockers, opportunistic cleanup, and day-1 deferrals using the [Unreal shipping readiness triage rule](../unreal-shipping-readiness/SKILL.md#triage-rule-for-existing-projects) so active production stays shippable.
+
+### Upgrade the engine
+
+Update the project association and build with the destination engine's build tool. Check that the generated `<Project>Editor.target` receipt reports the destination engine's major, minor and patch versions and changelist from `Engine/Build/Build.version`. Confirm the same version in the editor startup log before launching Play. Exercise the affected maps from the editor's normal Play route and record which routes passed.
+
+Check the project diff and untracked files after the first editor session. Unreal can write project defaults during startup even when you have not saved a map. Review generated `Config/` changes before staging and exclude local credentials and settings that the migration does not require.
 
 ## Verify the handoff
 

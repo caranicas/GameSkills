@@ -1,6 +1,6 @@
 # Retrofit bridges for legacy Unreal audio
 
-Use these patterns when an existing Unreal project already plays cues through `UGameplayStatics::CreateSound2D`, raw `USoundWave` pointers, or a legacy JSON manifest and you need UE 5.8 mix routing, crossfades, and adaptive seams without breaking existing callers.
+Use these patterns when an existing Unreal project already plays cues through `UGameplayStatics::CreateSound2D`, raw `USoundWave` pointers, or a legacy JSON manifest and you need UE 5.9 mix routing, crossfades, and adaptive seams without breaking existing callers.
 
 ## Attach a dynamic submix graph safely
 
