@@ -31,7 +31,7 @@ Build on Unreal Engine 5.9 built-in systems first (`Enhanced Input`, `CommonUI`,
 
 ### Upgrade the engine
 
-Update the project association and build with the destination engine's build tool. Before launching Play, check the generated editor target receipt against the destination engine's `Engine/Build/Build.version` and confirm the startup log reports that version. For example, after an upgrade to 5.9, a `<Project>Editor.target` that still reports 5.8 identifies a stale build even when both C# targets already use `Latest`. Exercise the affected maps from the editor's normal Play route and record which routes passed.
+Update the project association and build with the destination engine's build tool. Check that the generated `<Project>Editor.target` receipt reports the destination engine's major, minor and patch versions and changelist from `Engine/Build/Build.version`. Confirm the same version in the editor startup log before launching Play. Exercise the affected maps from the editor's normal Play route and record which routes passed.
 
 Check the project diff and untracked files after the first editor session. Unreal can write project defaults during startup even when you have not saved a map. Review generated `Config/` changes before staging and exclude local credentials and settings that the migration does not require.
 
