@@ -76,6 +76,12 @@ Compare the hair lock by lock with the drawing, enlarged. An outline score says 
 
 After a correction, repeat all seven views, starting with the rear three-quarter.
 
+## A lit sliver appears where hair meets a brow
+
+A whole-head comparison at small display size can hide this. Open a full-resolution crop above each brow. If a jagged wedge of lit skin sits between a hair lock and the brow tail, the lock stops short. Run the lock tip onto the brow tail rather than painting over the gap. If clay shows a buried part crossing the surface instead, trace it as described under [a small defect appears in a crop](#a-small-defect-appears-in-a-crop).
+
+If a brow reads as a raised slab from slightly above, it stands too far off the skin. A lighter top half makes it worse. Seat the brow until it is nearly flush, then even its paint. Compare clay and color from the same camera to separate shape from paint. Repeat the same views on both sides.
+
 ## A feature loses its expression or shape
 
 Compare the drawing, prior sculpt and saved candidate at matched head size. Align to landmarks outside the edit and judge the expression before zooming in. Check the relative heights of brow, eyes, nose base, mouth and chin. For a smile, measure width and opening separately. For a gaze, compare visible eye white and iris coverage through any glasses or hood shadow. Turn to both three-quarter views to check that the far eye and mouth corner still read. If the proportions agree in clay, check pigment and lighting before moving more vertices.
