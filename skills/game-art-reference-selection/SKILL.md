@@ -35,6 +35,8 @@ Use [interface typography](../interface-typography/SKILL.md) to map the comp's t
 
 Identify the visible art layers before creating assets. When the comp depicts a specific game object, use its production mesh, materials or exact image. Match the reference's placement, framing and lighting with that asset. Author any missing standalone artwork, including with image generation where it suits the art. Keep decorative layers separate from text and input. Verify the implemented details in the [playable comparison](../game-playtest-audits/references/audits.md#compare-the-playable-game-to-an-approved-comp).
 
+When an inset is part of a frame, carry one continuous substrate through the rail and inset using the same texture coordinates. Shape the rim around the inset and reserve room for the widest visible symbol and the hardware across the family. Draw fine rings and flourishes as smooth paths and export them through the intended rasterization and scaling path. Set metal highlight width, intensity and falloff from the approved rarity treatment with representative artwork in place. Check the first saved assembly with the [frame and panel review](../game-ui-review/SKILL.md#review-frames-and-panels) before extending the treatment.
+
 ## Check the turnaround
 
 For a new full figure, look for a [seven-view construction sheet](../character-sculpt-review/references/seven-views.md) in one pose. Verify facing directions against the parting, glove or another asymmetric landmark. [Review hands and feet](#review-hands-and-feet) in the selected drawings. Record any substitute drawing and its slot. Keep an approved partial sheet usable by marking the missing directions.
