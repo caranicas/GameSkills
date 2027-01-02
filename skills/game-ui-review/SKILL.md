@@ -1,6 +1,6 @@
 ---
 name: game-ui-review
-description: Review game HUD and menu interactions during design, implementation, or playtesting. Use for fidelity to approved comps, action placement, choice visibility, inspector readability, dialogue speaker transitions, motion defects and Unreal HUD or menu authoring.
+description: Review game HUD and menu interactions during design, implementation, or playtesting. Use for fidelity to approved comps, frame and panel fit, action placement, choice visibility, inspector readability, dialogue speaker transitions, motion defects and Unreal HUD or menu authoring.
 ---
 
 # Game UI review
@@ -57,9 +57,11 @@ Before handoff, walk every screen from the main menu and out again, once per sup
 
 ## Review frames and panels
 
-When frames share a treatment across a family, start with the [matched family comparison](../game-art-reference-selection/references/visual-family-review.md). Inspect each assembled frame with its wells empty, then populated, where both states occur. Follow shared edges through the joins and look for steps in the outline, jumps in texture scale or direction, and shifts in hue where the material should read as continuous.
+When frames share a treatment across a family, start with the [matched family comparison](../game-art-reference-selection/references/visual-family-review.md). Inspect each saved assembly with its wells empty, then populated, where both states occur. Follow the substrate and rim through both ends of every inset. Look for steps in the outline, breaks in the highlight and jumps in texture scale, direction or hue. Compare a close crop of each join with the full frame to see whether the inset reads as part of the same surface.
 
-At delivery size, check the shortest and widest real labels in the displayed font, plus the densest supported content at the tightest supported layout. Judge clearance from the painted glyphs, icons and outlines to the nearest ornament or trim. Center related content as a group against the visible compartment, with attention to the visual weight of the ink. Use layout bounds to locate a mismatch and measure the painted insets on the rendered result to judge the correction.
+At delivery size, check the shortest and widest real labels in the displayed font and the densest content at the tightest supported layout. Use widget or atlas bounds to locate the asset, then judge centering and measure clearance from its visible ink, including outlines and rings. Check the widest visible symbol against the inset edge and nearest fasteners or ornaments in every variant. Center related content as a group within the painted opening. Transparent atlas padding can hide uneven insets in a bounds check.
+
+Inspect fine SVG rings and path joins in the saved raster after downsampling to normal and smallest supported play sizes. Trace circles, diagonals and the meeting points of curves for stair steps, breaks or thick spots. Use enlarged raster crops to locate the defect and the whole frame at play size to judge its effect. Compare with the vector source to locate a faulty join or sampling loss. After correcting the path or export, repeat the raster and fit checks on the affected variants.
 
 For example, an empty inventory frame can show a continuous rim while the populated frame puts the end of a wide title inside a corner flourish. A short title beside an icon can also read off center even when the title widget is centered. Adjust the title and icon as a group within the painted opening. Recheck actual titles at both extremes in every frame that shares the layout. After a change to a join, repeat the empty and populated checks across the affected set.
 
