@@ -78,9 +78,9 @@ After a correction, repeat all seven views, starting with the rear three-quarter
 
 ## A lit sliver appears where hair meets a brow
 
-A whole-head board at phone size can hide this. Open a full-resolution crop above each brow. If a jagged wedge of lit skin sits between a hair lock and the brow tail, the lock stops short. Run the lock tip onto the brow tail rather than painting over the gap.
+A whole-head comparison at small display size can hide this. Open a full-resolution crop above each brow. If a jagged wedge of lit skin sits between a hair lock and the brow tail, the lock stops short. Run the lock tip onto the brow tail rather than painting over the gap. If clay shows a buried part crossing the surface instead, trace it as described under [a small defect appears in a crop](#a-small-defect-appears-in-a-crop).
 
-If a brow reads as a raised slab from slightly above, it stands too far off the skin. A lighter top half makes it worse. Seat the brow until it is nearly flush, then even its paint. Compare clay and color from the same camera to separate shape from paint. Repeat the front, three-quarter and slightly-from-above views on both sides.
+If a brow reads as a raised slab from slightly above, it stands too far off the skin. A lighter top half makes it worse. Seat the brow until it is nearly flush, then even its paint. Compare clay and color from the same camera to separate shape from paint. Repeat the same views on both sides.
 
 ## A feature loses its expression or shape
 
