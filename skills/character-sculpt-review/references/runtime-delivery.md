@@ -17,6 +17,8 @@ Record actual imported triangles and vertices, components and material sections 
 
 Compare source and runtime renders with matched camera and lighting at portrait and figure size. Reopen the derivative and test required poses, sockets and clips. Material consolidation must retain the approved color, highlights and silhouette.
 
+An importer can leave unchanged materials and textures off its list of imported assets, as Unreal Interchange does. When replacing old meshes, build the keep list from what the new meshes reference, delete superseded assets last, then check that every material slot resolves. A material copy that hides part of a body must carry every surface input of the original, including its normal map. Compare its visible parts with the original.
+
 For a face or another small feature, frame the feature directly in the camera. Enlarging a full-body frame cannot recover missing detail. Label each view with its source and revision. Compare the approved sculpt, the reopened export and the imported asset in that order. Confirm the result at the actual player camera as well.
 
 If new triangles appear only in the engine, check whether the export carries the authored corner normals and whether the importer rebuilds them. Compare two imports of the same mesh with only normal recomputation changed. Hold the pose, material, camera, exposure and lighting fixed. Inspect the silhouette and the pattern of light across the surface. Identical triangle counts can hide different shading.

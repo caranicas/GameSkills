@@ -54,6 +54,18 @@ A mark belongs to the skin, to a garment, or to an object that stands free of bo
 
 Look at what still shows once the clothes are on. If a garment leaves an unreadable scrap of a skin mark, move the mark onto bare skin until its main shape is whole, and tell the owner how far it moved from the drawing. Check the [mark against the clothes](../character-sculpt-review/references/sculpt-diagnostics.md#a-mark-runs-from-skin-onto-clothing) from the front and both three-quarter views.
 
+## Fit worn equipment
+
+Fit each device to the final body. Placements measured on an earlier body land at the wrong position and angle.
+
+- **Cuff or sleeve:** seat it on the line from the elbow joint to the wrist joint, centered on the limb in both front and side views. Size it from the device's real opening against the widest limb section inside it.
+- **Wrap or replace:** decide whether the device wraps the limb or replaces it. For a replacement, hide the covered body with a [visibility mask](../character-sculpt-review/SKILL.md#review-wearable-equipment-across-the-character-set), check any skirt or coat that hangs through that space, and decide what happens to anything the replaced hand held.
+- **Mechanical hand:** find the palm on the drawing before mounting it, for example from a light set in the palm or the side the thumb is on. At rest the palm faces the thigh and the fingers curl toward it.
+- **Elbow hinge:** put the hinges at the two sides of the joint, on its bend axis.
+- **Parts:** split a device where its fit or its joint changes: strap from shell, left boot from right, hand from sleeve. Bind a rigid hand that continues a sleeve to the forearm bone, or it drifts off the sleeve when the figure crouches.
+
+For a large cast, keep one model per device and measure named places on each wearer, such as the head, chest, cuff and boot. A new wearer then needs only a measuring run. Then [review the fit](../character-sculpt-review/SKILL.md#review-wearable-equipment-across-the-character-set) on each wearer.
+
 ## Refine a scoped feature
 
 Start from the last kept editable save and the reference that governs the feature. Name the visible change and the landmarks to preserve. Save a candidate in item scratch and edit the smallest coupled set of surfaces that controls the feature. Give the outfit a dedicated pass for its major folds and fabric planes. On a stylized face, place the major cheek and jaw edges and taper secondary edges into their surrounding planes. Keep intermediate saves when they distinguish which change affected the result.
