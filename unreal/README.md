@@ -1,6 +1,19 @@
-# Character room
+# IdeaLab
 
-Open [IdeaLab.uproject](IdeaLab/IdeaLab.uproject) in Unreal Engine 5.8. The startup map places all three textured characters on a neutral checkerboard floor. Press **Play** to use the viewer.
+## Build IdeaLab
+
+Install Unreal Engine 5.9 and its Windows C++ prerequisites. From the repository root, set `UE_ROOT` to your Unreal Engine 5.9 installation directory and run this in PowerShell:
+
+```powershell
+$project = (Resolve-Path ./unreal/IdeaLab/IdeaLab.uproject).Path
+& "$env:UE_ROOT/Engine/Build/BatchFiles/Build.bat" IdeaLabEditor Win64 Development "-Project=$project" -WaitMutex -NoHotReloadFromIDE
+```
+
+On an existing checkout, run this build after switching engine versions. Check that `unreal/IdeaLab/Binaries/Win64/IdeaLabEditor.target` reports version 5.9 before opening the project.
+
+## Character room
+
+Open [IdeaLab.uproject](IdeaLab/IdeaLab.uproject) in Unreal Engine 5.9. The startup map places all three textured characters on a neutral checkerboard floor. Press **Play** to use the viewer.
 
 | Control | Action |
 | --- | --- |
@@ -17,8 +30,6 @@ Open [IdeaLab.uproject](IdeaLab/IdeaLab.uproject) in Unreal Engine 5.8. The star
 | Tansy | Woodland trot, Truffle hunt | [Blender model](../examples/tansy/tansy.blend) |
 
 In the Content Browser, open **Content → CharacterRoom → Characters** to browse the imported assets directly. The placed actors also expose their mesh and clip lists in the Details panel.
-
-On a fresh checkout, build the **IdeaLabEditor** target for **Win64 / Development** with the Unreal 5.8 C++ toolchain. The room uses a small native viewer module and ordinary editable Unreal content.
 
 ## Standalone effects room
 
@@ -68,7 +79,7 @@ The ocean material retains the displaced swells and uses the studio lights for s
 
 ### Snowfield and winter weather
 
-Open the Effects Room in Unreal Engine 5.8 and press **Play**. Use **9** for a higher snowfield camera and **0** for the low weather camera. The cameras share the same tracks and snow loads. The surface pauses while another exhibit is open.
+Open the Effects Room in Unreal Engine 5.9 and press **Play**. Use **9** for a higher snowfield camera and **0** for the low weather camera. The cameras share the same tracks and snow loads. The surface pauses while another exhibit is open.
 
 | Key | Action |
 | --- | --- |

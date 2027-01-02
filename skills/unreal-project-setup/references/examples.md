@@ -4,7 +4,7 @@ These two tabletop fixtures use fictional project inputs. Compare the chosen pat
 
 ## New project · Lantern Harbor
 
-**Inputs.** A team is starting a stylized Unreal Engine 5.8 coastal exploration game with mouse/keyboard and gamepad menus, a deterministic tide-cycle simulation, and adaptive bay music. No code or `.uproject` exists yet.
+**Inputs.** A team is starting a stylized Unreal Engine 5.9 coastal exploration game with mouse/keyboard and gamepad menus, a deterministic tide-cycle simulation, and adaptive bay music. No code or `.uproject` exists yet.
 
 **Walkthrough.** Follow the **New project** path:
 1. Split modules into `LanternHarborCore` (pure tide/state logic, no `UWorld`), `LanternHarbor` (Runtime), `LanternHarborEditor` (Editor), and `LanternHarborTests` (DeveloperTool). Apply the C++ baseline from setup step 1 (`.Target.cs` latest settings, `.clang-format`, `.editorconfig`, `DataValidation`, subsystem logs).
@@ -14,7 +14,7 @@ These two tabletop fixtures use fictional project inputs. Compare the chosen pat
 
 ## Retrofit · Iron Foundry
 
-**Inputs.** An existing Unreal 5.8 prototype ported from another engine compiles in `Development`, has `UnrealEd` gated inside Runtime `.Build.cs` via `Target.bBuildEditor`, uses hardcoded `TEXT("/Game/...")` `LoadObject` calls with `checkf`, polls raw keys in HUD widgets, and fails to compile in `Shipping` because automation tests are unguarded.
+**Inputs.** An existing Unreal 5.9 prototype ported from another engine compiles in `Development`, has `UnrealEd` gated inside Runtime `.Build.cs` via `Target.bBuildEditor`, uses hardcoded `TEXT("/Game/...")` `LoadObject` calls with `checkf`, polls raw keys in HUD widgets, and fails to compile in `Shipping` because automation tests are unguarded.
 
 **Walkthrough.** Follow the **Existing project** path:
 1. Audit the C++ baseline and a `Shipping` build to separate blockers from long-term refactors.

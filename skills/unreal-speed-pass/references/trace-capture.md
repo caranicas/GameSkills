@@ -1,6 +1,6 @@
 # Trace capture commands
 
-Use these when the timing log lines do not explain a cost. Commands were checked against Unreal Engine 5.8 source.
+Use these when the timing log lines do not explain a cost. The capture and export switches were checked against Unreal Engine 5.9 source in `TraceAuxiliary.cpp`, `CsvProfiler.cpp`, `ExportCommandsTests.cpp`, and `TimingProfilerManager.cpp`.
 
 ## Record a trace
 
@@ -12,7 +12,7 @@ CSV timing stats such as `CSV_SCOPED_TIMING_STAT_EXCLUSIVE` reach Insights only 
 - `-csvCaptureFrames=<large number>` starts a capture at boot.
 - `-csvStartOnEvent=<name>` with `-csvCaptureOnEventFrameCount=<n>` starts a capture when the game emits that CSV event.
 
-The CSV file itself is written only when the capture ends. If the process exits first, expect the trace but no CSV.
+Let the capture finish and check for a finalized CSV before ending the process.
 
 ## Export timer statistics headlessly
 

@@ -1,11 +1,11 @@
 ---
 name: unreal-audio-setup
-description: Set up an Unreal Engine 5.8 audio mix graph, adaptive music architecture, and data-driven cue manifest, or retrofit a legacy playback pipeline onto Unreal audio systems. Use when bootstrapping game audio, designing Sound Classes, Submixes, Audio Modulation, MetaSounds or Quartz routing, or replacing ad-hoc CreateSound2D playback.
+description: Set up an Unreal Engine 5.9 audio mix graph, adaptive music architecture, and data-driven cue manifest, or retrofit a legacy playback pipeline onto Unreal audio systems. Use when bootstrapping game audio, designing Sound Classes, Submixes, Audio Modulation, MetaSounds or Quartz routing, or replacing ad-hoc CreateSound2D playback.
 ---
 
 # Unreal audio setup
 
-Build on Unreal Engine 5.8's native audio stack: authored `USoundClass` and `USoundSubmix` assets, `AudioModulation`, `MetaSounds`, and `Quartz` (plus `Harmonix` when bar/beat-locked gameplay or MIDI sync is required). Reach for external middleware (Wwise or FMOD) only when a sound team explicitly requires its authoring suite or cross-engine parity.
+Build on Unreal Engine 5.9's native audio stack: authored `USoundClass` and `USoundSubmix` assets, `AudioModulation`, `MetaSounds`, and `Quartz` (plus `Harmonix` when bar/beat-locked gameplay or MIDI sync is required). Reach for external middleware (Wwise or FMOD) only when a sound team explicitly requires its authoring suite or cross-engine parity.
 
 ## New project
 

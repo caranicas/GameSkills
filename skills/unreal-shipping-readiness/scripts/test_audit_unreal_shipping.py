@@ -13,7 +13,7 @@ import audit_unreal_shipping as audit  # noqa: E402
 def write_project(root: Path) -> None:
     uproject = {
         "FileVersion": 3,
-        "EngineAssociation": "5.8",
+        "EngineAssociation": "5.8",  # Exercise the scan with an older project association.
         "Modules": [
             {"Name": "SampleGame", "Type": "Runtime"},
             {"Name": "SampleGameEditor", "Type": "Editor"},
